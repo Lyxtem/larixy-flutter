@@ -196,7 +196,6 @@ class InstanceConfigSnapshot {
 
   static const Set<String> _officialApiPublicHosts = <String>{
     'larixy.xyz',
-    'larixy.xyz',
   };
 
   static bool _isOfficialApiPublicUrl(String apiPublic) {
