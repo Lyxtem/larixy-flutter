@@ -15,7 +15,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatViewingOlderMessages => 'Peržiūrite senesnes žinutes';
 
   @override
-  String get chatNewMessagesBarJumpToFirstUnread => 'Pereiti prie pirmos neperskaitytos žinutės';
+  String get chatNewMessagesBarJumpToFirstUnread =>
+      'Pereiti prie pirmos neperskaitytos žinutės';
 
   @override
   String get chatNewMessagesBarMarkAsRead => 'Pažymėti kaip perskaitytą';
@@ -24,15 +25,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatNewMessagesBarMarkRead => 'Pažymėti kaip perskaitytą';
 
   @override
-  String chatNewMessagesBarNewMessagesSinceEstimated(int unreadCount, String compactTime) {
-    final intl.NumberFormat unreadCountNumberFormat = intl.NumberFormat.decimalPattern(localeName);
-    final String unreadCountString = unreadCountNumberFormat.format(unreadCount);
+  String chatNewMessagesBarNewMessagesSinceEstimated(
+    int unreadCount,
+    String compactTime,
+  ) {
+    final intl.NumberFormat unreadCountNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String unreadCountString = unreadCountNumberFormat.format(
+      unreadCount,
+    );
 
     return '$unreadCountString+ naujų žinučių nuo $compactTime';
   }
 
   @override
-  String chatNewMessagesBarNewMessagesSince(int unreadCount, String compactTime) {
+  String chatNewMessagesBarNewMessagesSince(
+    int unreadCount,
+    String compactTime,
+  ) {
     String _temp0 = intl.Intl.pluralLogic(
       unreadCount,
       locale: localeName,
@@ -45,9 +55,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String chatNewMessagesBarNewSinceEstimated(int unreadCount, String shortTime) {
-    final intl.NumberFormat unreadCountNumberFormat = intl.NumberFormat.decimalPattern(localeName);
-    final String unreadCountString = unreadCountNumberFormat.format(unreadCount);
+  String chatNewMessagesBarNewSinceEstimated(
+    int unreadCount,
+    String shortTime,
+  ) {
+    final intl.NumberFormat unreadCountNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
+    final String unreadCountString = unreadCountNumberFormat.format(
+      unreadCount,
+    );
 
     return '$unreadCountString+ naujų nuo $shortTime';
   }
@@ -66,7 +82,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get reconnectingBody => 'Sistemoje kilo problemų.\nNetrukus turėtų būti ištaisyta!';
+  String get reconnectingBody =>
+      'Sistemoje kilo problemų.\nNetrukus turėtų būti ištaisyta!';
 
   @override
   String instanceUnavailableTitle(String domain) {
@@ -74,7 +91,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get instanceUnavailableBody => 'Larixy keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
+  String get instanceUnavailableBody =>
+      'Larixy keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
 
   @override
   String get instanceMaintenanceTitle => 'Down for maintenance';
@@ -102,10 +120,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get gatewayConnectedToast => 'Prijungta';
 
   @override
-  String get gatewayOfflineToast => 'Esate neprisijungę prie interneto. Larixy vėl prisijungs, kai ryšys atsiras.';
+  String get gatewayOfflineToast =>
+      'Esate neprisijungę prie interneto. Larixy vėl prisijungs, kai ryšys atsiras.';
 
   @override
-  String get sessionExpiredToast => 'Sesijos laikas pasibaigė. Prašome prisijungti iš naujo.';
+  String get sessionExpiredToast =>
+      'Sesijos laikas pasibaigė. Prašome prisijungti iš naujo.';
 
   @override
   String accountDeletionScheduledNotice(String date) {
@@ -113,16 +133,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get accountDeletionScheduledNoticeNoDate => 'Suplanuotas jūsų paskyros ištrynimas. Jei prisijungsite iki ištrynimo datos, jis bus atšauktas.';
+  String get accountDeletionScheduledNoticeNoDate =>
+      'Suplanuotas jūsų paskyros ištrynimas. Jei prisijungsite iki ištrynimo datos, jis bus atšauktas.';
 
   @override
-  String get accountDeletionImmediateNotice => 'Jūsų paskyra trinama dabar. Jei paskyroje nurodytas el. pašto adresas, atsiųsime el. laišką, kai tai bus baigta.';
+  String get accountDeletionImmediateNotice =>
+      'Jūsų paskyra trinama dabar. Jei paskyroje nurodytas el. pašto adresas, atsiųsime el. laišką, kai tai bus baigta.';
 
   @override
-  String get accountDeletionImmediateNoticeNoEmail => 'Jūsų paskyra trinama dabar.';
+  String get accountDeletionImmediateNoticeNoEmail =>
+      'Jūsų paskyra trinama dabar.';
 
   @override
-  String get accountDisabledNotice => 'Jūsų paskyra išjungta. Kai norėsite ja naudotis, tiesiog vėl prisijunkite.';
+  String get accountDisabledNotice =>
+      'Jūsų paskyra išjungta. Kai norėsite ja naudotis, tiesiog vėl prisijunkite.';
 
   @override
   String splashStartupFailed(String error) {
@@ -180,10 +204,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get verificationResendEmail => 'Iš naujo siųsti el. laišką';
 
   @override
-  String get verificationEmailSent => 'Patvirtinimo el. laiškas išsiųstas. Patikrinkite gautuosius.';
+  String get verificationEmailSent =>
+      'Patvirtinimo el. laiškas išsiųstas. Patikrinkite gautuosius.';
 
   @override
-  String get verificationEmailRateLimited => 'Išsiuntėte per daug patvirtinimo el. laiškų. Palaukite ir bandykite dar kartą.';
+  String get verificationEmailRateLimited =>
+      'Išsiuntėte per daug patvirtinimo el. laiškų. Palaukite ir bandykite dar kartą.';
 
   @override
   String get nagbarOpenSettings => 'Atidaryti nustatymus';
@@ -220,7 +246,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String nagbarPremiumGracePeriodNoAction(String productName, String graceDate) {
+  String nagbarPremiumGracePeriodNoAction(
+    String productName,
+    String graceDate,
+  ) {
     return 'Jūsų „$productName“ prenumeratos nepavyko pratęsti. „$productName“ privalumus išsaugosite iki $graceDate.';
   }
 
@@ -238,7 +267,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get nagbarManageSubscription => 'Tvarkyti prenumeratą';
 
   @override
-  String nagbarPremiumOnboardingDefault(String productFullName, String productName) {
+  String nagbarPremiumOnboardingDefault(
+    String productFullName,
+    String productName,
+  ) {
     return 'Sveiki atvykę į $productFullName. Naršykite savo $productName privalumus ir tvarkykite savo prenumeratą.';
   }
 
@@ -248,7 +280,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get nagbarGiftInventoryOne => 'Jūsų dovanų saugykloje laukia naujas dovanos kodas.';
+  String get nagbarGiftInventoryOne =>
+      'Jūsų dovanų saugykloje laukia naujas dovanos kodas.';
 
   @override
   String nagbarGiftInventoryMany(int count) {
@@ -259,7 +292,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get nagbarViewGiftInventory => 'Peržiūrėti dovanų inventorių';
 
   @override
-  String get nagbarVisionaryMfa => 'Įjunkite dviejų veiksnių autentifikavimą, kad apsaugotumėte savo „Visionary“ paskyrą.';
+  String get nagbarVisionaryMfa =>
+      'Įjunkite dviejų veiksnių autentifikavimą, kad apsaugotumėte savo „Visionary“ paskyrą.';
 
   @override
   String get nagbarEnableMfa => 'Įjungti 2FA';
@@ -270,7 +304,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get nagbarPushNotification => 'Įjunkite pranešimus, kad nepraleistumėte žinučių ir paminėjimų.';
+  String get nagbarPushNotification =>
+      'Įjunkite pranešimus, kad nepraleistumėte žinučių ir paminėjimų.';
 
   @override
   String get nagbarEnableNotifications => 'Įjungti pranešimus';
@@ -297,27 +332,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get signInWithBrowser => 'Sign in with your browser';
 
   @override
-  String get signInWithBrowserPasskeyHint => 'To use a passkey on this instance, sign in with your browser.';
+  String get signInWithBrowserPasskeyHint =>
+      'To use a passkey on this instance, sign in with your browser.';
 
   @override
-  String get browserSignInFailed => 'Couldn\'t sign in with your browser. Try again.';
+  String get browserSignInFailed =>
+      'Couldn\'t sign in with your browser. Try again.';
 
   @override
-  String get signInFinishInBrowser => 'Finish signing in in your browser. This window closes when you\'re done.';
+  String get signInFinishInBrowser =>
+      'Finish signing in in your browser. This window closes when you\'re done.';
 
   @override
-  String get signInBrowserOpenFailed => 'Couldn\'t open your browser. Set a default browser and try again.';
+  String get signInBrowserOpenFailed =>
+      'Couldn\'t open your browser. Set a default browser and try again.';
 
   @override
   String loginLegalAgreement(String links) {
-    String _temp0 = intl.Intl.selectLogic(
-      links,
-      {
-        'both': 'Prisijungdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>.',
-        'terms': 'Prisijungdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms>.',
-        'other': 'Prisijungdami sutinkate su <privacy>Privatumo politika</privacy>.',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(links, {
+      'both':
+          'Prisijungdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>.',
+      'terms':
+          'Prisijungdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms>.',
+      'other':
+          'Prisijungdami sutinkate su <privacy>Privatumo politika</privacy>.',
+    });
     return '$_temp0';
   }
 
@@ -327,7 +366,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get organizationSsoProvider => 'Prisijunkite naudodami savo organizacijos vieningo prisijungimo (SSO) teikėją.';
+  String get organizationSsoProvider =>
+      'Prisijunkite naudodami savo organizacijos vieningo prisijungimo (SSO) teikėją.';
 
   @override
   String get failedToStartSso => 'Nepavyko paleisti SSO';
@@ -377,13 +417,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get ipAuthConnectionLost => 'Ryšys nutrūko';
 
   @override
-  String get ipAuthConnectionLostDescription => 'Praradome ryšį laukdami autorizacijos. Prašome bandyti dar kartą.';
+  String get ipAuthConnectionLostDescription =>
+      'Praradome ryšį laukdami autorizacijos. Prašome bandyti dar kartą.';
 
   @override
   String get ipAuthLinkExpired => 'Prisijungimo nuoroda baigėsi';
 
   @override
-  String get ipAuthLinkExpiredDescription => 'Ši autorizacijos nuoroda baigėsi. Prašome prisijungti dar kartą.';
+  String get ipAuthLinkExpiredDescription =>
+      'Ši autorizacijos nuoroda baigėsi. Prašome prisijungti dar kartą.';
 
   @override
   String get ipAuthResendEmail => 'Iš naujo siųsti el. laišką';
@@ -418,7 +460,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get mfaMethodWebauthn => 'Saugos raktas / prieigos raktas';
 
   @override
-  String get mfaTotpDescription => 'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės arba vieną iš atsarginių kodų.';
+  String get mfaTotpDescription =>
+      'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės arba vieną iš atsarginių kodų.';
 
   @override
   String get mfaCodeLabel => 'Kodas';
@@ -427,31 +470,37 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get mfaTryAnotherMethod => 'Pabandykite kitą metodą';
 
   @override
-  String get mfaPasskeyUnavailable => 'Šios instancijos prieigos raktai šioje programėlėje neveikia, o jūsų paskyra neturi kito patvirtinimo būdo. Prisijunkite žiniatinklyje.';
+  String get mfaPasskeyUnavailable =>
+      'Šios instancijos prieigos raktai šioje programėlėje neveikia, o jūsų paskyra neturi kito patvirtinimo būdo. Prisijunkite žiniatinklyje.';
 
   @override
-  String get mfaPasskeyUnavailableOnLinux => 'This app can\'t use passkeys on Linux, and your account has no other verification method. Add an authenticator app to your account on another device, then sign in here with its code.';
+  String get mfaPasskeyUnavailableOnLinux =>
+      'This app can\'t use passkeys on Linux, and your account has no other verification method. Add an authenticator app to your account on another device, then sign in here with its code.';
 
   @override
-  String get mfaUseSecurityKey => 'Vietoj to naudokite saugos raktą / prieigos raktą';
+  String get mfaUseSecurityKey =>
+      'Vietoj to naudokite saugos raktą / prieigos raktą';
 
   @override
   String get mfaUseBackupCode => 'Naudoti atsarginį kodą';
 
   @override
-  String get mfaUseAuthenticatorCode => 'Naudoti kodą iš autentifikavimo programėlės';
+  String get mfaUseAuthenticatorCode =>
+      'Naudoti kodą iš autentifikavimo programėlės';
 
   @override
   String get accountSelectorTitle => 'Pasirinkite paskyrą';
 
   @override
-  String get accountSelectorDescription => 'Pasirinkite paskyrą, kad tęstumėte, arba pridėkite kitą.';
+  String get accountSelectorDescription =>
+      'Pasirinkite paskyrą, kad tęstumėte, arba pridėkite kitą.';
 
   @override
   String get accountAdd => 'Pridėti paskyrą';
 
   @override
-  String get accountRemoveDescription => 'Tai pašalins išsaugotą šios paskyros seansą.';
+  String get accountRemoveDescription =>
+      'Tai pašalins išsaugotą šios paskyros seansą.';
 
   @override
   String accountSignOutTitle(String identifier) {
@@ -470,7 +519,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get accountManageTitle => 'Tvarkyti paskyras';
 
   @override
-  String get accountSwitchFailed => 'Nepavyko perjungti paskyrų. Bandykite dar kartą.';
+  String get accountSwitchFailed =>
+      'Nepavyko perjungti paskyrų. Bandykite dar kartą.';
 
   @override
   String get profileTabMenuSwitchAccounts => 'Keisti paskyras';
@@ -636,7 +686,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forgotPasswordTitle => 'Pamiršote slaptažodį?';
 
   @override
-  String get forgotPasswordDescription => 'Įveskite savo el. pašto adresą ir atsiųsime jums nuorodą slaptažodžiui nustatyti iš naujo.';
+  String get forgotPasswordDescription =>
+      'Įveskite savo el. pašto adresą ir atsiųsime jums nuorodą slaptažodžiui nustatyti iš naujo.';
 
   @override
   String get forgotPasswordSubmit => 'Siųsti atkūrimo nuorodą';
@@ -645,7 +696,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forgotPasswordSentTitle => 'Patikrinkite savo el. paštą';
 
   @override
-  String get forgotPasswordSentDescription => 'Atsiųsime slaptažodžio atkūrimo instrukcijas jūsų el. pašto adresu. Patikrinkite gautuosius ir sekite nuorodą, kad atkurtumėte slaptažodį.';
+  String get forgotPasswordSentDescription =>
+      'Atsiųsime slaptažodžio atkūrimo instrukcijas jūsų el. pašto adresu. Patikrinkite gautuosius ir sekite nuorodą, kad atkurtumėte slaptažodį.';
 
   @override
   String get forgotPasswordBackToLogin => 'Grįžti į prisijungimą';
@@ -654,7 +706,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get resetPasswordTitle => 'Nustatyti naują slaptažodį';
 
   @override
-  String get resetPasswordDescription => 'Įveskite savo naują slaptažodį žemiau, kad užbaigtumėte atkūrimo procesą.';
+  String get resetPasswordDescription =>
+      'Įveskite savo naują slaptažodį žemiau, kad užbaigtumėte atkūrimo procesą.';
 
   @override
   String get resetPasswordNewPassword => 'Naujas slaptažodis';
@@ -672,25 +725,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get recoverAccountTitle => 'Atkurti paskyrą';
 
   @override
-  String get recoverAccountDescription => 'Įveskite savo vartotojo vardą ir atkūrimo rinkinio atkūrimo raktą, tada pasirinkite naują slaptažodį.';
+  String get recoverAccountDescription =>
+      'Įveskite savo vartotojo vardą ir atkūrimo rinkinio atkūrimo raktą, tada pasirinkite naują slaptažodį.';
 
   @override
-  String get recoverAccountNoKit => 'Nėra atkūrimo rinkinio? Paprašykite šio serverio administratoriaus slaptažodžio nustatymo iš naujo nuorodos.';
+  String get recoverAccountNoKit =>
+      'Nėra atkūrimo rinkinio? Paprašykite šio serverio administratoriaus slaptažodžio nustatymo iš naujo nuorodos.';
 
   @override
   String get recoveryKitTitle => 'Tavo atkūrimo rinkinys';
 
   @override
-  String get recoveryKitCreatedDescription => 'Jei pamiršite slaptažodį, šis rinkinys yra vienintelis būdas grįžti į paskyrą. Laikykite jį saugioje vietoje, pavyzdžiui, slaptažodžių tvarkyklėje arba atspausdintą kopiją.';
+  String get recoveryKitCreatedDescription =>
+      'Jei pamiršite slaptažodį, šis rinkinys yra vienintelis būdas grįžti į paskyrą. Laikykite jį saugioje vietoje, pavyzdžiui, slaptažodžių tvarkyklėje arba atspausdintą kopiją.';
 
   @override
-  String get recoveryKitReplacedDescription => 'Jūsų senasis atkūrimo rinkinys nebeveikia. Šį naująjį laikykite saugioje vietoje.';
+  String get recoveryKitReplacedDescription =>
+      'Jūsų senasis atkūrimo rinkinys nebeveikia. Šį naująjį laikykite saugioje vietoje.';
 
   @override
-  String get recoveryKitRecoveredDescription => 'Jūsų slaptažodis nustatytas iš naujo. Jūsų senasis atkūrimo rinkinys nebeveikia. Laikykite šį naująjį saugioje vietoje.';
+  String get recoveryKitRecoveredDescription =>
+      'Jūsų slaptažodis nustatytas iš naujo. Jūsų senasis atkūrimo rinkinys nebeveikia. Laikykite šį naująjį saugioje vietoje.';
 
   @override
-  String get recoveryKitWarning => 'Kiekvienas, turintis šį raktą, gali atstatyti jūsų slaptažodį. Niekada juo nesidalinkite.';
+  String get recoveryKitWarning =>
+      'Kiekvienas, turintis šį raktą, gali atstatyti jūsų slaptažodį. Niekada juo nesidalinkite.';
 
   @override
   String get recoveryKitKeyLabel => 'Pagalbos raktas';
@@ -701,7 +760,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get recoveryKitDocumentIntro => 'Laikykite šį puslapį saugioje vietoje. Jei pamiršite slaptažodį, galėsite jį naudoti, kad vėl prisijungtumėte prie savo paskyros. Bet kas, turintis šį atkūrimo raktą, gali pakeisti jūsų slaptažodį, todėl niekada juo nesidalinkite.';
+  String get recoveryKitDocumentIntro =>
+      'Laikykite šį puslapį saugioje vietoje. Jei pamiršite slaptažodį, galėsite jį naudoti, kad vėl prisijungtumėte prie savo paskyros. Bet kas, turintis šį atkūrimo raktą, gali pakeisti jūsų slaptažodį, todėl niekada juo nesidalinkite.';
 
   @override
   String get recoveryKitInstanceLabel => 'Instancija';
@@ -710,7 +770,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get recoveryKitCreatedAtLabel => 'Sukurta';
 
   @override
-  String get recoveryKitQrCaption => 'Nuskaitykite, kad atidarytumėte atkūrimo puslapį su užpildyta jūsų informacija.';
+  String get recoveryKitQrCaption =>
+      'Nuskaitykite, kad atidarytumėte atkūrimo puslapį su užpildyta jūsų informacija.';
 
   @override
   String get recoveryKitStepsTitle => 'Kaip atkurti paskyrą';
@@ -721,22 +782,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get recoveryKitStepEnter => 'Įveskite savo vartotojo vardą ir šį atkūrimo raktą.';
+  String get recoveryKitStepEnter =>
+      'Įveskite savo vartotojo vardą ir šį atkūrimo raktą.';
 
   @override
-  String get recoveryKitStepPassword => 'Pasirinkite naują slaptažodį. Gausite naują atkūrimo rinkinį, o šis nustos veikti.';
+  String get recoveryKitStepPassword =>
+      'Pasirinkite naują slaptažodį. Gausite naują atkūrimo rinkinį, o šis nustos veikti.';
 
   @override
-  String get recoveryKitBackupCodesTitle => 'Dviejų veiksnių autentifikavimo atsarginiai kodai';
+  String get recoveryKitBackupCodesTitle =>
+      'Dviejų veiksnių autentifikavimo atsarginiai kodai';
 
   @override
-  String get recoveryKitBackupCodesNote => 'Kiekvienas kodas veikia vieną kartą, pakeisdamas jūsų autentifikavimo programėlę.';
+  String get recoveryKitBackupCodesNote =>
+      'Kiekvienas kodas veikia vieną kartą, pakeisdamas jūsų autentifikavimo programėlę.';
 
   @override
   String get recoveryKitBackupCodesFailed => 'Nepavyko įkelti atsarginių kodų.';
 
   @override
-  String get recoveryKitIncludeBackupCodes => 'Įtraukti mano dviejų veiksnių autentifikavimo atsarginius kodus į išsaugotą vaizdą';
+  String get recoveryKitIncludeBackupCodes =>
+      'Įtraukti mano dviejų veiksnių autentifikavimo atsarginius kodus į išsaugotą vaizdą';
 
   @override
   String get recoveryKitCopy => 'Kopijuoti';
@@ -751,22 +817,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get recoveryKitSaved => 'Atkūrimo rinkinys išsaugotas';
 
   @override
-  String get recoveryKitSavedToPhotos => 'Atkūrimo rinkinys išsaugotas nuotraukose';
+  String get recoveryKitSavedToPhotos =>
+      'Atkūrimo rinkinys išsaugotas nuotraukose';
 
   @override
-  String get recoveryKitSaveFailed => 'Nepavyko išsaugoti atkūrimo rinkinio. Bandyk dar kartą arba nukopijuok raktą.';
+  String get recoveryKitSaveFailed =>
+      'Nepavyko išsaugoti atkūrimo rinkinio. Bandyk dar kartą arba nukopijuok raktą.';
 
   @override
-  String get recoveryKitAcknowledge => 'Atsidėjau savo atkūrimo rinkinį saugioje vietoje';
+  String get recoveryKitAcknowledge =>
+      'Atsidėjau savo atkūrimo rinkinį saugioje vietoje';
 
   @override
-  String get recoveryKitCreateFailed => 'Nepavyko sukurti jūsų atkūrimo rinkinio. Vėliau galėsite jį sukurti paskyros nustatymuose.';
+  String get recoveryKitCreateFailed =>
+      'Nepavyko sukurti jūsų atkūrimo rinkinio. Vėliau galėsite jį sukurti paskyros nustatymuose.';
 
   @override
   String get recoveryKitSectionTitle => 'Atsarginių kopijų rinkinys';
 
   @override
-  String get recoveryKitSectionDescription => 'Leidžia atkurti slaptažodį, jei jį pamiršite.';
+  String get recoveryKitSectionDescription =>
+      'Leidžia atkurti slaptažodį, jei jį pamiršite.';
 
   @override
   String get recoveryKitNone => 'Dar neturite atkūrimo rinkinio';
@@ -786,16 +857,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get recoveryKitReplaceTitle => 'Sukurti naują atkūrimo rinkinį?';
 
   @override
-  String get recoveryKitReplaceDescription => 'Jūsų dabartinis rinkinys nustos veikti, kai tik bus sukurtas naujas.';
+  String get recoveryKitReplaceDescription =>
+      'Jūsų dabartinis rinkinys nustos veikti, kai tik bus sukurtas naujas.';
 
   @override
   String get recoveryKitReminderTitle => 'Saugoti atkūrimo rinkinį';
 
   @override
-  String get recoveryKitReminderBody => 'Jūsų paskyroje nėra el. pašto adreso. Jei pamiršite slaptažodį, atsigavimo rinkinys yra vienintelis būdas grįžti. Tai užtruks tik minutę.';
+  String get recoveryKitReminderBody =>
+      'Jūsų paskyroje nėra el. pašto adreso. Jei pamiršite slaptažodį, atsigavimo rinkinys yra vienintelis būdas grįžti. Tai užtruks tik minutę.';
 
   @override
-  String get registerUsernameSignInHint => 'Prisijunkite naudodami šį vartotojo vardą. Pasirinkite tokį, kurį atsiminsite.';
+  String get registerUsernameSignInHint =>
+      'Prisijunkite naudodami šį vartotojo vardą. Pasirinkite tokį, kurį atsiminsite.';
 
   @override
   String get registerUsernameTaken => 'Šis vartotojo vardas jau užimtas';
@@ -804,10 +878,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get registerUsernameAvailable => 'Šis vartotojo vardas yra laisvas';
 
   @override
-  String get claimAccountUsernameDescription => 'Prisijunkite prie savo paskyros pasirinkdami vartotojo vardą ir slaptažodį. Jais prisijungsite, todėl pasirinkite tokius, kuriuos atsiminsite.';
+  String get claimAccountUsernameDescription =>
+      'Prisijunkite prie savo paskyros pasirinkdami vartotojo vardą ir slaptažodį. Jais prisijungsite, todėl pasirinkite tokius, kuriuos atsiminsite.';
 
   @override
-  String get unclaimedAccountDescriptionUsername => 'Jūsų paskyra dar nepaprašyta. Be vartotojo vardo ir slaptažodžio negalėsite prisijungti iš kitų įrenginių ir galite prarasti prieigą prie savo paskyros. Paprašykite savo paskyros dabar, kad ją apsaugotumėte.';
+  String get unclaimedAccountDescriptionUsername =>
+      'Jūsų paskyra dar nepaprašyta. Be vartotojo vardo ir slaptažodžio negalėsite prisijungti iš kitų įrenginių ir galite prarasti prieigą prie savo paskyros. Paprašykite savo paskyros dabar, kad ją apsaugotumėte.';
 
   @override
   String get registerTitle => 'Sukurti paskyrą';
@@ -822,10 +898,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get registerUsername => 'Naudotojo vardas (pasirinktinai)';
 
   @override
-  String get registerUsernameHint => 'Palikite tuščią, kad būtų sugeneruotas atsitiktinis naudotojo vardas';
+  String get registerUsernameHint =>
+      'Palikite tuščią, kad būtų sugeneruotas atsitiktinis naudotojo vardas';
 
   @override
-  String get registerUsernameTagHint => 'Bus automatiškai pridėtas 4 skaitmenų žyma, kad būtų užtikrintas unikalumas';
+  String get registerUsernameTagHint =>
+      'Bus automatiškai pridėtas 4 skaitmenų žyma, kad būtų užtikrintas unikalumas';
 
   @override
   String get registerDateOfBirth => 'Gimimo data';
@@ -847,19 +925,18 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String registerConsentLinks(String links) {
-    String _temp0 = intl.Intl.selectLogic(
-      links,
-      {
-        'both': 'Sutinku su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>',
-        'terms': 'Sutinku su <terms>Paslaugų teikimo sąlygomis</terms>',
-        'other': 'Sutinku su <privacy>Privatumo politika</privacy>',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(links, {
+      'both':
+          'Sutinku su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>',
+      'terms': 'Sutinku su <terms>Paslaugų teikimo sąlygomis</terms>',
+      'other': 'Sutinku su <privacy>Privatumo politika</privacy>',
+    });
     return '$_temp0';
   }
 
   @override
-  String get registerConsentBuiltInRules => 'Sutinku, kad ši instancija netoleruoja nepriimtino turinio ar piktnaudžiaujančių naudotojų ir kad jos administratoriai gali pašalinti šias taisykles pažeidžiantį turinį ir paskyras.';
+  String get registerConsentBuiltInRules =>
+      'Sutinku, kad ši instancija netoleruoja nepriimtino turinio ar piktnaudžiaujančių naudotojų ir kad jos administratoriai gali pašalinti šias taisykles pažeidžiantį turinį ir paskyras.';
 
   @override
   String get registerConfirmPassword => 'Patvirtinti slaptažodį';
@@ -871,49 +948,63 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get registerHaveAccount => 'Jau turite paskyrą? ';
 
   @override
-  String get registerPendingApproval => 'Jūsų paskyros užklausa laukia patvirtinimo. Prisijungti galėsite, kai administratorius ją patvirtins.';
+  String get registerPendingApproval =>
+      'Jūsų paskyros užklausa laukia patvirtinimo. Prisijungti galėsite, kai administratorius ją patvirtins.';
 
   @override
-  String get registerClosed => 'Registracija šiuo metu uždaryta. Norėdami sukurti paskyrą, naudokite administratoriaus suteiktą registracijos nuorodą.';
+  String get registerClosed =>
+      'Registracija šiuo metu uždaryta. Norėdami sukurti paskyrą, naudokite administratoriaus suteiktą registracijos nuorodą.';
 
   @override
-  String get passkeyNoCredentials => 'Nerasta jokių „passkey“ šiai programai. Vietoj to prisijunkite el. paštu ir slaptažodžiu.';
+  String get passkeyNoCredentials =>
+      'Nerasta jokių „passkey“ šiai programai. Vietoj to prisijunkite el. paštu ir slaptažodžiu.';
 
   @override
-  String get passkeyNoCredentialsForAccount => 'Šiame įrenginyje nėra šios paskyros prieigos rakto. Naudokite įrenginį arba slaptažodžių tvarkyklę, kurioje jį išsaugojote.';
+  String get passkeyNoCredentialsForAccount =>
+      'Šiame įrenginyje nėra šios paskyros prieigos rakto. Naudokite įrenginį arba slaptažodžių tvarkyklę, kurioje jį išsaugojote.';
 
   @override
   String get passkeyDeviceNotSupported => 'Šis įrenginys nepalaiko „passkey“.';
 
   @override
-  String get passkeyDomainNotAssociated => '„Passkey“ nėra sukonfigūruoti šiai programai. Vietoj to prisijunkite el. paštu ir slaptažodžiu.';
+  String get passkeyDomainNotAssociated =>
+      '„Passkey“ nėra sukonfigūruoti šiai programai. Vietoj to prisijunkite el. paštu ir slaptažodžiu.';
 
   @override
-  String get passkeyTimeout => '„Passkey“ autentifikavimas baigėsi. Prašome bandyti dar kartą.';
+  String get passkeyTimeout =>
+      '„Passkey“ autentifikavimas baigėsi. Prašome bandyti dar kartą.';
 
   @override
-  String get passkeyFailed => 'Nepavyko autentifikuoti naudojant slaptafaktą. Pabandykite dar kartą.';
+  String get passkeyFailed =>
+      'Nepavyko autentifikuoti naudojant slaptafaktą. Pabandykite dar kartą.';
 
   @override
-  String get errorUnableToCreateAccount => 'Nepavyksta sukurti paskyros. Pabandykite dar kartą.';
+  String get errorUnableToCreateAccount =>
+      'Nepavyksta sukurti paskyros. Pabandykite dar kartą.';
 
   @override
-  String get errorUnableToSignIn => 'Šiuo metu nepavyksta prisijungti. Pabandykite dar kartą.';
+  String get errorUnableToSignIn =>
+      'Šiuo metu nepavyksta prisijungti. Pabandykite dar kartą.';
 
   @override
-  String get errorServiceUnavailable => 'Ši instancija laikinai nepasiekiama. Pabandykite dar kartą po akimirkos.';
+  String get errorServiceUnavailable =>
+      'Ši instancija laikinai nepasiekiama. Pabandykite dar kartą po akimirkos.';
 
   @override
-  String get errorInvalidEmailOrPassword => 'Neteisingas el. paštas arba slaptažodis.';
+  String get errorInvalidEmailOrPassword =>
+      'Neteisingas el. paštas arba slaptažodis.';
 
   @override
-  String get errorInvalidUsernameOrPassword => 'Neteisingas naudotojo vardas arba slaptažodis.';
+  String get errorInvalidUsernameOrPassword =>
+      'Neteisingas naudotojo vardas arba slaptažodis.';
 
   @override
-  String get errorUnableToSendResetLink => 'Nepavyksta išsiųsti atstatymo nuorodos. Pabandykite dar kartą.';
+  String get errorUnableToSendResetLink =>
+      'Nepavyksta išsiųsti atstatymo nuorodos. Pabandykite dar kartą.';
 
   @override
-  String get errorUnableToResetPassword => 'Nepavyksta atstatyti slaptažodžio. Pabandykite dar kartą.';
+  String get errorUnableToResetPassword =>
+      'Nepavyksta atstatyti slaptažodžio. Pabandykite dar kartą.';
 
   @override
   String get embedInviteJoin => 'Prisijungti prie bendruomenės';
@@ -943,7 +1034,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get embedInviteUnknownTitle => 'Nežinomas kvietimas';
 
   @override
-  String get embedInviteUnknownSubtitle => 'Pabandykite paprašyti naujo kvietimo.';
+  String get embedInviteUnknownSubtitle =>
+      'Pabandykite paprašyti naujo kvietimo.';
 
   @override
   String get embedInviteUnavailable => 'Kvietimas nepasiekiamas';
@@ -966,7 +1058,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get inviteAcceptInvitesPausedTryAgain => 'Ši bendruomenė pristabdė kvietimus. Galite bandyti dar kartą vėliau.';
+  String get inviteAcceptInvitesPausedTryAgain =>
+      'Ši bendruomenė pristabdė kvietimus. Galite bandyti dar kartą vėliau.';
 
   @override
   String inviteAcceptRaidInvitesPaused(String productName) {
@@ -989,13 +1082,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get inviteAcceptNotFoundTitle => 'Kvietimas negalioja';
 
   @override
-  String get inviteAcceptNotFoundDescription => 'Šis kvietimas gali būti pasibaigęs arba negaliojantis.';
+  String get inviteAcceptNotFoundDescription =>
+      'Šis kvietimas gali būti pasibaigęs arba negaliojantis.';
 
   @override
   String get invalidDeepLinkTitle => 'Nepavyko atidaryti nuorodos';
 
   @override
-  String get invalidDeepLinkDescription => 'Ši nuoroda gali būti neveikianti, prieinama tik naršyklėje arba jūs galite neturėti prieigos prie jos. Patikrinkite nuorodą ir bandykite dar kartą.';
+  String get invalidDeepLinkDescription =>
+      'Ši nuoroda gali būti neveikianti, prieinama tik naršyklėje arba jūs galite neturėti prieigos prie jos. Patikrinkite nuorodą ir bandykite dar kartą.';
 
   @override
   String get invalidDeepLinkGoHomeButton => 'Eiti į pradžią';
@@ -1018,7 +1113,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelAccessDeniedTitle => 'Prieiga prie kanalo uždrausta';
 
   @override
-  String get channelAccessDeniedDescription => 'Neturite prieigos prie kanalo, kuriame buvo išsiųsta ši žinutė.';
+  String get channelAccessDeniedDescription =>
+      'Neturite prieigos prie kanalo, kuriame buvo išsiųsta ši žinutė.';
 
   @override
   String get messageJumpLinkNoAccess => 'Nėra prieigos';
@@ -1030,7 +1126,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get embedThemeTitle => 'Bendrinama tema';
 
   @override
-  String get embedThemeWebOnly => 'Temas galima importuoti tik žiniatinklyje arba kompiuteryje.';
+  String get embedThemeWebOnly =>
+      'Temas galima importuoti tik žiniatinklyje arba kompiuteryje.';
 
   @override
   String embedGiftVisionaryLifetime(String productName) {
@@ -1093,19 +1190,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get embedGiftAlreadyRedeemed => 'Jau išpirkta';
 
   @override
-  String get embedGiftClaimAccountHelp => 'Užregistruokite paskyrą, kad atsiimtumėte šią dovaną.';
+  String get embedGiftClaimAccountHelp =>
+      'Užregistruokite paskyrą, kad atsiimtumėte šią dovaną.';
 
   @override
   String get embedGiftClaim => 'Atsiimti dovaną';
 
   @override
-  String get embedGiftClaimAccount => 'Norėdami išpirkti, užregistruokite paskyrą';
+  String get embedGiftClaimAccount =>
+      'Norėdami išpirkti, užregistruokite paskyrą';
 
   @override
   String get embedGiftUnknownTitle => 'Nežinoma dovana';
 
   @override
-  String get embedGiftUnknownSubtitle => 'Šis dovanos kodas neteisingas arba jau panaudotas.';
+  String get embedGiftUnknownSubtitle =>
+      'Šis dovanos kodas neteisingas arba jau panaudotas.';
 
   @override
   String giftAcceptClaimSubscription(String productName) {
@@ -1116,7 +1216,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftAcceptAlreadyClaimed => 'Ši dovana jau atsiimta.';
 
   @override
-  String get giftAcceptLifetimeNotInApp => 'Šios dovanos negalima atsiimti iOS programėlėje. Ją galite atsiimti kompiuterio programėlėje.';
+  String get giftAcceptLifetimeNotInApp =>
+      'Šios dovanos negalima atsiimti iOS programėlėje. Ją galite atsiimti kompiuterio programėlėje.';
 
   @override
   String get giftAcceptMaybeLater => 'Galbūt vėliau';
@@ -1128,13 +1229,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftRedeemInvalidTitle => 'Neteisingas dovanos kodas';
 
   @override
-  String get giftRedeemInvalidMessage => 'Šis kodas neteisingas arba jau panaudotas.';
+  String get giftRedeemInvalidMessage =>
+      'Šis kodas neteisingas arba jau panaudotas.';
 
   @override
   String get giftRedeemAlreadyRedeemedTitle => 'Dovana jau išpirkta';
 
   @override
-  String get giftRedeemAlreadyRedeemedMessage => 'Šis kodas jau buvo panaudotas.';
+  String get giftRedeemAlreadyRedeemedMessage =>
+      'Šis kodas jau buvo panaudotas.';
 
   @override
   String get giftRedeemNotFoundTitle => 'Dovanos nerasta';
@@ -1146,13 +1249,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftRedeemFailedTitle => 'Nepavyko panaudoti dovanos';
 
   @override
-  String get giftRedeemFailedMessage => 'Nepavyko išpirkti šios dovanos. Bandykite dar kartą.';
+  String get giftRedeemFailedMessage =>
+      'Nepavyko išpirkti šios dovanos. Bandykite dar kartą.';
 
   @override
-  String get giftVisionaryCannotRedeemTitle => 'Nepavyksta panaudoti šios dovanos';
+  String get giftVisionaryCannotRedeemTitle =>
+      'Nepavyksta panaudoti šios dovanos';
 
   @override
-  String get giftVisionaryCannotRedeemMessage => '„Visionary“ paskyros negali išpirkti „Premium“ dovanų. Vietoj to nukopijuokite nuorodą, kad pasidalintumėte ją su draugu.';
+  String get giftVisionaryCannotRedeemMessage =>
+      '„Visionary“ paskyros negali išpirkti „Premium“ dovanų. Vietoj to nukopijuokite nuorodą, kad pasidalintumėte ją su draugu.';
 
   @override
   String get giftCopyLink => 'Kopijuoti dovanos nuorodą';
@@ -1164,16 +1270,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDirectMessages => 'Tiesioginės žinutės';
 
   @override
-  String get privacyDirectMessagesDescription => 'Leisti tiesiogines žinutes iš kitų šios bendruomenės narių';
+  String get privacyDirectMessagesDescription =>
+      'Leisti tiesiogines žinutes iš kitų šios bendruomenės narių';
 
   @override
   String get privacyBotDirectMessages => 'Boto tiesioginės žinutės';
 
   @override
-  String get privacyBotDirectMessagesDescription => 'Leisti botams iš šios bendruomenės siųsti jums tiesiogines žinutes';
+  String get privacyBotDirectMessagesDescription =>
+      'Leisti botams iš šios bendruomenės siųsti jums tiesiogines žinutes';
 
   @override
-  String get privacyMutualDmsDisabled => 'Bendruomenės administratoriai išjungė tiesioginių žinučių gavimą tik iš abipusių narių šioje bendruomenėje.';
+  String get privacyMutualDmsDisabled =>
+      'Bendruomenės administratoriai išjungė tiesioginių žinučių gavimą tik iš abipusių narių šioje bendruomenėje.';
 
   @override
   String get communityDebug => 'Bendruomenės derinimas';
@@ -1190,10 +1299,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get notificationMuteDescription => 'Bendruomenės nutildymas neleidžia rodyti neskaitytų indikatorių ir pranešimų, nebent esate paminėtas';
+  String get notificationMuteDescription =>
+      'Bendruomenės nutildymas neleidžia rodyti neskaitytų indikatorių ir pranešimų, nebent esate paminėtas';
 
   @override
-  String get notificationCommunitySettings => 'Bendruomenės pranešimų nustatymai';
+  String get notificationCommunitySettings =>
+      'Bendruomenės pranešimų nustatymai';
 
   @override
   String get notificationAllMessages => 'Visos žinutės';
@@ -1205,10 +1316,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationNothing => 'Nieko';
 
   @override
-  String get notificationSuppressEveryone => 'Slėpti @everyone ir @here paminėjimus';
+  String get notificationSuppressEveryone =>
+      'Slėpti @everyone ir @here paminėjimus';
 
   @override
-  String get notificationSuppressRoles => 'Slopinti visus vaidmenų @paminėjimus';
+  String get notificationSuppressRoles =>
+      'Slopinti visus vaidmenų @paminėjimus';
 
   @override
   String get notificationMobilePush => 'Mobiliųjų įrenginių pranešimai';
@@ -1229,10 +1342,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationUnmuteChannel => 'Įjungti kanalo garsą';
 
   @override
-  String get notificationUseCategoryDefault => 'Naudoti kategorijos numatytuosius nustatymus';
+  String get notificationUseCategoryDefault =>
+      'Naudoti kategorijos numatytuosius nustatymus';
 
   @override
-  String get notificationUseCommunityDefault => 'Naudoti bendruomenės numatytuosius nustatymus';
+  String get notificationUseCommunityDefault =>
+      'Naudoti bendruomenės numatytuosius nustatymus';
 
   @override
   String get notificationNoCategory => 'Be kategorijos';
@@ -1270,10 +1385,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get dmDeleteMyMessagesTitle => 'Ištrinti savo žinutes šiame pokalbyje?';
+  String get dmDeleteMyMessagesTitle =>
+      'Ištrinti savo žinutes šiame pokalbyje?';
 
   @override
-  String get dmDeleteMyMessagesDescription => 'Tai visam laikui ištrins visas žinutes, kurias kada nors išsiuntėte šiame pokalbyje. Šio veiksmo anuliuoti negalima.';
+  String get dmDeleteMyMessagesDescription =>
+      'Tai visam laikui ištrins visas žinutes, kurias kada nors išsiuntėte šiame pokalbyje. Šio veiksmo anuliuoti negalima.';
 
   @override
   String get dmCopyChannelId => 'Kopijuoti kanalo ID';
@@ -1318,16 +1435,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get incomingVoiceCallIgnore => 'Ignoruoti';
 
   @override
-  String get directVoiceCallNotEligible => 'Šio skambučio šiuo metu negalima pradėti. Pabandykite dar kartą po akimirkos.';
+  String get directVoiceCallNotEligible =>
+      'Šio skambučio šiuo metu negalima pradėti. Pabandykite dar kartą po akimirkos.';
 
   @override
-  String get voiceJoinCallFailed => 'Nepavyko prisijungti prie šio skambučio. Patikrinkite ryšį ir bandykite dar kartą.';
+  String get voiceJoinCallFailed =>
+      'Nepavyko prisijungti prie šio skambučio. Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
-  String get voiceJoinIncomingCallFailed => 'Nepavyko prisijungti prie šio skambučio. Patikrinkite ryšį ir bandykite dar kartą.';
+  String get voiceJoinIncomingCallFailed =>
+      'Nepavyko prisijungti prie šio skambučio. Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
-  String get incomingVoiceRingingUpdateFailed => 'Nepavyko atnaujinti šio skambučio serveryje. Patikrinkite ryšį ir bandykite dar kartą.';
+  String get incomingVoiceRingingUpdateFailed =>
+      'Nepavyko atnaujinti šio skambučio serveryje. Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
   String get dmAddNote => 'Pridėti pastabą';
@@ -1350,7 +1471,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get dmInviteSendFailed => 'Nepavyko išsiųsti kvietimo. Bandykite dar kartą.';
+  String get dmInviteSendFailed =>
+      'Nepavyko išsiųsti kvietimo. Bandykite dar kartą.';
 
   @override
   String dmGroupMemberCount(int count) {
@@ -1495,7 +1617,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addFriendNoUserFound => 'Naudotojo tokiu vardu nerasta.';
 
   @override
-  String get addFriendInvalidUsername => 'Įveskite galiojantį vartotojo vardą (Vartotojo vardas#0000).';
+  String get addFriendInvalidUsername =>
+      'Įveskite galiojantį vartotojo vardą (Vartotojo vardas#0000).';
 
   @override
   String get addFriendOutgoingSuccess => 'Draugystės užklausa išsiųsta';
@@ -1504,13 +1627,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addFriendClaimTitle => 'Užregistruokite paskyrą';
 
   @override
-  String get addFriendClaimDescription => 'Norėdami siųsti draugystės užklausas, užregistruokite paskyrą.';
+  String get addFriendClaimDescription =>
+      'Norėdami siųsti draugystės užklausas, užregistruokite paskyrą.';
 
   @override
   String get addFriendVerifyTitle => 'Patvirtinkite savo el. paštą';
 
   @override
-  String get addFriendVerifyDescription => 'Prieš siųsdami draugystės užklausas turite patvirtinti savo el. pašto adresą.';
+  String get addFriendVerifyDescription =>
+      'Prieš siųsdami draugystės užklausas turite patvirtinti savo el. pašto adresą.';
 
   @override
   String get addFriendVerifyEmail => 'Patvirtinti el. paštą';
@@ -1560,34 +1685,44 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addFriendCancelRequest => 'Atšaukti užklausą';
 
   @override
-  String get addFriendCancelRequestFailed => 'Nepavyko atšaukti draugystės užklausos. Bandykite dar kartą.';
+  String get addFriendCancelRequestFailed =>
+      'Nepavyko atšaukti draugystės užklausos. Bandykite dar kartą.';
 
   @override
-  String get addFriendNotAcceptingRequests => 'Šiuo metu jie nepriima draugystės užklausų.';
+  String get addFriendNotAcceptingRequests =>
+      'Šiuo metu jie nepriima draugystės užklausų.';
 
   @override
-  String get addFriendUnblockFirst => 'Pirmiausia atblokuokite juos, kad galėtumėte išsiųsti draugystės užklausą.';
+  String get addFriendUnblockFirst =>
+      'Pirmiausia atblokuokite juos, kad galėtumėte išsiųsti draugystės užklausą.';
 
   @override
-  String get addFriendCannotSendToSelf => 'Negalite siųsti draugystės užklausos sau.';
+  String get addFriendCannotSendToSelf =>
+      'Negalite siųsti draugystės užklausos sau.';
 
   @override
-  String get addFriendAlreadyFriends => 'Jūs jau draugaujate su šiuo naudotoju.';
+  String get addFriendAlreadyFriends =>
+      'Jūs jau draugaujate su šiuo naudotoju.';
 
   @override
-  String get addFriendClaimToSend => 'Užbaikite registraciją, kad galėtumėte siųsti draugystės užklausas.';
+  String get addFriendClaimToSend =>
+      'Užbaikite registraciją, kad galėtumėte siųsti draugystės užklausas.';
 
   @override
-  String get addFriendVerifyToSend => 'Prieš siųsdami draugystės užklausas, patvirtinkite savo el. pašto adresą.';
+  String get addFriendVerifyToSend =>
+      'Prieš siųsdami draugystės užklausas, patvirtinkite savo el. pašto adresą.';
 
   @override
-  String get addFriendFriendsListFull => 'Jūsų arba to naudotojo draugų sąrašas pilnas. Pašalinkite ką nors ir bandykite dar kartą.';
+  String get addFriendFriendsListFull =>
+      'Jūsų arba to naudotojo draugų sąrašas pilnas. Pašalinkite ką nors ir bandykite dar kartą.';
 
   @override
-  String get addFriendSendFailedTitle => 'Nepavyko išsiųsti draugystės užklausos';
+  String get addFriendSendFailedTitle =>
+      'Nepavyko išsiųsti draugystės užklausos';
 
   @override
-  String get addFriendSendFailedMessage => 'Nepavyko išsiųsti draugystės užklausos. Bandykite dar kartą.';
+  String get addFriendSendFailedMessage =>
+      'Nepavyko išsiųsti draugystės užklausos. Bandykite dar kartą.';
 
   @override
   String get userTagBot => 'BOTAS';
@@ -1616,13 +1751,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get emojiInfoCustomGuildDescription => 'Ši piktograma yra iš šios bendruomenės. Galite ja naudotis visur.';
+  String get emojiInfoCustomGuildDescription =>
+      'Ši piktograma yra iš šios bendruomenės. Galite ja naudotis visur.';
 
   @override
-  String get emojiInfoCustomUnknownDescription => 'Tai pasirinktinis jaustukas iš bendruomenės.';
+  String get emojiInfoCustomUnknownDescription =>
+      'Tai pasirinktinis jaustukas iš bendruomenės.';
 
   @override
-  String get emojiInfoCustomInviteRequiredDescription => 'Tai pasirinktinis jaustukas iš bendruomenės. Norėdami naudoti šį jaustuką, paprašykite autoriaus pakvietimo.';
+  String get emojiInfoCustomInviteRequiredDescription =>
+      'Tai pasirinktinis jaustukas iš bendruomenės. Norėdami naudoti šį jaustuką, paprašykite autoriaus pakvietimo.';
 
   @override
   String get emojiInfoFromHeader => 'Šią emodži paimta iš';
@@ -1673,7 +1811,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get gifPickerFavoritesEmptyTitle => 'Kol kas nėra mėgstamiausių GIF';
 
   @override
-  String get gifPickerFavoritesEmptyDescription => 'Pažymėkite GIF, kad pamatytumėte jį čia.';
+  String get gifPickerFavoritesEmptyDescription =>
+      'Pažymėkite GIF, kad pamatytumėte jį čia.';
 
   @override
   String get gifPickerTrending => 'Populiarūs GIF';
@@ -1688,7 +1827,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get gifPickerLoadFailedTitle => 'Nepavyko įkelti GIF';
 
   @override
-  String get gifPickerLoadFailedBody => 'Patikrinkite ryšį ir bandykite dar kartą.';
+  String get gifPickerLoadFailedBody =>
+      'Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
   String get emojiCategoryPeople => 'Žmonės';
@@ -1751,13 +1891,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stickerPickerEmptyNoCommunitiesTitle => 'Nėra prieinamų lipdukų';
 
   @override
-  String get stickerPickerEmptyNoCommunitiesBody => 'Prisijunkite prie bendruomenės su lipdukais, kad galėtumėte juos naudoti čia.';
+  String get stickerPickerEmptyNoCommunitiesBody =>
+      'Prisijunkite prie bendruomenės su lipdukais, kad galėtumėte juos naudoti čia.';
 
   @override
   String get stickerPickerEmptyHereTitle => 'Nėra prieinamų lipdukų';
 
   @override
-  String get stickerPickerEmptyHereBody => 'Šiame pokalbyje lipdukų naudoti negalima.';
+  String get stickerPickerEmptyHereBody =>
+      'Šiame pokalbyje lipdukų naudoti negalima.';
 
   @override
   String get stickerPickerNoResultsTitle => 'Lipdukų nerasta';
@@ -1766,7 +1908,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stickerPickerNoResultsBody => 'Pabandykite kitą paieškos žodį.';
 
   @override
-  String stickerPlutoniumUpsellText(String stickerCount, String communityCount) {
+  String stickerPlutoniumUpsellText(
+    String stickerCount,
+    String communityCount,
+  ) {
     return 'Atrakinkite $stickerCount iš $communityCount su Premium.';
   }
 
@@ -1792,7 +1937,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get externalLinkWarningDescription => 'Išoriniai saitai gali būti pavojingi. Būkite atsargūs.';
+  String get externalLinkWarningDescription =>
+      'Išoriniai saitai gali būti pavojingi. Būkite atsargūs.';
 
   @override
   String get externalLinkWarningDestinationUrl => 'Paskirties URL:';
@@ -1801,46 +1947,57 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get externalLinksSectionTitle => 'Išoriniai saitai';
 
   @override
-  String get externalLinksSectionDescription => 'Konfigūruokite, kaip elgtis su išorinių saitų įspėjimais.';
+  String get externalLinksSectionDescription =>
+      'Konfigūruokite, kaip elgtis su išorinių saitų įspėjimais.';
 
   @override
   String get externalLinkWarningTrustPrefix => 'Visada pasitikėti ';
 
   @override
-  String get externalLinkWarningTrustSuffix => ' — kitą kartą praleisti šį įspėjimą';
+  String get externalLinkWarningTrustSuffix =>
+      ' — kitą kartą praleisti šį įspėjimą';
 
   @override
   String get externalLinkVisitSite => 'Apsilankyti svetainėje';
 
   @override
-  String get externalLinkTrustAllLabel => 'Pasitikėti visomis išorinėmis nuorodomis';
+  String get externalLinkTrustAllLabel =>
+      'Pasitikėti visomis išorinėmis nuorodomis';
 
   @override
-  String get externalLinkStripTrackingLabel => 'Pašalinti sekimo parametrus iš URL';
+  String get externalLinkStripTrackingLabel =>
+      'Pašalinti sekimo parametrus iš URL';
 
   @override
-  String get externalLinkStripTrackingDescription => 'Automatiškai pašalinti sekimo parametrus (pvz., utm_source, fbclid, gclid) iš URL nuorodų jūsų siunčiamose žinutėse. Išvalo nuorodą prieš jai pasiekiant kitus.';
+  String get externalLinkStripTrackingDescription =>
+      'Automatiškai pašalinti sekimo parametrus (pvz., utm_source, fbclid, gclid) iš URL nuorodų jūsų siunčiamose žinutėse. Išvalo nuorodą prieš jai pasiekiant kitus.';
 
   @override
-  String get externalLinkTrustAllConfirmTitle => 'Pasitikėti visomis išorinėmis nuorodomis?';
+  String get externalLinkTrustAllConfirmTitle =>
+      'Pasitikėti visomis išorinėmis nuorodomis?';
 
   @override
-  String get externalLinkTrustAllConfirmDescription => 'Visos išorinės nuorodos bus laikomos patikimomis ir įspėjimas nebebus rodomas nė vienam domenui. Esami patikimi domenai bus pakeisti. Tai mažiau saugu.';
+  String get externalLinkTrustAllConfirmDescription =>
+      'Visos išorinės nuorodos bus laikomos patikimomis ir įspėjimas nebebus rodomas nė vienam domenui. Esami patikimi domenai bus pakeisti. Tai mažiau saugu.';
 
   @override
   String get externalLinkTrustAllConfirmAction => 'Pasitikėti visais';
 
   @override
-  String get externalLinkStopTrustingAllTitle => 'Nebepasitikėti visomis nuorodomis?';
+  String get externalLinkStopTrustingAllTitle =>
+      'Nebepasitikėti visomis nuorodomis?';
 
   @override
-  String get externalLinkStopTrustingAllDescription => 'Išorinių nuorodų įspėjimai vėl bus rodomi. Patikimus domenus reikės pridėti atskirai.';
+  String get externalLinkStopTrustingAllDescription =>
+      'Išorinių nuorodų įspėjimai vėl bus rodomi. Patikimus domenus reikės pridėti atskirai.';
 
   @override
-  String get externalLinkStopTrustingAllAction => 'Išjungti „Pasitikėti visais“';
+  String get externalLinkStopTrustingAllAction =>
+      'Išjungti „Pasitikėti visais“';
 
   @override
-  String get externalLinkTrustedAllDescription => 'Visos išorinės nuorodos yra patikimos. Įspėjimai nebus rodomi.';
+  String get externalLinkTrustedAllDescription =>
+      'Visos išorinės nuorodos yra patikimos. Įspėjimai nebus rodomi.';
 
   @override
   String externalLinkTrustedDomainsDescription(int count) {
@@ -1848,28 +2005,34 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get externalLinkTrustAllDisabledDescription => 'Kai įjungta, nebus rodomi jokie išorinių nuorodų įspėjimai. Tai mažiau saugu.';
+  String get externalLinkTrustAllDisabledDescription =>
+      'Kai įjungta, nebus rodomi jokie išorinių nuorodų įspėjimai. Tai mažiau saugu.';
 
   @override
-  String get imageFileTooLarge => 'Vaizdo failas yra per didelis. Pasirinkite failą, mažesnį nei 10 MB.';
+  String get imageFileTooLarge =>
+      'Vaizdo failas yra per didelis. Pasirinkite failą, mažesnį nei 10 MB.';
 
   @override
-  String get animatedAvatarsRequirePlutonium => 'Animuoti avatarai reikalauja Premium';
+  String get animatedAvatarsRequirePlutonium =>
+      'Animuoti avatarai reikalauja Premium';
 
   @override
-  String get animatedBannersRequirePlutonium => 'Animuoti baneriai reikalauja Premium';
+  String get animatedBannersRequirePlutonium =>
+      'Animuoti baneriai reikalauja Premium';
 
   @override
   String get animatedAvifNotSupported => 'Animuoti AVIF nepalaikomi';
 
   @override
-  String get animatedAvifNotSupportedBody => 'Animuotų AVIF failų karpymas ir sukimas dar nepalaikomas. Jei tęsite, jis bus įkeltas originalo forma.';
+  String get animatedAvifNotSupportedBody =>
+      'Animuotų AVIF failų karpymas ir sukimas dar nepalaikomas. Jei tęsite, jis bus įkeltas originalo forma.';
 
   @override
   String get uploadAsIs => 'Įkelti kaip yra';
 
   @override
-  String get croppingAnimatedNotSupported => 'Animuotų vaizdų karpymas dar nepalaikomas. Bus naudojamas originalus įkeltas failas.';
+  String get croppingAnimatedNotSupported =>
+      'Animuotų vaizdų karpymas dar nepalaikomas. Bus naudojamas originalus įkeltas failas.';
 
   @override
   String get cropAvatar => 'Apkarpyti avatarą';
@@ -1884,22 +2047,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get crop => 'Apkarpyti';
 
   @override
-  String get cropTouchHint => 'Suimkite pirštais, kad priartintumėte, vilkite, kad perkeltumėte';
+  String get cropTouchHint =>
+      'Suimkite pirštais, kad priartintumėte, vilkite, kad perkeltumėte';
 
   @override
-  String get cropMouseHint => 'Vilkite kampus, kad pakeistumėte dydį, vilkite viduje, kad perkeltumėte';
+  String get cropMouseHint =>
+      'Vilkite kampus, kad pakeistumėte dydį, vilkite viduje, kad perkeltumėte';
 
   @override
   String get changeYourFluxerTag => 'Pakeisti naudotojo vardą';
 
   @override
-  String get fluxerTagDescriptionBase => 'Naudotojo vardą gali sudaryti tik raidės (a-z, A-Z), skaičiai (0-9) ir apatiniai brūkšniai. Naudotojų varduose didžiosios ir mažosios raidės neskiriamos.';
+  String get fluxerTagDescriptionBase =>
+      'Naudotojo vardą gali sudaryti tik raidės (a-z, A-Z), skaičiai (0-9) ir apatiniai brūkšniai. Naudotojų varduose didžiosios ir mažosios raidės neskiriamos.';
 
   @override
-  String get fluxerTagDescriptionVisionary => 'Vartotojo varduose gali būti tik raidės (a-z, A-Z), skaičiai (0-9) ir apatiniai brūkšneliai. Vartotojo vardai neatmeta didžiųjų ir mažųjų raidžių skirtumo. Galite pasirinkti bet kurį galimą 4 skaitmenų žymą nuo #0000 iki #9999.';
+  String get fluxerTagDescriptionVisionary =>
+      'Vartotojo varduose gali būti tik raidės (a-z, A-Z), skaičiai (0-9) ir apatiniai brūkšneliai. Vartotojo vardai neatmeta didžiųjų ir mažųjų raidžių skirtumo. Galite pasirinkti bet kurį galimą 4 skaitmenų žymą nuo #0000 iki #9999.';
 
   @override
-  String get fluxerTagDescriptionPremium => 'Vartotojo varduose gali būti tik raidės (a-z, A-Z), skaičiai (0-9) ir apatiniai brūkšneliai. Vartotojo vardai neatmeta didžiųjų ir mažųjų raidžių skirtumo. Galite pasirinkti bet kurį galimą 4 skaitmenų žymą nuo #0001 iki #9999.';
+  String get fluxerTagDescriptionPremium =>
+      'Vartotojo varduose gali būti tik raidės (a-z, A-Z), skaičiai (0-9) ir apatiniai brūkšneliai. Vartotojo vardai neatmeta didžiųjų ir mažųjų raidžių skirtumo. Galite pasirinkti bet kurį galimą 4 skaitmenų žymą nuo #0001 iki #9999.';
 
   @override
   String validationLengthRange(int min, int max) {
@@ -1907,7 +2075,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get validationAllowedChars => 'Tik raidės (a-z, A-Z), skaitmenys (0-9) ir apatiniai brūkšniai (_)';
+  String get validationAllowedChars =>
+      'Tik raidės (a-z, A-Z), skaitmenys (0-9) ir apatiniai brūkšniai (_)';
 
   @override
   String get fluxerTagAlreadyTaken => 'Naudotojo vardas jau užimtas';
@@ -1926,13 +2095,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get customTagTemporaryBody => 'Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Premium prenumerata. Kai jūsų prenumerata baigsis, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.';
+  String get customTagTemporaryBody =>
+      'Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Premium prenumerata. Kai jūsų prenumerata baigsis, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.';
 
   @override
   String get iUnderstandContinue => 'Suprantu, tęsti';
 
   @override
-  String get premiumWarningPendingDiscriminator => 'Jei išsaugosite šį Vartotojo vardas, jūsų pasirinktinė 4 skaitmenų žyma grįš prie atsitiktinio numerio pasibaigus jūsų Premium prenumeratai. Jei jūsų prenumerata nebus atnaujinta, turėsite 3 dienų malonės periodą prieš žymos pakeitimą.';
+  String get premiumWarningPendingDiscriminator =>
+      'Jei išsaugosite šį Vartotojo vardas, jūsų pasirinktinė 4 skaitmenų žyma grįš prie atsitiktinio numerio pasibaigus jūsų Premium prenumeratai. Jei jūsų prenumerata nebus atnaujinta, turėsite 3 dienų malonės periodą prieš žymos pakeitimą.';
 
   @override
   String premiumWarningActiveDiscriminator(String discriminator) {
@@ -1940,13 +2111,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumUpsellCustomizeTag => 'Pritaikykite savo 4 skaitmenų žymą arba išlaikykite ją keisdami vartotojo vardą';
+  String get premiumUpsellCustomizeTag =>
+      'Pritaikykite savo 4 skaitmenų žymą arba išlaikykite ją keisdami vartotojo vardą';
 
   @override
   String get fluxerTagUpdated => 'Naudotojo vardas atnaujintas';
 
   @override
-  String get fluxerTagUpdateFailed => 'Nepavyko atnaujinti Vartotojo vardas. Pabandykite dar kartą.';
+  String get fluxerTagUpdateFailed =>
+      'Nepavyko atnaujinti Vartotojo vardas. Pabandykite dar kartą.';
 
   @override
   String get continueAction => 'Tęsti';
@@ -1955,13 +2128,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get profileCustomizationTitle => 'Profilio tinkinimas';
 
   @override
-  String get profileCustomizationDescription => 'Redaguokite profilio išvaizdą ir matykite tiesioginę peržiūrą';
+  String get profileCustomizationDescription =>
+      'Redaguokite profilio išvaizdą ir matykite tiesioginę peržiūrą';
 
   @override
   String get usernameLabel => 'Naudotojo vardas';
 
   @override
-  String get claimAccountToChangeFluxerTag => 'Užregistruokite paskyrą, kad galėtumėte pakeisti naudotojo vardą';
+  String get claimAccountToChangeFluxerTag =>
+      'Užregistruokite paskyrą, kad galėtumėte pakeisti naudotojo vardą';
 
   @override
   String get changeFluxerTag => 'Keisti naudotojo vardą';
@@ -1972,7 +2147,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get changeUsernameAndTagHint => 'Pakeiskite savo vartotojo vardą ir 4 skaitmenų žymą';
+  String get changeUsernameAndTagHint =>
+      'Pakeiskite savo vartotojo vardą ir 4 skaitmenų žymą';
 
   @override
   String customTagSubscriptionWarning(String discriminator) {
@@ -1995,7 +2171,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get removeAvatar => 'Pašalinti avatarą';
 
   @override
-  String get avatarDescription => 'PNG, JPEG, WebP, GIF. Daugiausiai 10MB. Rekomenduojama: 512×512px';
+  String get avatarDescription =>
+      'PNG, JPEG, WebP, GIF. Daugiausiai 10MB. Rekomenduojama: 512×512px';
 
   @override
   String get bannerLabel => 'Reklamjuostė';
@@ -2007,22 +2184,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get removeBanner => 'Pašalinti reklamjuostę';
 
   @override
-  String get bannerDescription => 'PNG, JPEG, WebP, GIF. Daugiausiai 10MB. Minimalus: 960×540px (16:9)';
+  String get bannerDescription =>
+      'PNG, JPEG, WebP, GIF. Daugiausiai 10MB. Minimalus: 960×540px (16:9)';
 
   @override
   String get accentColorLabel => 'Akcento spalva';
 
   @override
-  String get accentColorDescription => 'Tinkina profilio kraštinės ir reklamjuostės spalvą';
+  String get accentColorDescription =>
+      'Tinkina profilio kraštinės ir reklamjuostės spalvą';
 
   @override
   String get aboutMeLabel => 'Apie mane';
 
   @override
-  String get aboutMeHelperText => 'Galite naudoti nuorodas, jaustukus ir „Markdown“ formatavimą.';
+  String get aboutMeHelperText =>
+      'Galite naudoti nuorodas, jaustukus ir „Markdown“ formatavimą.';
 
   @override
-  String get aboutMePlaceholder => 'Doc, I\'m from the future. I came here in a time machine that you invented. Now, I need your help to get back to the year 1985.';
+  String get aboutMePlaceholder =>
+      'Doc, I\'m from the future. I came here in a time machine that you invented. Now, I need your help to get back to the year 1985.';
 
   @override
   String get emojiPickerTitle => 'Jaustukai';
@@ -2031,13 +2212,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get profileBadgesSettingsTitle => 'Ženkleliai';
 
   @override
-  String get profileBadgesSettingsDescription => 'Pasirinkite, kuriuos ženklelius kiti mato jūsų profilyje.';
+  String get profileBadgesSettingsDescription =>
+      'Pasirinkite, kuriuos ženklelius kiti mato jūsų profilyje.';
 
   @override
   String get profileBadgesSettingsEmpty => 'Kol kas neturite ženklelių.';
 
   @override
-  String get profileBadgesSettingsLoadFailed => 'Nepavyko įkelti jūsų ženklelių.';
+  String get profileBadgesSettingsLoadFailed =>
+      'Nepavyko įkelti jūsų ženklelių.';
 
   @override
   String profileBadgesShowOnProfile(String badgeLabel) {
@@ -2066,19 +2249,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get profileBadgesVisionaryNumberNote => 'Rodoma tik tada, kai jūsų „Visionary“ ženklelis matomas ir nerodomas kaip prenumerata.';
+  String get profileBadgesVisionaryNumberNote =>
+      'Rodoma tik tada, kai jūsų „Visionary“ ženklelis matomas ir nerodomas kaip prenumerata.';
 
   @override
   String get plutoniumBadgePrivacyTitle => 'Premium ženkliuko privatumas';
 
   @override
-  String get plutoniumBadgePrivacyDescription => 'Valdykite, kaip jūsų Premium ženkliukas rodomas kitiems';
+  String get plutoniumBadgePrivacyDescription =>
+      'Valdykite, kaip jūsų Premium ženkliukas rodomas kitiems';
 
   @override
   String get hidePlutoniumBadgeLabel => 'Visai paslėpti Premium ženkliuką';
 
   @override
-  String get hidePlutoniumBadgeDescription => 'Visiškai paslėpkite savo Premium ženkliuką nuo kitų vartotojų';
+  String get hidePlutoniumBadgeDescription =>
+      'Visiškai paslėpkite savo Premium ženkliuką nuo kitų vartotojų';
 
   @override
   String get hidePlutoniumPurchaseDate => 'Paslėpti Premium pirkimo datą';
@@ -2089,13 +2275,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get hidePurchaseDateDescription => 'Pašalinkite savo Premium pirkimo datą iš ženkliuko';
+  String get hidePurchaseDateDescription =>
+      'Pašalinkite savo Premium pirkimo datą iš ženkliuko';
 
   @override
-  String get maskVisionaryAsSubscription => 'Rodyti „Visionary“ kaip prenumeratą';
+  String get maskVisionaryAsSubscription =>
+      'Rodyti „Visionary“ kaip prenumeratą';
 
   @override
-  String get maskVisionaryDescription => 'Rodyti „Visionary“ kaip įprastą prenumeratą';
+  String get maskVisionaryDescription =>
+      'Rodyti „Visionary“ kaip įprastą prenumeratą';
 
   @override
   String get hideVisionaryIdBadge => 'Slėpti Visionary ID ženklelį';
@@ -2125,13 +2314,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get operatorPassHideCount => 'Slėpti, kiek turite Operator Pass leidimų';
+  String get operatorPassHideCount =>
+      'Slėpti, kiek turite Operator Pass leidimų';
 
   @override
-  String get avatarDescriptionNonPremium => 'JPEG, PNG, WebP. Daugiausiai 10MB. Rekomenduojama: 512×512px. Animaciniams avatarams (GIF) reikia Premium.';
+  String get avatarDescriptionNonPremium =>
+      'JPEG, PNG, WebP. Daugiausiai 10MB. Rekomenduojama: 512×512px. Animaciniams avatarams (GIF) reikia Premium.';
 
   @override
-  String get bannerPlutoniumUpsell => 'Tinkinkite savo profilį su statiniu arba animuotu banerio paveikslėliu, kad jis išsiskirtų.';
+  String get bannerPlutoniumUpsell =>
+      'Tinkinkite savo profilį su statiniu arba animuotu banerio paveikslėliu, kad jis išsiskirtų.';
 
   @override
   String get getPlutonium => 'Gauti Premium';
@@ -2140,7 +2332,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get plutoniumNotAvailableTitle => 'Premium';
 
   @override
-  String get plutoniumNotSoldHere => 'Šioje programėlės versijoje Premium įsigyti negalima.';
+  String get plutoniumNotSoldHere =>
+      'Šioje programėlės versijoje Premium įsigyti negalima.';
 
   @override
   String get profilePreviewLabel => 'Peržiūra';
@@ -2157,7 +2350,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get unclaimedAccountTitle => 'Neužregistruota paskyra';
 
   @override
-  String get unclaimedAccountDescription => 'Jūsų paskyra dar nepareikalauta. Be el. pašto ir slaptažodžio galite prarasti prieigą. Pareikalaukite savo paskyros dabar, kad ją apsaugotumėte.';
+  String get unclaimedAccountDescription =>
+      'Jūsų paskyra dar nepareikalauta. Be el. pašto ir slaptažodžio galite prarasti prieigą. Pareikalaukite savo paskyros dabar, kad ją apsaugotumėte.';
 
   @override
   String get claimAccount => 'Užregistruoti paskyrą';
@@ -2169,13 +2363,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get profileTypeGlobal => 'Visuotinis profilis';
 
   @override
-  String get profileTypeGuildDescription => 'Redaguojate savo profilio nustatymus šiai bendruomenei. Šis profilis bus matomas tik šioje bendruomenėje ir pakeis jūsų visuotinį profilį.';
+  String get profileTypeGuildDescription =>
+      'Redaguojate savo profilio nustatymus šiai bendruomenei. Šis profilis bus matomas tik šioje bendruomenėje ir pakeis jūsų visuotinį profilį.';
 
   @override
   String get communityNicknameLabel => 'Bendruomenės slapyvardis';
 
   @override
-  String get perGuildPremiumUpsellText => 'Individualinių bendruomenių profilio, reklamjuostės, akcento spalvos ir biografijos tinkinimas reikalauja Premium. Bendruomenės slapyvardis ir įvardžiai yra nemokami visiems.';
+  String get perGuildPremiumUpsellText =>
+      'Individualinių bendruomenių profilio, reklamjuostės, akcento spalvos ir biografijos tinkinimas reikalauja Premium. Bendruomenės slapyvardis ir įvardžiai yra nemokami visiems.';
 
   @override
   String get avatarModeInherit => 'Naudoti visuotinį profilį';
@@ -2193,7 +2389,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get sudoTitle => 'Patvirtinkite savo tapatybę';
 
   @override
-  String get sudoDescription => 'Šis veiksmas reikalauja patvirtinimo, kad būtų galima tęsti.';
+  String get sudoDescription =>
+      'Šis veiksmas reikalauja patvirtinimo, kad būtų galima tęsti.';
 
   @override
   String get sudoAuthenticatorCode => 'Autentifikatoriaus kodas';
@@ -2205,16 +2402,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get sudoMethodTotp => 'Autentifikatorius';
 
   @override
-  String get sudoVerificationFailed => 'Patvirtinimas nepavyko. Bandykite dar kartą.';
+  String get sudoVerificationFailed =>
+      'Patvirtinimas nepavyko. Bandykite dar kartą.';
 
   @override
-  String get sudoWrongPassword => 'Slaptažodis neteisingas. Bandykite dar kartą.';
+  String get sudoWrongPassword =>
+      'Slaptažodis neteisingas. Bandykite dar kartą.';
 
   @override
   String get sudoEmailCodeSend => 'Atsiųsti kodą el. paštu';
 
   @override
-  String get sudoEmailCodeSent => 'Atsiuntėme 6 skaitmenų kodą į jūsų el. pašto adresą.';
+  String get sudoEmailCodeSent =>
+      'Atsiuntėme 6 skaitmenų kodą į jūsų el. pašto adresą.';
 
   @override
   String get sudoEmailCodeLabel => 'Kodas iš el. laiško';
@@ -2223,7 +2423,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get sudoEmailCodeResend => 'Siųsti naują kodą';
 
   @override
-  String get sudoSsoReauthHint => 'Prisijunkite dar kartą, kad patvirtintumėte, jog tai jūs.';
+  String get sudoSsoReauthHint =>
+      'Prisijunkite dar kartą, kad patvirtintumėte, jog tai jūs.';
 
   @override
   String get sudoSsoReauthButtonGeneric => 'Prisijunkite dar kartą';
@@ -2234,28 +2435,34 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get sudoSsoReauthWrongAccount => 'Prisijungei prie kitos paskyros. Prisijunk paskyra, kurią naudoji čia.';
+  String get sudoSsoReauthWrongAccount =>
+      'Prisijungei prie kitos paskyros. Prisijunk paskyra, kurią naudoji čia.';
 
   @override
-  String get sudoPasskeyUnavailable => 'Šios instancijos prieigos raktai šioje programėlėje neveikia. Naudokite autentifikavimo programėlę ar atsarginį kodą arba patvirtinkite žiniatinklyje.';
+  String get sudoPasskeyUnavailable =>
+      'Šios instancijos prieigos raktai šioje programėlėje neveikia. Naudokite autentifikavimo programėlę ar atsarginį kodą arba patvirtinkite žiniatinklyje.';
 
   @override
-  String get sudoPasskeyUnavailableOnLinux => 'This app can\'t use passkeys on Linux. Confirm this action on the web or on another device instead.';
+  String get sudoPasskeyUnavailableOnLinux =>
+      'This app can\'t use passkeys on Linux. Confirm this action on the web or on another device instead.';
 
   @override
   String get securityAccountTitle => 'Paskyra';
 
   @override
-  String get securityAccountDescription => 'Tvarkykite savo el. paštą, slaptažodį ir paskyros nustatymus';
+  String get securityAccountDescription =>
+      'Tvarkykite savo el. paštą, slaptažodį ir paskyros nustatymus';
 
   @override
   String get securitySectionTitle => 'Sauga';
 
   @override
-  String get securitySectionDescription => 'Apsaugokite savo paskyrą dviejų veiksnių autentifikavimu ir slaptažodžių tvarkytuvais';
+  String get securitySectionDescription =>
+      'Apsaugokite savo paskyrą dviejų veiksnių autentifikavimu ir slaptažodžių tvarkytuvais';
 
   @override
-  String get securitySectionDescriptionNoPasskeys => 'Apsaugokite savo paskyrą dviejų veiksnių autentifikavimu';
+  String get securitySectionDescriptionNoPasskeys =>
+      'Apsaugokite savo paskyrą dviejų veiksnių autentifikavimu';
 
   @override
   String get securityLoginEmailSectionTitle => 'El. pašto nustatymai';
@@ -2287,7 +2494,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get securityLoginPasswordSectionTitle => 'Slaptažodis';
 
   @override
-  String get securityLoginPasswordSectionDescription => 'Pakeiskite savo slaptažodį, kad jūsų paskyra būtų saugi';
+  String get securityLoginPasswordSectionDescription =>
+      'Pakeiskite savo slaptažodį, kad jūsų paskyra būtų saugi';
 
   @override
   String get securityLoginCurrentPasswordLabel => 'Dabartinis slaptažodis';
@@ -2298,7 +2506,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get securityLoginPasswordNeverChanged => 'Paskutinį kartą pakeista: Niekada';
+  String get securityLoginPasswordNeverChanged =>
+      'Paskutinį kartą pakeista: Niekada';
 
   @override
   String get securityLoginNoPasswordSet => 'Slaptažodis nenustatytas';
@@ -2313,7 +2522,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get passwordChangeTitle => 'Keisti slaptažodį';
 
   @override
-  String get passwordChangeIntroDescription => 'Prieš keičiant slaptažodį, atsiųsime patvirtinimo kodą į jūsų el. pašto adresą, kad patvirtintume jūsų tapatybę.';
+  String get passwordChangeIntroDescription =>
+      'Prieš keičiant slaptažodį, atsiųsime patvirtinimo kodą į jūsų el. pašto adresą, kad patvirtintume jūsų tapatybę.';
 
   @override
   String get passwordChangeStart => 'Pradėti';
@@ -2322,7 +2532,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get passwordChangeVerifyTitle => 'Patvirtinkite savo el. paštą';
 
   @override
-  String get passwordChangeVerifyDescription => 'Įveskite patvirtinimo kodą, išsiųstą į jūsų el. pašto adresą.';
+  String get passwordChangeVerifyDescription =>
+      'Įveskite patvirtinimo kodą, išsiųstą į jūsų el. pašto adresą.';
 
   @override
   String get passwordChangeVerificationCode => 'Patvirtinimo kodas';
@@ -2334,7 +2545,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get passwordChangeNewPasswordTitle => 'Nustatyti naują slaptažodį';
 
   @override
-  String get passwordChangeNewPasswordDescription => 'Įveskite savo naują slaptažodį žemiau.';
+  String get passwordChangeNewPasswordDescription =>
+      'Įveskite savo naują slaptažodį žemiau.';
 
   @override
   String get passwordChangeNewPassword => 'Naujas slaptažodis';
@@ -2358,22 +2570,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get emailChangeTitle => 'Keisti el. paštą';
 
   @override
-  String get emailChangeIntroDescription => 'Prieš keičiant el. pašto adresą, atsiųsime patvirtinimo kodus jūsų tapatybei patikrinti.';
+  String get emailChangeIntroDescription =>
+      'Prieš keičiant el. pašto adresą, atsiųsime patvirtinimo kodus jūsų tapatybei patikrinti.';
 
   @override
   String get emailChangeStart => 'Pradėti';
 
   @override
-  String get emailChangeVerifyOriginalTitle => 'Patvirtinti dabartinį el. paštą';
+  String get emailChangeVerifyOriginalTitle =>
+      'Patvirtinti dabartinį el. paštą';
 
   @override
-  String get emailChangeVerifyOriginalDescription => 'Įveskite patvirtinimo kodą, išsiųstą į jūsų dabartinį el. pašto adresą.';
+  String get emailChangeVerifyOriginalDescription =>
+      'Įveskite patvirtinimo kodą, išsiųstą į jūsų dabartinį el. pašto adresą.';
 
   @override
   String get emailChangeNewEmailTitle => 'Įveskite naują el. pašto adresą';
 
   @override
-  String get emailChangeNewEmailDescription => 'Įveskite naują el. pašto adresą, kurį norėtumėte naudoti.';
+  String get emailChangeNewEmailDescription =>
+      'Įveskite naują el. pašto adresą, kurį norėtumėte naudoti.';
 
   @override
   String get emailChangeNewEmailLabel => 'Naujas el. paštas';
@@ -2385,7 +2601,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get emailChangeVerifyNewTitle => 'Patvirtinti naują el. paštą';
 
   @override
-  String get emailChangeVerifyNewDescription => 'Įveskite patvirtinimo kodą, išsiųstą į jūsų naują el. pašto adresą.';
+  String get emailChangeVerifyNewDescription =>
+      'Įveskite patvirtinimo kodą, išsiųstą į jūsų naują el. pašto adresą.';
 
   @override
   String get emailChangeSuccess => 'El. paštas pakeistas';
@@ -2423,22 +2640,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get securityTfaSectionTitle => 'Dviejų veiksnių autentifikavimas';
 
   @override
-  String get securityTfaSectionDescription => 'Pridėkite papildomą saugumo lygį savo paskyrai';
+  String get securityTfaSectionDescription =>
+      'Pridėkite papildomą saugumo lygį savo paskyrai';
 
   @override
   String get securityTfaAuthenticatorApp => 'Autentifikavimo programa';
 
   @override
-  String get securityTfaAuthenticatorEnabled => 'Dviejų veiksnių autentifikavimas įjungtas';
+  String get securityTfaAuthenticatorEnabled =>
+      'Dviejų veiksnių autentifikavimas įjungtas';
 
   @override
-  String get securityTfaAuthenticatorDisabled => 'Naudokite autentifikavimo programėlę dviejų veiksnių autentifikavimo kodams generuoti';
+  String get securityTfaAuthenticatorDisabled =>
+      'Naudokite autentifikavimo programėlę dviejų veiksnių autentifikavimo kodams generuoti';
 
   @override
   String get securityTfaBackupCodes => 'Atsarginiai kodai';
 
   @override
-  String get securityTfaBackupCodesDescription => 'Peržiūrėkite ir tvarkykite atsarginius paskyros atkūrimo kodus';
+  String get securityTfaBackupCodesDescription =>
+      'Peržiūrėkite ir tvarkykite atsarginius paskyros atkūrimo kodus';
 
   @override
   String get securityTfaViewCodes => 'Peržiūrėti kodus';
@@ -2447,7 +2668,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get securityPasskeysSectionTitle => 'Prieigos raktai';
 
   @override
-  String get securityPasskeysSectionDescription => 'Naudokite passkeys prisijungimui be slaptažodžio ir dviejų veiksnių autentifikacijai';
+  String get securityPasskeysSectionDescription =>
+      'Naudokite passkeys prisijungimui be slaptažodžio ir dviejų veiksnių autentifikacijai';
 
   @override
   String get securityPasskeysRegistered => 'Registruoti prieigos raktai';
@@ -2497,28 +2719,33 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get securityPasskeyNameLabel => 'Prieigos rakto pavadinimas';
 
   @override
-  String get securityPasskeyNameHint => 'pvz., YubiKey, iPhone, darbinis kompiuteris';
+  String get securityPasskeyNameHint =>
+      'pvz., YubiKey, iPhone, darbinis kompiuteris';
 
   @override
   String get securityClaimTitle => 'Saugos funkcijos';
 
   @override
-  String get securityClaimDescription => 'Užregistruokite paskyrą, kad galėtumėte naudotis saugos funkcijomis, pvz., dviejų veiksnių autentifikavimu ir prieigos raktais.';
+  String get securityClaimDescription =>
+      'Užregistruokite paskyrą, kad galėtumėte naudotis saugos funkcijomis, pvz., dviejų veiksnių autentifikavimu ir prieigos raktais.';
 
   @override
-  String get securityVerifyEmailRequired => 'Turite patvirtinti savo el. pašto adresą, kad galėtumėte nustatyti dviejų veiksnių autentifikavimą arba slaptažodžių raktus.';
+  String get securityVerifyEmailRequired =>
+      'Turite patvirtinti savo el. pašto adresą, kad galėtumėte nustatyti dviejų veiksnių autentifikavimą arba slaptažodžių raktus.';
 
   @override
   String get totpEnableTitle => 'Nustatyti autentifikavimo programėlę';
 
   @override
-  String get totpEnableDescription => 'Nuskaitykite QR kodą savo autentifikavimo programėle, kad sukurtumėte kodus dviejų veiksnių autentifikavimui.';
+  String get totpEnableDescription =>
+      'Nuskaitykite QR kodą savo autentifikavimo programėle, kad sukurtumėte kodus dviejų veiksnių autentifikavimui.';
 
   @override
   String get totpEnableCodeLabel => 'Kodas';
 
   @override
-  String get totpEnableCodeHint => 'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės';
+  String get totpEnableCodeHint =>
+      'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės';
 
   @override
   String get totpEnableSuccess => 'Dviejų veiksnių autentifikavimas įjungtas';
@@ -2527,7 +2754,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get totpDisableTitle => 'Pašalinti autentifikavimo programėlę';
 
   @override
-  String get totpDisableDescription => 'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės, kad išjungtumėte dviejų veiksnių autentifikavimą.';
+  String get totpDisableDescription =>
+      'Įveskite 6 skaitmenų kodą iš savo autentifikavimo programėlės, kad išjungtumėte dviejų veiksnių autentifikavimą.';
 
   @override
   String get totpDisableSuccess => 'Dviejų veiksnių autentifikavimas išjungtas';
@@ -2536,7 +2764,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get backupCodesTitle => 'Atsarginiai kodai';
 
   @override
-  String get backupCodesWarning => 'Jei prarasite prieigą prie savo autentifikavimo programėlės ir neturėsite šių kodų, jūsų paskyra bus visam laikui užblokuota. Atsisiųskite arba nukopijuokite juos dabar ir saugiai laikykite.';
+  String get backupCodesWarning =>
+      'Jei prarasite prieigą prie savo autentifikavimo programėlės ir neturėsite šių kodų, jūsų paskyra bus visam laikui užblokuota. Atsisiųskite arba nukopijuokite juos dabar ir saugiai laikykite.';
 
   @override
   String get backupCodesCopy => 'Kopijuoti';
@@ -2545,7 +2774,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get backupCodesCopied => 'Atsarginiai kodai nukopijuoti į iškarpinę';
 
   @override
-  String get backupCodesAcknowledge => 'Atsisiunčiau arba nukopijavau savo atsarginius kodus ir saugiai juos laikau.';
+  String get backupCodesAcknowledge =>
+      'Atsisiunčiau arba nukopijavau savo atsarginius kodus ir saugiai juos laikau.';
 
   @override
   String get backupCodesDone => 'Atlikta';
@@ -2554,25 +2784,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get dangerZoneSectionTitle => 'Pavojinga zona';
 
   @override
-  String get dangerZoneSectionDescription => 'Neatšaukiami ir destruktyvūs veiksmai';
+  String get dangerZoneSectionDescription =>
+      'Neatšaukiami ir destruktyvūs veiksmai';
 
   @override
   String get dangerZoneDisableTitle => 'Išjungti paskyrą';
 
   @override
-  String get dangerZoneDisableDescription => 'Laikinai išjungti paskyrą. Vėliau galėsite ją vėl suaktyvinti prisijungę.';
+  String get dangerZoneDisableDescription =>
+      'Laikinai išjungti paskyrą. Vėliau galėsite ją vėl suaktyvinti prisijungę.';
 
   @override
-  String get dangerZoneDeleteEntryDescription => 'Ištrinkite savo paskyrą ir asmens duomenis. Taip pat galite ištrinti savo žinutes.';
+  String get dangerZoneDeleteEntryDescription =>
+      'Ištrinkite savo paskyrą ir asmens duomenis. Taip pat galite ištrinti savo žinutes.';
 
   @override
-  String get dangerZoneDeleteIntro => 'Jūsų paskyra, profilis ir asmens duomenys ištrinami. Žinutės, kurių neištrinsite, liks ten, kur jas išsiuntėte, be jūsų vardo ar profilio.';
+  String get dangerZoneDeleteIntro =>
+      'Jūsų paskyra, profilis ir asmens duomenys ištrinami. Žinutės, kurių neištrinsite, liks ten, kur jas išsiuntėte, be jūsų vardo ar profilio.';
 
   @override
   String get dangerZoneDeleteMessagesLabel => 'Taip pat ištrinti mano žinutes';
 
   @override
-  String get dangerZoneDeleteMessagesHint => 'Kartu su paskyra ištrinamos visos žinutės, kurias išsiuntėte DM, grupės DM ir bendruomenėse.';
+  String get dangerZoneDeleteMessagesHint =>
+      'Kartu su paskyra ištrinamos visos žinutės, kurias išsiuntėte DM, grupės DM ir bendruomenėse.';
 
   @override
   String dangerZoneDeleteExportHint(String privacyDashboard) {
@@ -2583,13 +2818,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get dangerZoneDeleteLater => 'Ištrinti po 14 dienų';
 
   @override
-  String get dangerZoneDeleteLaterHint => 'Ištrynimą galite atšaukti prisijungę per šias 14 dienų.';
+  String get dangerZoneDeleteLaterHint =>
+      'Ištrynimą galite atšaukti prisijungę per šias 14 dienų.';
 
   @override
   String get dangerZoneDeleteSchedule => 'Suplanuoti ištrynimą';
 
   @override
-  String get dangerZoneDeleteScheduleHint => 'Jūsų paskyra ištrinama pasibaigus šios instancijos laukimo laikotarpiui. Jei prisijungsite iki tol, ištrynimas bus atšauktas.';
+  String get dangerZoneDeleteScheduleHint =>
+      'Jūsų paskyra ištrinama pasibaigus šios instancijos laukimo laikotarpiui. Jei prisijungsite iki tol, ištrynimas bus atšauktas.';
 
   @override
   String get dangerZoneDeleteNow => 'Ištrinti dabar';
@@ -2598,34 +2835,42 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get dangerZoneDeleteNowConfirmTitle => 'Ištrinti paskyrą dabar?';
 
   @override
-  String get dangerZoneDeleteNowConfirmBody => 'Jūsų paskyra ištrinama iš karto ir jos atkurti nebus galima.';
+  String get dangerZoneDeleteNowConfirmBody =>
+      'Jūsų paskyra ištrinama iš karto ir jos atkurti nebus galima.';
 
   @override
-  String get dangerZoneDeleteAppStoreBilling => 'Jūsų Premium prenumeratą apmokestina Apple. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite App Store.';
+  String get dangerZoneDeleteAppStoreBilling =>
+      'Jūsų Premium prenumeratą apmokestina Apple. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite App Store.';
 
   @override
-  String get dangerZoneDeleteGooglePlayBilling => 'Jūsų Premium prenumeratą apmokestina Google Play. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite Google Play.';
+  String get dangerZoneDeleteGooglePlayBilling =>
+      'Jūsų Premium prenumeratą apmokestina Google Play. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite Google Play.';
 
   @override
-  String get dangerZoneDisableConfirmDescription => 'Išjungus paskyrą, būsite atsijungę iš visų sesijų. Bet kuriuo metu galėsite vėl aktyvuoti paskyrą prisijungę.';
+  String get dangerZoneDisableConfirmDescription =>
+      'Išjungus paskyrą, būsite atsijungę iš visų sesijų. Bet kuriuo metu galėsite vėl aktyvuoti paskyrą prisijungę.';
 
   @override
   String get dangerZoneDeleteTitle => 'Ištrinti paskyrą';
 
   @override
-  String get dangerZoneDeleteCannotDeleteAccount => 'Negalima ištrinti paskyros';
+  String get dangerZoneDeleteCannotDeleteAccount =>
+      'Negalima ištrinti paskyros';
 
   @override
-  String get dangerZoneDeleteOwnsCommunitiesList => 'Esate šių bendruomenių savininkas. Prieš ištrindami paskyrą, kiekvieną jų ištrinkite arba perduokite kitam nariui.';
+  String get dangerZoneDeleteOwnsCommunitiesList =>
+      'Esate šių bendruomenių savininkas. Prieš ištrindami paskyrą, kiekvieną jų ištrinkite arba perduokite kitam nariui.';
 
   @override
-  String get dangerZoneDeleteOwnedCommunitiesHelp => 'Bakstelėkite bendruomenę, kad atidarytumėte jos nustatymus. „Ištrinti bendruomenę“ yra apačioje. Norėdami ją perduoti, atidarykite „Nariai“, bakstelėkite narį, jo profilyje bakstelėkite tris taškus ir pasirinkite „Perduoti nuosavybę“.';
+  String get dangerZoneDeleteOwnedCommunitiesHelp =>
+      'Bakstelėkite bendruomenę, kad atidarytumėte jos nustatymus. „Ištrinti bendruomenę“ yra apačioje. Norėdami ją perduoti, atidarykite „Nariai“, bakstelėkite narį, jo profilyje bakstelėkite tris taškus ir pasirinkite „Perduoti nuosavybę“.';
 
   @override
   String get claimAccountTitle => 'Užregistruokite paskyrą';
 
   @override
-  String get claimAccountDescription => 'Užregistruokite paskyrą pridėdami el. pašto adresą ir slaptažodį. Prieš baigiant atsiųsime patvirtinimo kodą jūsų el. pašto adresui patvirtinti.';
+  String get claimAccountDescription =>
+      'Užregistruokite paskyrą pridėdami el. pašto adresą ir slaptažodį. Prieš baigiant atsiųsime patvirtinimo kodą jūsų el. pašto adresui patvirtinti.';
 
   @override
   String get claimAccountEmailLabel => 'El. paštas';
@@ -2637,7 +2882,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get claimAccountSendCode => 'Siųsti kodą';
 
   @override
-  String get claimAccountVerifyDescription => 'Įveskite kodą, kurį išsiuntėme jūsų el. paštu, kad jį patvirtintumėte. Jūsų slaptažodis bus nustatytas, kai kodas bus patvirtintas.';
+  String get claimAccountVerifyDescription =>
+      'Įveskite kodą, kurį išsiuntėme jūsų el. paštu, kad jį patvirtintumėte. Jūsų slaptažodis bus nustatytas, kai kodas bus patvirtintas.';
 
   @override
   String get claimAccountSuccess => 'Paskyra sėkmingai užregistruota';
@@ -2646,7 +2892,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get genericError => 'Įvyko klaida';
 
   @override
-  String get networkErrorMessage => 'Panašu, kad kilo problemų. Pabandykite dar kartą.';
+  String get networkErrorMessage =>
+      'Panašu, kad kilo problemų. Pabandykite dar kartą.';
 
   @override
   String get invalidCode => 'Neteisingas kodas';
@@ -2798,7 +3045,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get authorizedAppsEmptyTitle => 'Nėra įgaliotųjų programų';
 
   @override
-  String get authorizedAppsEmptyDescription => 'Dar nesuteikėte jokiai programai prieigos prie savo paskyros.';
+  String get authorizedAppsEmptyDescription =>
+      'Dar nesuteikėte jokiai programai prieigos prie savo paskyros.';
 
   @override
   String get authorizedAppsLoadError => 'Nepavyko įkelti įgaliotųjų programų';
@@ -2823,22 +3071,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get authorizedAppsScopeIdentify => 'Pasiekti pagrindinę profilio informaciją (naudotojo vardą, avatarą ir kt.)';
+  String get authorizedAppsScopeIdentify =>
+      'Pasiekti pagrindinę profilio informaciją (naudotojo vardą, avatarą ir kt.)';
 
   @override
   String get authorizedAppsScopeEmail => 'Peržiūrėti el. pašto adresą';
 
   @override
-  String get authorizedAppsScopeGuilds => 'Peržiūrėkite bendruomenes, kurių esate narys';
+  String get authorizedAppsScopeGuilds =>
+      'Peržiūrėkite bendruomenes, kurių esate narys';
 
   @override
   String get authorizedAppsScopeConnections => 'Peržiūrėti susietas paskyras';
 
   @override
-  String get authorizedAppsScopeBot => 'Pridėti botą į bendruomenę su prašomais leidimais';
+  String get authorizedAppsScopeBot =>
+      'Pridėti botą į bendruomenę su prašomais leidimais';
 
   @override
-  String get authorizedAppsScopeAdmin => 'Pasiekti administracinius galinius taškus';
+  String get authorizedAppsScopeAdmin =>
+      'Pasiekti administracinius galinius taškus';
 
   @override
   String get applicationsTitle => 'Programos';
@@ -2850,7 +3102,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsCreateSubmit => 'Sukurti';
 
   @override
-  String get applicationsCreateClaimTooltip => 'Norėdami kurti programas, užregistruokite paskyrą.';
+  String get applicationsCreateClaimTooltip =>
+      'Norėdami kurti programas, užregistruokite paskyrą.';
 
   @override
   String applicationsDocsLink(String domain) {
@@ -2861,7 +3114,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsLoadError => 'Nepavyko įkelti programų';
 
   @override
-  String get applicationsLoadErrorDescription => 'Patikrinkite ryšį ir bandykite dar kartą.';
+  String get applicationsLoadErrorDescription =>
+      'Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
   String get applicationsEmptyTitle => 'Dar nėra programų';
@@ -2892,7 +3146,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsDetailLoadError => 'Nepavyko įkelti šios programos';
 
   @override
-  String get applicationsDetailLoadErrorDescription => 'Bandyti dar kartą arba grįžti į programų sąrašą.';
+  String get applicationsDetailLoadErrorDescription =>
+      'Bandyti dar kartą arba grįžti į programų sąrašą.';
 
   @override
   String get applicationsId => 'Programos ID';
@@ -2904,7 +3159,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsSecretsTitle => 'Paslaptys ir prieigos raktai';
 
   @override
-  String get applicationsSecretsDescription => 'Saugokite juos. Sugeneravus iš naujo, esamos integracijos nutrūks.';
+  String get applicationsSecretsDescription =>
+      'Saugokite juos. Sugeneravus iš naujo, esamos integracijos nutrūks.';
 
   @override
   String get applicationsClientSecret => 'Kliento paslaptis';
@@ -2916,43 +3172,54 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsRegenerate => 'Generuoti iš naujo';
 
   @override
-  String get applicationsRegenerateClientSecretTitle => 'Iš naujo generuoti kliento paslaptį?';
+  String get applicationsRegenerateClientSecretTitle =>
+      'Iš naujo generuoti kliento paslaptį?';
 
   @override
-  String get applicationsRegenerateBotTokenTitle => 'Iš naujo sugeneruoti boto prieigos raktą?';
+  String get applicationsRegenerateBotTokenTitle =>
+      'Iš naujo sugeneruoti boto prieigos raktą?';
 
   @override
-  String get applicationsRegenerateClientSecretDescription => 'Sugeneravus iš naujo, dabartinė paslaptis taps negaliojanti. Atnaujinkite visą kodą, kuriame naudojama sena reikšmė.';
+  String get applicationsRegenerateClientSecretDescription =>
+      'Sugeneravus iš naujo, dabartinė paslaptis taps negaliojanti. Atnaujinkite visą kodą, kuriame naudojama sena reikšmė.';
 
   @override
-  String get applicationsRegenerateBotTokenDescription => 'Sugeneravus iš naujo, dabartinis prieigos raktas taps nebegaliojantis. Atnaujinkite visą kodą, kuriame naudojama sena reikšmė.';
+  String get applicationsRegenerateBotTokenDescription =>
+      'Sugeneravus iš naujo, dabartinis prieigos raktas taps nebegaliojantis. Atnaujinkite visą kodą, kuriame naudojama sena reikšmė.';
 
   @override
-  String get applicationsClientSecretRegenerated => 'Kliento paslaptis sugeneruota iš naujo. Atnaujinkite visą kodą, kuriame naudojama senoji paslaptis.';
+  String get applicationsClientSecretRegenerated =>
+      'Kliento paslaptis sugeneruota iš naujo. Atnaujinkite visą kodą, kuriame naudojama senoji paslaptis.';
 
   @override
-  String get applicationsBotTokenRegenerated => 'Boto prieigos raktas iš naujo sugeneruotas. Atnaujinkite visą kodą, kuriame naudojamas senas raktas.';
+  String get applicationsBotTokenRegenerated =>
+      'Boto prieigos raktas iš naujo sugeneruotas. Atnaujinkite visą kodą, kuriame naudojamas senas raktas.';
 
   @override
-  String get applicationsRegenerateFailed => 'Nepavyko iš naujo sugeneruoti paslapties';
+  String get applicationsRegenerateFailed =>
+      'Nepavyko iš naujo sugeneruoti paslapties';
 
   @override
   String get applicationsInfoTitle => 'Programos informacija';
 
   @override
-  String get applicationsInfoDescription => 'Pagrindiniai nustatymai ir leidžiami nukreipimo URI.';
+  String get applicationsInfoDescription =>
+      'Pagrindiniai nustatymai ir leidžiami nukreipimo URI.';
 
   @override
   String get applicationsPublicBot => 'Viešasis botas';
 
   @override
-  String get applicationsPublicBotDescription => 'Leisti bet kam pakviesti šį botą į savo bendruomenes.';
+  String get applicationsPublicBotDescription =>
+      'Leisti bet kam pakviesti šį botą į savo bendruomenes.';
 
   @override
-  String get applicationsRequireCodeGrant => 'Reikalauti „OAuth2“ kodo suteikimo';
+  String get applicationsRequireCodeGrant =>
+      'Reikalauti „OAuth2“ kodo suteikimo';
 
   @override
-  String get applicationsRequireCodeGrantDescription => 'Kviečiant šį botą, reikalingas nukreipimo URI ir autorizacijos kodas.';
+  String get applicationsRequireCodeGrantDescription =>
+      'Kviečiant šį botą, reikalingas nukreipimo URI ir autorizacijos kodas.';
 
   @override
   String get applicationsRedirectUris => 'Nukreipimo URI';
@@ -2967,7 +3234,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsBotProfileTitle => 'Boto profilis';
 
   @override
-  String get applicationsBotProfileDescription => 'Jūsų boto avataras, žyma ir išsami profilio informacija.';
+  String get applicationsBotProfileDescription =>
+      'Jūsų boto avataras, žyma ir išsami profilio informacija.';
 
   @override
   String get applicationsBotAvatar => 'Boto avataras';
@@ -2976,10 +3244,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsUsernameRequired => 'Reikalingas naudotojo vardas';
 
   @override
-  String get applicationsUsernameTooLong => 'Naudotojo vardas turi būti ne ilgesnis nei 32 simboliai';
+  String get applicationsUsernameTooLong =>
+      'Naudotojo vardas turi būti ne ilgesnis nei 32 simboliai';
 
   @override
-  String get applicationsUsernameInvalid => 'Naudotojo vardą gali sudaryti tik raidės, skaičiai ir apatiniai brūkšniai';
+  String get applicationsUsernameInvalid =>
+      'Naudotojo vardą gali sudaryti tik raidės, skaičiai ir apatiniai brūkšniai';
 
   @override
   String get applicationsBotUsername => 'Boto naudotojo vardas';
@@ -2991,7 +3261,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsBotBio => 'Boto biografija';
 
   @override
-  String get applicationsBotBioHint => 'Naudingas botas, kuris daro nuostabius dalykus!';
+  String get applicationsBotBioHint =>
+      'Naudingas botas, kuris daro nuostabius dalykus!';
 
   @override
   String get applicationsNoBotBanner => 'Nėra boto reklamjuostės';
@@ -3000,19 +3271,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsFriendlyBot => 'Draugiškas botas';
 
   @override
-  String get applicationsFriendlyBotDescription => 'Leisti naudotojams siųsti šiam botui draugystės užklausas, kurias reikės patvirtinti rankiniu būdu.';
+  String get applicationsFriendlyBotDescription =>
+      'Leisti naudotojams siųsti šiam botui draugystės užklausas, kurias reikės patvirtinti rankiniu būdu.';
 
   @override
-  String get applicationsManualFriendApproval => 'Reikalauti rankinio draugystės patvirtinimo';
+  String get applicationsManualFriendApproval =>
+      'Reikalauti rankinio draugystės patvirtinimo';
 
   @override
-  String get applicationsManualFriendApprovalDescription => 'Šiam botui siunčiamos draugystės užklausos turi būti patvirtintos rankiniu būdu.';
+  String get applicationsManualFriendApprovalDescription =>
+      'Šiam botui siunčiamos draugystės užklausos turi būti patvirtintos rankiniu būdu.';
 
   @override
   String get applicationsOauthBuilderTitle => 'OAuth2 URL kūrimo priemonė';
 
   @override
-  String get applicationsOauthBuilderDescription => 'Sukurkite autorizavimo URL su sritimis ir leidimais.';
+  String get applicationsOauthBuilderDescription =>
+      'Sukurkite autorizavimo URL su sritimis ir leidimais.';
 
   @override
   String get applicationsScopes => 'Leidimų sritys';
@@ -3024,10 +3299,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsSelectRedirectUri => 'Pasirinkite nukreipimo URI';
 
   @override
-  String get applicationsRedirectRequiredCodeGrant => 'Nukreipimo URI yra privalomas, nes šiam botui reikalingas OAuth2 kodo suteikimas.';
+  String get applicationsRedirectRequiredCodeGrant =>
+      'Nukreipimo URI yra privalomas, nes šiam botui reikalingas OAuth2 kodo suteikimas.';
 
   @override
-  String get applicationsRedirectRequiredScopes => 'Nukreipimo URI būtinas, kai naudojama ne tik boto leidimų sritis.';
+  String get applicationsRedirectRequiredScopes =>
+      'Nukreipimo URI būtinas, kai naudojama ne tik boto leidimų sritis.';
 
   @override
   String get applicationsBotPermissions => 'boto leidimai';
@@ -3036,7 +3313,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsAuthorizeUrl => 'Autorizavimo URL';
 
   @override
-  String get applicationsAuthorizeUrlPlaceholder => 'Pasirinkite leidimų sritis (ir nukreipimo URI, jei reikia)';
+  String get applicationsAuthorizeUrlPlaceholder =>
+      'Pasirinkite leidimų sritis (ir nukreipimo URI, jei reikia)';
 
   @override
   String get applicationsCopyAuthorizeUrl => 'Kopijuoti autorizavimo URL';
@@ -3048,10 +3326,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsDangerTitle => 'Pavojinga zona';
 
   @override
-  String get applicationsDangerSubtitle => 'To negalima anuliuoti. Pašalinus programą, taip pat ištrinamas ir jos botas.';
+  String get applicationsDangerSubtitle =>
+      'To negalima anuliuoti. Pašalinus programą, taip pat ištrinamas ir jos botas.';
 
   @override
-  String get applicationsDangerHelper => 'Ištrynus programą, ji ir jos prisijungimo duomenys bus visam laikui pašalinti.';
+  String get applicationsDangerHelper =>
+      'Ištrynus programą, ji ir jos prisijungimo duomenys bus visam laikui pašalinti.';
 
   @override
   String get applicationsDelete => 'Ištrinti programą';
@@ -3074,19 +3354,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get applicationsSearchBots => 'Programos ir botai';
 
   @override
-  String get applicationsSearchBotsDescription => 'Kurkite ir tvarkykite savo paskyros programas ir botus';
+  String get applicationsSearchBotsDescription =>
+      'Kurkite ir tvarkykite savo paskyros programas ir botus';
 
   @override
-  String get applicationsSearchInfoDescription => 'Redaguoti pagrindinius programos nustatymus ir nukreipimo URI';
+  String get applicationsSearchInfoDescription =>
+      'Redaguoti pagrindinius programos nustatymus ir nukreipimo URI';
 
   @override
-  String get applicationsSearchBotProfileDescription => 'Redaguoti boto avatarą, žymą, biografiją, reklamjuostę ir draugystės užklausų elgseną';
+  String get applicationsSearchBotProfileDescription =>
+      'Redaguoti boto avatarą, žymą, biografiją, reklamjuostę ir draugystės užklausų elgseną';
 
   @override
-  String get applicationsSearchOauthDescription => 'Sukurti autorizavimo URL su aprėptimis, nukreipimais ir boto leidimais';
+  String get applicationsSearchOauthDescription =>
+      'Sukurti autorizavimo URL su aprėptimis, nukreipimais ir boto leidimais';
 
   @override
-  String get applicationsSearchSecretsDescription => 'Peržiūrėti ir iš naujo sugeneruoti kliento paslaptis ir boto prieigos raktus';
+  String get applicationsSearchSecretsDescription =>
+      'Peržiūrėti ir iš naujo sugeneruoti kliento paslaptis ir boto prieigos raktus';
 
   @override
   String get applicationsSearchBotsKeyword => 'Botai';
@@ -3098,7 +3383,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get blockedUsersTitle => 'Užblokuoti naudotojai';
 
   @override
-  String get blockedUsersDescription => 'Užblokuoti naudotojai negali siųsti jums draugystės užklausų ar tiesiogiai rašyti žinučių.';
+  String get blockedUsersDescription =>
+      'Užblokuoti naudotojai negali siųsti jums draugystės užklausų ar tiesiogiai rašyti žinučių.';
 
   @override
   String get blockedUsersEmptyTitle => 'Nėra užblokuotų naudotojų';
@@ -3168,7 +3454,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String userProfilePremiumSubscriberSinceTooltip(String premiumProductFullName, String date) {
+  String userProfilePremiumSubscriberSinceTooltip(
+    String premiumProductFullName,
+    String date,
+  ) {
     return '$premiumProductFullName prenumeratorius nuo $date';
   }
 
@@ -3178,7 +3467,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String userProfileVisionaryBadgeSinceTooltip(String productName, String date) {
+  String userProfileVisionaryBadgeSinceTooltip(
+    String productName,
+    String date,
+  ) {
     return '$productName Visionary nuo $date';
   }
 
@@ -3258,7 +3550,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get userProfileNoRolesInCommunity => 'Šis naudotojas neturi vaidmenų šioje bendruomenėje.';
+  String get userProfileNoRolesInCommunity =>
+      'Šis naudotojas neturi vaidmenų šioje bendruomenėje.';
 
   @override
   String memberRolesNoRolesYet(String rolesSettingsPath) {
@@ -3311,7 +3604,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get profileLocalTimeNotSet => 'Nenustatyta';
 
   @override
-  String profileLocalTimePrivacyNote(String timezoneIdentifierExample, String productName) {
+  String profileLocalTimePrivacyNote(
+    String timezoneIdentifierExample,
+    String productName,
+  ) {
     return 'Kiti žmonės mato tik jūsų dabartinį UTC poslinkį, kai nusprendžiate dalytis profilio vietiniu laiku. Jie nemato tikslaus jūsų laiko juostos identifikatoriaus, pavyzdžiui, $timezoneIdentifierExample. $productName šį identifikatorių saugo tik tam, kad poslinkis būtų automatiškai atnaujintas pasikeitus vasaros laikui.';
   }
 
@@ -3319,19 +3615,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get profileLocalTimePrivacyEveryone => 'Visi';
 
   @override
-  String get profileLocalTimePrivacyEveryoneDesc => 'Leisti visiems, kurie gali matyti visą jūsų profilį, matyti jūsų vietos laiką';
+  String get profileLocalTimePrivacyEveryoneDesc =>
+      'Leisti visiems, kurie gali matyti visą jūsų profilį, matyti jūsų vietos laiką';
 
   @override
   String get profileLocalTimePrivacyFriends => 'Draugai';
 
   @override
-  String get profileLocalTimePrivacyFriendsDesc => 'Leisti draugams matyti jūsų profilio vietinį laiką';
+  String get profileLocalTimePrivacyFriendsDesc =>
+      'Leisti draugams matyti jūsų profilio vietinį laiką';
 
   @override
   String get profileLocalTimePrivacyCommunityMembers => 'Bendruomenės nariai';
 
   @override
-  String get profileLocalTimePrivacyCommunityMembersDesc => 'Leisti bendruomenių, kuriose esate, nariams matyti jūsų profilio vietinį laiką';
+  String get profileLocalTimePrivacyCommunityMembersDesc =>
+      'Leisti bendruomenių, kuriose esate, nariams matyti jūsų profilio vietinį laiką';
 
   @override
   String get userProfileSameTimeAsYou => 'Toks pat laikas kaip ir jūsų';
@@ -3396,7 +3695,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userProfileViewMainProfile => 'Peržiūrėti pagrindinį profilį';
 
   @override
-  String get userProfileViewCommunityProfile => 'Peržiūrėti bendruomenės profilį';
+  String get userProfileViewCommunityProfile =>
+      'Peržiūrėti bendruomenės profilį';
 
   @override
   String get userProfileBlockUser => 'Blokuoti naudotoją';
@@ -3469,7 +3769,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get userProfileRemoveTimeoutConfirmTitle => 'Panaikinti pranešimų siuntimo apribojimą?';
+  String get userProfileRemoveTimeoutConfirmTitle =>
+      'Panaikinti pranešimų siuntimo apribojimą?';
 
   @override
   String userProfileRemoveTimeoutConfirmDescription(String username) {
@@ -3493,7 +3794,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userProfileBanDurationLabel => 'Užblokavimo trukmė';
 
   @override
-  String get userProfileBanCustomSecondsLabel => 'Pasirinktinė trukmė (sekundėmis)';
+  String get userProfileBanCustomSecondsLabel =>
+      'Pasirinktinė trukmė (sekundėmis)';
 
   @override
   String userProfileBanCustomSecondsHelper(int min, int max) {
@@ -3636,10 +3938,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get typingIndicatorHandful => 'Keletas entuziastingų rašytojų ruošiasi...';
+  String get typingIndicatorHandful =>
+      'Keletas entuziastingų rašytojų ruošiasi...';
 
   @override
-  String get typingIndicatorSymphony => 'Prasidėjo klavišų daužymo simfonija...';
+  String get typingIndicatorSymphony =>
+      'Prasidėjo klavišų daužymo simfonija...';
 
   @override
   String get typingIndicatorFiesta => 'Čia vyksta tikra rašymo fiesta!';
@@ -3794,7 +4098,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get linkedDevicesTitle => 'Mano įrenginiai';
 
   @override
-  String get linkedDevicesDescription => 'Peržiūrėkite visus įrenginius, kurie šiuo metu yra prisijungę prie jūsų paskyros. Atšaukite visus seansus, kurių neatpažįstate.';
+  String get linkedDevicesDescription =>
+      'Peržiūrėkite visus įrenginius, kurie šiuo metu yra prisijungę prie jūsų paskyros. Atšaukite visus seansus, kurių neatpažįstate.';
 
   @override
   String get linkedDevicesCurrentDevice => 'Šis įrenginys';
@@ -3843,33 +4148,39 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get linkedDevicesSignOutAllSheetTitle => 'Atsijungti nuo visų kitų įrenginių';
+  String get linkedDevicesSignOutAllSheetTitle =>
+      'Atsijungti nuo visų kitų įrenginių';
 
   @override
   String linkedDevicesSignOutSheetDescription(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Tai atjungtų pasirinktus įrenginius nuo jūsų paskyros. Jums reikės vėl prisijungti prie tų įrenginių.',
-      one: 'Tai atjungtų pasirinktą įrenginį nuo jūsų paskyros. Jums reikės vėl prisijungti prie to įrenginio.',
+      other:
+          'Tai atjungtų pasirinktus įrenginius nuo jūsų paskyros. Jums reikės vėl prisijungti prie tų įrenginių.',
+      one:
+          'Tai atjungtų pasirinktą įrenginį nuo jūsų paskyros. Jums reikės vėl prisijungti prie to įrenginio.',
     );
     return '$_temp0';
   }
 
   @override
-  String get linkedDevicesSignOutAllSheetDescription => 'Tai atjungtų pasirinktus įrenginius nuo jūsų paskyros. Jums reikės vėl prisijungti prie tų įrenginių.';
+  String get linkedDevicesSignOutAllSheetDescription =>
+      'Tai atjungtų pasirinktus įrenginius nuo jūsų paskyros. Jums reikės vėl prisijungti prie tų įrenginių.';
 
   @override
   String get linkedDevicesSignOutConfirm => 'Tęsti';
 
   @override
-  String get linkedDevicesLogoutDisclaimer => 'Jums reikės vėl prisijungti prie visų atjungtų įrenginių';
+  String get linkedDevicesLogoutDisclaimer =>
+      'Jums reikės vėl prisijungti prie visų atjungtų įrenginių';
 
   @override
   String get linkedDevicesLoadErrorTitle => 'Tinklo klaida';
 
   @override
-  String get linkedDevicesLoadErrorDescription => 'Kyla problemų jungiantis prie laiko-erdvės kontinuumo. Patikrinkite savo ryšį ir bandykite dar kartą.';
+  String get linkedDevicesLoadErrorDescription =>
+      'Kyla problemų jungiantis prie laiko-erdvės kontinuumo. Patikrinkite savo ryšį ir bandykite dar kartą.';
 
   @override
   String linkedDevicesRevokeSuccess(int count) {
@@ -3883,7 +4194,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get linkedDevicesRevokeError => 'Nepavyko atsijungti. Bandykite dar kartą.';
+  String get linkedDevicesRevokeError =>
+      'Nepavyko atsijungti. Bandykite dar kartą.';
 
   @override
   String get linkedDevicesUnknownOs => 'Nežinoma OS';
@@ -3968,7 +4280,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelNoSendPermissionHint => 'Negalite siųsti žinučių šiame kanale.';
+  String get channelNoSendPermissionHint =>
+      'Negalite siųsti žinučių šiame kanale.';
 
   @override
   String systemDmComposerBarrier(String productName) {
@@ -3976,28 +4289,35 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelComposerBarrierGuildSendDisabled => 'Šioje bendruomenėje žinučių siuntimas laikinai pristabdytas.';
+  String get channelComposerBarrierGuildSendDisabled =>
+      'Šioje bendruomenėje žinučių siuntimas laikinai pristabdytas.';
 
   @override
-  String get channelComposerBarrierTimedOut => 'Jums taikomas laikinas apribojimas. Žinučių siuntimas, reakcijos ir balso funkcijos pristabdytos, kol apribojimas baigsis.';
+  String get channelComposerBarrierTimedOut =>
+      'Jums taikomas laikinas apribojimas. Žinučių siuntimas, reakcijos ir balso funkcijos pristabdytos, kol apribojimas baigsis.';
 
   @override
-  String get channelComposerBarrierUnclaimedAccount => 'Kad galėtumėte siųsti žinutes šioje bendruomenėje, turite užregistruoti savo paskyrą.';
+  String get channelComposerBarrierUnclaimedAccount =>
+      'Kad galėtumėte siųsti žinutes šioje bendruomenėje, turite užregistruoti savo paskyrą.';
 
   @override
-  String get channelComposerBarrierUnverifiedEmail => 'Kad galėtumėte siųsti žinutes šioje bendruomenėje, turite patvirtinti savo el. pašto adresą.';
+  String get channelComposerBarrierUnverifiedEmail =>
+      'Kad galėtumėte siųsti žinutes šioje bendruomenėje, turite patvirtinti savo el. pašto adresą.';
 
   @override
-  String get channelComposerBarrierAccountTooNew => 'Jūsų paskyra per nauja, kad galėtų siųsti žinutes šioje bendruomenėje.';
+  String get channelComposerBarrierAccountTooNew =>
+      'Jūsų paskyra per nauja, kad galėtų siųsti žinutes šioje bendruomenėje.';
 
   @override
-  String get channelComposerBarrierNotMemberLongEnough => 'Dar nepakankamai ilgai esate šios bendruomenės narys, kad galėtumėte siųsti žinutes.';
+  String get channelComposerBarrierNotMemberLongEnough =>
+      'Dar nepakankamai ilgai esate šios bendruomenės narys, kad galėtumėte siųsti žinutes.';
 
   @override
   String get channelComposerBarrierVerifyEmail => 'Patvirtinti el. paštą';
 
   @override
-  String get accountLimitedNotice => 'Žinučių siuntimas jūsų paskyroje pristabdytas. Peržiūrėkite el. paštą: tęsti galėsite atlikę vieną greitą žingsnį.';
+  String get accountLimitedNotice =>
+      'Žinučių siuntimas jūsų paskyroje pristabdytas. Peržiūrėkite el. paštą: tęsti galėsite atlikę vieną greitą žingsnį.';
 
   @override
   String get messagingPausedTextDidNotGoThrough => 'Mano SMS nebuvo pristatyta';
@@ -4037,19 +4357,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatAttachmentPayloadTooLarge => 'Šie failai yra per dideli, kad juos būtų galima išsiųsti kartu';
+  String get chatAttachmentPayloadTooLarge =>
+      'Šie failai yra per dideli, kad juos būtų galima išsiųsti kartu';
 
   @override
   String get chatAttachmentDropToUpload => 'Nukreipkite failus, kad įkeltumėte';
 
   @override
-  String get chatAttachmentDropToSend => 'Nukreipkite failus, kad išsiųstumėte dabar';
+  String get chatAttachmentDropToSend =>
+      'Nukreipkite failus, kad išsiųstumėte dabar';
 
   @override
   String get voiceMessageTitle => 'Balso žinutė';
 
   @override
-  String get voiceMessageHoldHint => 'Laikykite, kad įrašytumėte. Vilkite į šiukšlinę, kad ištrintumėte, slinkite aukštyn, kad užfiksuotumėte, arba atleiskite, kad išsiųstumėte.';
+  String get voiceMessageHoldHint =>
+      'Laikykite, kad įrašytumėte. Vilkite į šiukšlinę, kad ištrintumėte, slinkite aukštyn, kad užfiksuotumėte, arba atleiskite, kad išsiųstumėte.';
 
   @override
   String get voiceMessageDiscard => 'Atmesti balso žinutę';
@@ -4058,16 +4381,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceMessageSend => 'Siųsti balso žinutę';
 
   @override
-  String get voiceMessageMicPermissionDenied => 'Nepavyko pradėti įrašymo. Leiskite prieigą prie mikrofono.';
+  String get voiceMessageMicPermissionDenied =>
+      'Nepavyko pradėti įrašymo. Leiskite prieigą prie mikrofono.';
 
   @override
-  String get voiceMessageMicInUse => 'Išeikite iš balso skambučio, kad įrašytumėte balso pranešimą.';
+  String get voiceMessageMicInUse =>
+      'Išeikite iš balso skambučio, kad įrašytumėte balso pranešimą.';
 
   @override
-  String get voiceMessageRecordingFailed => 'Įrašyti nepavyko. Bandykite dar kartą.';
+  String get voiceMessageRecordingFailed =>
+      'Įrašyti nepavyko. Bandykite dar kartą.';
 
   @override
-  String get voiceMessageSendFailed => 'Nepavyko išsiųsti balso žinutės. Bandykite dar kartą.';
+  String get voiceMessageSendFailed =>
+      'Nepavyko išsiųsti balso žinutės. Bandykite dar kartą.';
 
   @override
   String get voiceMessagePlay => 'Leisti';
@@ -4091,7 +4418,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatAttachmentDescriptionLabel => 'Aprašymas';
 
   @override
-  String get chatAttachmentDescriptionHint => 'Pasirenkamas alternatyvus tekstas';
+  String get chatAttachmentDescriptionHint =>
+      'Pasirenkamas alternatyvus tekstas';
 
   @override
   String get chatAttachmentSpoilerLabel => 'Pažymėti kaip spoilerį';
@@ -4242,10 +4570,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get matureMediaRevealLabel => 'Rodyti jautrią mediją';
 
   @override
-  String get matureMediaAppLockedLabel => 'Jautri medija iPhone ir iPad įrenginiuose paslėpta.';
+  String get matureMediaAppLockedLabel =>
+      'Jautri medija iPhone ir iPad įrenginiuose paslėpta.';
 
   @override
-  String get matureMediaMinorLockedLabel => 'Jautri medija jūsų paskyrai paslėpta.';
+  String get matureMediaMinorLockedLabel =>
+      'Jautri medija jūsų paskyrai paslėpta.';
 
   @override
   String get matureContentTitle => 'Brandus turinys';
@@ -4272,22 +4602,28 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get defaultContentWarningBody => 'Čia yra jautraus turinio.';
 
   @override
-  String get matureCommunityBody => 'Ši bendruomenė pažymėta kaip skirta brandžiam turiniui ir joje gali būti medžiagos, kuri kai kuriems naudotojams gali būti netinkama.';
+  String get matureCommunityBody =>
+      'Ši bendruomenė pažymėta kaip skirta brandžiam turiniui ir joje gali būti medžiagos, kuri kai kuriems naudotojams gali būti netinkama.';
 
   @override
-  String get matureCategoryBody => 'Ši kategorija pažymėta kaip skirta brandžiam turiniui ir joje gali būti medžiagos, kuri kai kuriems naudotojams gali būti netinkama.';
+  String get matureCategoryBody =>
+      'Ši kategorija pažymėta kaip skirta brandžiam turiniui ir joje gali būti medžiagos, kuri kai kuriems naudotojams gali būti netinkama.';
 
   @override
-  String get matureChannelBody => 'Šis kanalas pažymėtas kaip skirtas brandžiam turiniui ir jame gali būti medžiagos, kuri kai kuriems naudotojams gali būti netinkama.';
+  String get matureChannelBody =>
+      'Šis kanalas pažymėtas kaip skirtas brandžiam turiniui ir jame gali būti medžiagos, kuri kai kuriems naudotojams gali būti netinkama.';
 
   @override
-  String get matureVoiceChannelBody => 'Šis balso kanalas pažymėtas kaip skirtas suaugusiesiems ir jame gali būti turinio, kuris kai kuriems naudotojams gali būti netinkamas.';
+  String get matureVoiceChannelBody =>
+      'Šis balso kanalas pažymėtas kaip skirtas suaugusiesiems ir jame gali būti turinio, kuris kai kuriems naudotojams gali būti netinkamas.';
 
   @override
-  String get matureLinkChannelBody => 'Šis nuorodų kanalas pažymėtas kaip skirtas brandžiam turiniui ir gali atverti medžiagą, kuri kai kuriems naudotojams gali būti netinkama.';
+  String get matureLinkChannelBody =>
+      'Šis nuorodų kanalas pažymėtas kaip skirtas brandžiam turiniui ir gali atverti medžiagą, kuri kai kuriems naudotojams gali būti netinkama.';
 
   @override
-  String get matureCommunityUnavailableBody => 'Ši brandaus turinio bendruomenė nepasiekiama jūsų paskyrai.';
+  String get matureCommunityUnavailableBody =>
+      'Ši brandaus turinio bendruomenė nepasiekiama jūsų paskyrai.';
 
   @override
   String matureContentIosWebOptInInstanceBody(String webAddress) {
@@ -4295,13 +4631,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get matureCategoryUnavailableBody => 'Ši brandaus turinio kategorija nepasiekiama jūsų paskyrai.';
+  String get matureCategoryUnavailableBody =>
+      'Ši brandaus turinio kategorija nepasiekiama jūsų paskyrai.';
 
   @override
-  String get matureChannelUnavailableBody => 'Šis brandaus turinio kanalas nepasiekiamas jūsų paskyrai.';
+  String get matureChannelUnavailableBody =>
+      'Šis brandaus turinio kanalas nepasiekiamas jūsų paskyrai.';
 
   @override
-  String get matureContentAppLockedBody => '18+ turinys iPhone ir iPad įrenginiuose išjungtas. Norėdami čia peržiūrėti 18+ pažymėtas bendruomenes ir kanalus, atidarykite Larixy žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
+  String get matureContentAppLockedBody =>
+      '18+ turinys iPhone ir iPad įrenginiuose išjungtas. Norėdami čia peržiūrėti 18+ pažymėtas bendruomenes ir kanalus, atidarykite Larixy žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
 
   @override
   String get matureMessageHiddenPreview => 'Žinutė 18+ kanale';
@@ -4310,25 +4649,32 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get ageRangeUnderMinimumTitle => 'Larixy šiai paskyrai nepasiekiamas';
 
   @override
-  String get ageRangeUnderMinimumBody => 'Jūsų Apple Account bendrinamas amžiaus intervalas yra mažesnis nei 13 metų. Larixy skirtas tik 13 metų ir vyresniems asmenims.';
+  String get ageRangeUnderMinimumBody =>
+      'Jūsų Apple Account bendrinamas amžiaus intervalas yra mažesnis nei 13 metų. Larixy skirtas tik 13 metų ir vyresniems asmenims.';
 
   @override
-  String get ageRangeUnderMinimumBodyGoogle => 'The age range shared by your Google Account is under 13. Larixy is only for people aged 13 and over.';
+  String get ageRangeUnderMinimumBodyGoogle =>
+      'The age range shared by your Google Account is under 13. Larixy is only for people aged 13 and over.';
 
   @override
-  String get ageRangeUnlockUnderAdult => 'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Larixy.';
+  String get ageRangeUnlockUnderAdult =>
+      'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Larixy.';
 
   @override
-  String get ageRangeUnlockUnderAdultGoogle => 'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Larixy.';
+  String get ageRangeUnlockUnderAdultGoogle =>
+      'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Larixy.';
 
   @override
-  String get matureMediaBlurSkipTitle => 'Show images and videos in 18+ channels without the blur';
+  String get matureMediaBlurSkipTitle =>
+      'Show images and videos in 18+ channels without the blur';
 
   @override
-  String get matureMediaBlurSkipBody => 'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+  String get matureMediaBlurSkipBody =>
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
-  String get matureMediaBlurSkipBodyGoogle => 'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+  String get matureMediaBlurSkipBodyGoogle =>
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipHelpLink => 'Learn more about 18+ content';
@@ -4337,22 +4683,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get matureMediaBlurSkipButton => 'Share age range';
 
   @override
-  String get matureMediaBlurSkipFailed => 'Larixy couldn\'t use your age range. Please try again later.';
+  String get matureMediaBlurSkipFailed =>
+      'Larixy couldn\'t use your age range. Please try again later.';
 
   @override
-  String get matureMediaBlurSkipSourceNotVerified => 'Google hasn\'t verified the age on your Google Account, so Larixy can\'t use it to skip the blur. You can still tap each image or video to show it.';
+  String get matureMediaBlurSkipSourceNotVerified =>
+      'Google hasn\'t verified the age on your Google Account, so Larixy can\'t use it to skip the blur. You can still tap each image or video to show it.';
 
   @override
-  String get matureMediaBlurSkipInstallFromPlayHint => 'Sharing the age range on your Google Account needs the copy of Larixy from Google Play.';
+  String get matureMediaBlurSkipInstallFromPlayHint =>
+      'Sharing the age range on your Google Account needs the copy of Larixy from Google Play.';
 
   @override
-  String get matureMediaBlurSkipFinishInPlayHint => 'Google Play needs one more step before it can share an age range. Open the Play Store to finish it, then come back and press \"Share age range\" again.';
+  String get matureMediaBlurSkipFinishInPlayHint =>
+      'Google Play needs one more step before it can share an age range. Open the Play Store to finish it, then come back and press \"Share age range\" again.';
 
   @override
   String get communityAdultsOnlyMessage => 'This community is for adults only.';
 
   @override
-  String get ageRangeUnlockDateOfBirthRequired => 'Your account needs a date of birth before Larixy can use your age range.';
+  String get ageRangeUnlockDateOfBirthRequired =>
+      'Your account needs a date of birth before Larixy can use your age range.';
 
   @override
   String get matureContentProceedButton => 'Tęsti';
@@ -4388,7 +4739,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get sensitiveContentSaveButton => 'Išsaugoti';
 
   @override
-  String get sensitiveContentAppLockedHint => 'Norėdami čia pasirinkti „Rodyti“, atidarykite Larixy žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
+  String get sensitiveContentAppLockedHint =>
+      'Norėdami čia pasirinkti „Rodyti“, atidarykite Larixy žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
 
   @override
   String chatUploadingAttachmentsSummary(int count) {
@@ -4423,10 +4775,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionsEmptyTitle => 'Kol kas nėra ryšių';
 
   @override
-  String get connectionsEmptyDescriptionBluesky => 'Susiekite savo „Bluesky“ paskyrą arba patvirtinkite domenų nuosavybę, kad juos rodytumėte savo profilyje.';
+  String get connectionsEmptyDescriptionBluesky =>
+      'Susiekite savo „Bluesky“ paskyrą arba patvirtinkite domenų nuosavybę, kad juos rodytumėte savo profilyje.';
 
   @override
-  String get connectionsEmptyDescriptionDomainOnly => 'Patvirtinkite domenų nuosavybę, kad juos rodytumėte savo profilyje.';
+  String get connectionsEmptyDescriptionDomainOnly =>
+      'Patvirtinkite domenų nuosavybę, kad juos rodytumėte savo profilyje.';
 
   @override
   String get connectionsAddBluesky => 'Bluesky';
@@ -4483,7 +4837,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionVerifyTitle => 'Patvirtinti ryšį';
 
   @override
-  String get connectionVerifyInstructions => 'Naudokite žemiau pateiktą įrašą, kad įrodytumėte domeno nuosavybę.';
+  String get connectionVerifyInstructions =>
+      'Naudokite žemiau pateiktą įrašą, kad įrodytumėte domeno nuosavybę.';
 
   @override
   String get connectionDnsRecordTitle => 'DNS TXT įrašas';
@@ -4507,7 +4862,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionTokenFileTitle => 'Pateikti prieigos rakto failą';
 
   @override
-  String get connectionTokenFileDescription => 'Atsisiųskite **fluxer-verification** ir įdėkite jį į savo **.well-known** aplanką, kad galėtume patvirtinti domeną.';
+  String get connectionTokenFileDescription =>
+      'Atsisiųskite **fluxer-verification** ir įdėkite jį į savo **.well-known** aplanką, kad galėtume patvirtinti domeną.';
 
   @override
   String get connectionTokenFileDownload => 'Atsisiųsti fluxer-verification';
@@ -4530,31 +4886,36 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionEditTitle => 'Redaguoti ryšį';
 
   @override
-  String get connectionEditDescription => 'Pasirinkite, kas gali matyti šį ryšį jūsų profilyje.';
+  String get connectionEditDescription =>
+      'Pasirinkite, kas gali matyti šį ryšį jūsų profilyje.';
 
   @override
   String get connectionVisibilityEveryone => 'Visi';
 
   @override
-  String get connectionVisibilityEveryoneDesc => 'Leisti visiems matyti šį ryšį jūsų profilyje';
+  String get connectionVisibilityEveryoneDesc =>
+      'Leisti visiems matyti šį ryšį jūsų profilyje';
 
   @override
   String get connectionVisibilityFriends => 'Draugai';
 
   @override
-  String get connectionVisibilityFriendsDesc => 'Leisti draugams matyti šį ryšį';
+  String get connectionVisibilityFriendsDesc =>
+      'Leisti draugams matyti šį ryšį';
 
   @override
   String get connectionVisibilityCommunityMembers => 'Bendruomenės nariai';
 
   @override
-  String get connectionVisibilityCommunityMembersDesc => 'Leisti bendruomenių, kuriose esate, nariams matyti šį ryšį';
+  String get connectionVisibilityCommunityMembersDesc =>
+      'Leisti bendruomenių, kuriose esate, nariams matyti šį ryšį';
 
   @override
   String get connectionRemoveTitle => 'Pašalinti ryšį';
 
   @override
-  String get connectionRemoveDescription => 'Ar tikrai norite pašalinti šią jungtį? Šio veiksmo negalima atšaukti.';
+  String get connectionRemoveDescription =>
+      'Ar tikrai norite pašalinti šią jungtį? Šio veiksmo negalima atšaukti.';
 
   @override
   String get connectionRemoveConfirm => 'Pašalinti';
@@ -4566,13 +4927,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionsReorderError => 'Nepavyko atnaujinti tvarkos';
 
   @override
-  String get connectionInitiateFailed => 'Nepavyko pradėti patvirtinimo. Pabandykite dar kartą.';
+  String get connectionInitiateFailed =>
+      'Nepavyko pradėti patvirtinimo. Pabandykite dar kartą.';
 
   @override
-  String get connectionVerifyFailed => 'Nepavyko patvirtinti. Patikrinkite savo DNS įrašą ir pabandykite dar kartą.';
+  String get connectionVerifyFailed =>
+      'Nepavyko patvirtinti. Patikrinkite savo DNS įrašą ir pabandykite dar kartą.';
 
   @override
-  String get connectionBlueskyAuthorizeFailed => 'Nepavyko pradėti Bluesky autorizacijos.';
+  String get connectionBlueskyAuthorizeFailed =>
+      'Nepavyko pradėti Bluesky autorizacijos.';
 
   @override
   String get connectionUpdateFailed => 'Nepavyko atnaujinti jungties';
@@ -4593,7 +4957,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionEnterDomain => 'Įveskite domeną.';
 
   @override
-  String get connectionsEmptyDescriptionAccounts => 'Link your accounts or verify domain ownership to display them on your profile.';
+  String get connectionsEmptyDescriptionAccounts =>
+      'Link your accounts or verify domain ownership to display them on your profile.';
 
   @override
   String connectionsAddProviderAriaLabel(String providerName) {
@@ -4622,28 +4987,33 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelThemeSectionTitle => 'Tema';
 
   @override
-  String get lookAndFeelThemeSectionDescription => 'Pasirinkite sistemos, tamsią, anglies arba šviesią išvaizdą.';
+  String get lookAndFeelThemeSectionDescription =>
+      'Pasirinkite sistemos, tamsią, anglies arba šviesią išvaizdą.';
 
   @override
   String get lookAndFeelHdrSectionTitle => 'Didelis dinaminis diapazonas';
 
   @override
-  String get lookAndFeelHdrSectionDescription => 'Valdykite, kaip HDR vaizdai rodomi HDR palaikančiuose monitoriuose.';
+  String get lookAndFeelHdrSectionDescription =>
+      'Valdykite, kaip HDR vaizdai rodomi HDR palaikančiuose monitoriuose.';
 
   @override
   String get lookAndFeelHdrFullName => 'Visas dinaminis diapazonas';
 
   @override
-  String get lookAndFeelHdrFullDescription => 'Rodyti HDR vaizdus visu ryškumu ir spalvų diapazonu.';
+  String get lookAndFeelHdrFullDescription =>
+      'Rodyti HDR vaizdus visu ryškumu ir spalvų diapazonu.';
 
   @override
   String get lookAndFeelHdrStandardName => 'Standartinis diapazonas';
 
   @override
-  String get lookAndFeelHdrStandardDescription => 'Tonuoti HDR vaizdus į standartinį diapazoną, sumažinant didžiausią ryškumą.';
+  String get lookAndFeelHdrStandardDescription =>
+      'Tonuoti HDR vaizdus į standartinį diapazoną, sumažinant didžiausią ryškumą.';
 
   @override
-  String get lookAndFeelHdrDisplayModeLabel => 'Didelio dinaminio diapazono ekrano režimas';
+  String get lookAndFeelHdrDisplayModeLabel =>
+      'Didelio dinaminio diapazono ekrano režimas';
 
   @override
   String get lookAndFeelThemeDark => 'Tamsioji tema';
@@ -4661,28 +5031,35 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelThemeSystem => 'Sistemos tema';
 
   @override
-  String get lookAndFeelSyncThemeAcrossDevicesLabel => 'Sinchronizuoti temą visuose įrenginiuose';
+  String get lookAndFeelSyncThemeAcrossDevicesLabel =>
+      'Sinchronizuoti temą visuose įrenginiuose';
 
   @override
-  String get lookAndFeelSyncThemeAcrossDevicesDescription => 'Kai įjungta, temos pakeitimai bus sinchronizuojami su visais jūsų įrenginiais. Kai išjungta, šis įrenginys naudos savo temos nustatymą.';
+  String get lookAndFeelSyncThemeAcrossDevicesDescription =>
+      'Kai įjungta, temos pakeitimai bus sinchronizuojami su visais jūsų įrenginiais. Kai išjungta, šis įrenginys naudos savo temos nustatymą.';
 
   @override
-  String get lookAndFeelSyncThemeAcrossDevicesSystemDescription => 'Sistemos tema automatiškai išjungia sinchronizavimą, kad būtų galima stebėti jūsų sistemos nuostatas šiame įrenginyje.';
+  String get lookAndFeelSyncThemeAcrossDevicesSystemDescription =>
+      'Sistemos tema automatiškai išjungia sinchronizavimą, kad būtų galima stebėti jūsų sistemos nuostatas šiame įrenginyje.';
 
   @override
-  String get lookAndFeelUseSystemDynamicColorsLabel => 'Use Material You colors';
+  String get lookAndFeelUseSystemDynamicColorsLabel =>
+      'Use Material You colors';
 
   @override
-  String get lookAndFeelUseSystemDynamicColorsDescription => 'Tint the theme with your device\'s system colors.';
+  String get lookAndFeelUseSystemDynamicColorsDescription =>
+      'Tint the theme with your device\'s system colors.';
 
   @override
-  String get lookAndFeelThemeSyncFailed => 'Nepavyko sinchronizuoti temos su jūsų paskyra. Pabandykite dar kartą.';
+  String get lookAndFeelThemeSyncFailed =>
+      'Nepavyko sinchronizuoti temos su jūsų paskyra. Pabandykite dar kartą.';
 
   @override
   String get lookAndFeelThemeColorsTitle => 'Temos spalvos';
 
   @override
-  String get lookAndFeelThemeColorsConfigureDescription => 'Tinkinkite atskiras temos spalvas šiame įrenginyje.';
+  String get lookAndFeelThemeColorsConfigureDescription =>
+      'Tinkinkite atskiras temos spalvas šiame įrenginyje.';
 
   @override
   String lookAndFeelThemeColorsEditingMode(String mode) {
@@ -4690,28 +5067,36 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get lookAndFeelThemeColorsSyncSectionTitle => 'Sinchronizavimas su Theme Studio';
+  String get lookAndFeelThemeColorsSyncSectionTitle =>
+      'Sinchronizavimas su Theme Studio';
 
   @override
-  String get lookAndFeelThemeColorsSyncFromStudioLabel => 'Naudoti spalvas iš Theme Studio';
+  String get lookAndFeelThemeColorsSyncFromStudioLabel =>
+      'Naudoti spalvas iš Theme Studio';
 
   @override
-  String get lookAndFeelThemeColorsSyncFromStudioDescription => 'Kai įjungta, Theme Studio spalvų pakeitimai kompiuteryje taikomi ir šiame įrenginyje. Kai išjungta, šis įrenginys naudoja savo spalvas.';
+  String get lookAndFeelThemeColorsSyncFromStudioDescription =>
+      'Kai įjungta, Theme Studio spalvų pakeitimai kompiuteryje taikomi ir šiame įrenginyje. Kai išjungta, šis įrenginys naudoja savo spalvas.';
 
   @override
-  String get lookAndFeelThemeColorsSyncToStudioLabel => 'Siųsti spalvų pakeitimus į Theme Studio';
+  String get lookAndFeelThemeColorsSyncToStudioLabel =>
+      'Siųsti spalvų pakeitimus į Theme Studio';
 
   @override
-  String get lookAndFeelThemeColorsSyncToStudioDescription => 'Kai įjungta, čia pakeistos spalvos sinchronizuojamos su Theme Studio kituose jūsų įrenginiuose. Kai išjungta, Theme Studio kompiuteryje naudoja savo spalvas.';
+  String get lookAndFeelThemeColorsSyncToStudioDescription =>
+      'Kai įjungta, čia pakeistos spalvos sinchronizuojamos su Theme Studio kituose jūsų įrenginiuose. Kai išjungta, Theme Studio kompiuteryje naudoja savo spalvas.';
 
   @override
-  String get lookAndFeelThemeColorsSyncFromStudioOffBanner => 'Theme Studio spalvų pakeitimai kompiuteryje nebus taikomi šiame įrenginyje.';
+  String get lookAndFeelThemeColorsSyncFromStudioOffBanner =>
+      'Theme Studio spalvų pakeitimai kompiuteryje nebus taikomi šiame įrenginyje.';
 
   @override
-  String get lookAndFeelThemeColorsEssentialSectionTitle => 'Pagrindinės spalvos';
+  String get lookAndFeelThemeColorsEssentialSectionTitle =>
+      'Pagrindinės spalvos';
 
   @override
-  String get lookAndFeelThemeColorsChatBackgroundWallpaperNote => 'Jei nustatėte pokalbio foną, šios spalvos nematysite.';
+  String get lookAndFeelThemeColorsChatBackgroundWallpaperNote =>
+      'Jei nustatėte pokalbio foną, šios spalvos nematysite.';
 
   @override
   String lookAndFeelThemeColorsResetForMode(String mode) {
@@ -4719,7 +5104,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get lookAndFeelThemeColorsResetConfirmTitle => 'Atkurti temos spalvas?';
+  String get lookAndFeelThemeColorsResetConfirmTitle =>
+      'Atkurti temos spalvas?';
 
   @override
   String lookAndFeelThemeColorsResetConfirmBody(String mode) {
@@ -4727,13 +5113,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get lookAndFeelThemeColorsGroupBrandButtons => 'Prekės ženklas ir mygtukai';
+  String get lookAndFeelThemeColorsGroupBrandButtons =>
+      'Prekės ženklas ir mygtukai';
 
   @override
   String get lookAndFeelThemeColorsGroupChatSurfaces => 'Pokalbiai ir žinutės';
 
   @override
-  String get lookAndFeelThemeColorsGroupSidebars => 'Šoninės juostos ir navigacija';
+  String get lookAndFeelThemeColorsGroupSidebars =>
+      'Šoninės juostos ir navigacija';
 
   @override
   String get lookAndFeelThemeColorsGroupText => 'Tekstas';
@@ -4745,10 +5133,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelThemeColorsGroupStatus => 'Būsena';
 
   @override
-  String get lookAndFeelThemeColorsGroupEmbedsMarkup => 'Įterptiniai elementai ir paminėjimai';
+  String get lookAndFeelThemeColorsGroupEmbedsMarkup =>
+      'Įterptiniai elementai ir paminėjimai';
 
   @override
-  String get lookAndFeelThemeColorsGroupAccentsAlerts => 'Akcentai ir įspėjimai';
+  String get lookAndFeelThemeColorsGroupAccentsAlerts =>
+      'Akcentai ir įspėjimai';
 
   @override
   String get lookAndFeelThemeColorsGroupControls => 'Paviršiai ir valdikliai';
@@ -4757,7 +5147,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelChatFontScalingTitle => 'Pokalbių šrifto dydis';
 
   @override
-  String get lookAndFeelChatFontScalingDescription => 'Koreguoti šrifto dydį pokalbių srityje.';
+  String get lookAndFeelChatFontScalingDescription =>
+      'Koreguoti šrifto dydį pokalbių srityje.';
 
   @override
   String get lookAndFeelChatFontSizeLabel => 'Pokalbių šrifto dydis';
@@ -4766,19 +5157,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelAppZoomTitle => 'Programėlės mastelio lygis';
 
   @override
-  String get lookAndFeelAppZoomDescription => 'Koreguoti programėlės mastelio lygį.';
+  String get lookAndFeelAppZoomDescription =>
+      'Koreguoti programėlės mastelio lygį.';
 
   @override
   String get lookAndFeelChatWallpaperTitle => 'Pokalbio fonas';
 
   @override
-  String get lookAndFeelChatWallpaperDescription => 'Pasirinkite pokalbio foną. Jis liks šiame įrenginyje.';
+  String get lookAndFeelChatWallpaperDescription =>
+      'Pasirinkite pokalbio foną. Jis liks šiame įrenginyje.';
 
   @override
-  String get lookAndFeelChatWallpaperLocalOnlyTooltip => 'Šis nustatymas lieka šiame įrenginyje';
+  String get lookAndFeelChatWallpaperLocalOnlyTooltip =>
+      'Šis nustatymas lieka šiame įrenginyje';
 
   @override
-  String get lookAndFeelChatWallpaperLocalOnlyToast => 'Pokalbio fono paveikslėlis išsaugotas tik šiame įrenginyje ir nesinchronizuojamas su kitais įrenginiais.';
+  String get lookAndFeelChatWallpaperLocalOnlyToast =>
+      'Pokalbio fono paveikslėlis išsaugotas tik šiame įrenginyje ir nesinchronizuojamas su kitais įrenginiais.';
 
   @override
   String get lookAndFeelChatWallpaperDefaultLabel => 'Numatytasis';
@@ -4803,16 +5198,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelChatWallpaperDimLabel => 'Pritemdinti fono paveikslėlį';
 
   @override
-  String get lookAndFeelChatWallpaperPickFailed => 'Nepavyko nustatyti šio vaizdo kaip jūsų fono paveikslėlio.';
+  String get lookAndFeelChatWallpaperPickFailed =>
+      'Nepavyko nustatyti šio vaizdo kaip jūsų fono paveikslėlio.';
 
   @override
   String get lookAndFeelMessagesSectionTitle => 'Žinutės';
 
   @override
-  String get lookAndFeelMessagesSectionDescription => 'Pasirinkite, kaip žinutės rodomos pokalbių kanaluose.';
+  String get lookAndFeelMessagesSectionDescription =>
+      'Pasirinkite, kaip žinutės rodomos pokalbių kanaluose.';
 
   @override
-  String get lookAndFeelMessageGroupSpacingLabel => 'Tarpas tarp žinučių grupių';
+  String get lookAndFeelMessageGroupSpacingLabel =>
+      'Tarpas tarp žinučių grupių';
 
   @override
   String lookAndFeelMessageGroupSpacingValue(int spacing) {
@@ -4831,13 +5229,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelMessageDisplayComfyName => 'Patogus';
 
   @override
-  String get lookAndFeelMessageDisplayComfyDescription => 'Erdvus išdėstymas, kuriame žinutės aiškiai atskirtos viena nuo kitos.';
+  String get lookAndFeelMessageDisplayComfyDescription =>
+      'Erdvus išdėstymas, kuriame žinutės aiškiai atskirtos viena nuo kitos.';
 
   @override
   String get lookAndFeelMessageDisplayDenseName => 'Tankus';
 
   @override
-  String get lookAndFeelMessageDisplayDenseDescription => 'Padidina matomų žinučių skaičių paliekant minimalius tarpus.';
+  String get lookAndFeelMessageDisplayDenseDescription =>
+      'Padidina matomų žinučių skaičių paliekant minimalius tarpus.';
 
   @override
   String get lookAndFeelHideUserAvatarsLabel => 'Slėpti naudotojų avatarus';
@@ -4846,37 +5246,47 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelInterfaceTitle => 'Sąsaja';
 
   @override
-  String get lookAndFeelInterfaceDescription => 'Tinkinti sąsajos elementus ir veikimą.';
+  String get lookAndFeelInterfaceDescription =>
+      'Tinkinti sąsajos elementus ir veikimą.';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorsTitle => 'Kanalų sąrašo rašymo indikatoriai';
+  String get lookAndFeelChannelTypingIndicatorsTitle =>
+      'Kanalų sąrašo rašymo indikatoriai';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorsDescription => 'Pasirinkite, kaip rašymo indikatoriai rodomi kanalo sąraše, kai kas nors rašo kanale.';
+  String get lookAndFeelChannelTypingIndicatorsDescription =>
+      'Pasirinkite, kaip rašymo indikatoriai rodomi kanalo sąraše, kai kas nors rašo kanale.';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorAvatarsName => 'Rašymo indikatorius + avatarai';
+  String get lookAndFeelChannelTypingIndicatorAvatarsName =>
+      'Rašymo indikatorius + avatarai';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorAvatarsDescription => 'Rodyti rašymo indikatorių su naudotojų avatarais kanalų sąraše';
+  String get lookAndFeelChannelTypingIndicatorAvatarsDescription =>
+      'Rodyti rašymo indikatorių su naudotojų avatarais kanalų sąraše';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorOnlyName => 'Tik rašymo indikatorius';
+  String get lookAndFeelChannelTypingIndicatorOnlyName =>
+      'Tik rašymo indikatorius';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorOnlyDescription => 'Rodyti tik rašymo indikatorių be avatarų';
+  String get lookAndFeelChannelTypingIndicatorOnlyDescription =>
+      'Rodyti tik rašymo indikatorių be avatarų';
 
   @override
   String get lookAndFeelChannelTypingIndicatorHiddenName => 'Paslėpta';
 
   @override
-  String get lookAndFeelChannelTypingIndicatorHiddenDescription => 'Nerodyti rašymo indikatorių kanalų sąraše';
+  String get lookAndFeelChannelTypingIndicatorHiddenDescription =>
+      'Nerodyti rašymo indikatorių kanalų sąraše';
 
   @override
-  String get lookAndFeelShowSelectedChannelTypingIndicatorLabel => 'Rodyti rašymą pasirinktame kanale';
+  String get lookAndFeelShowSelectedChannelTypingIndicatorLabel =>
+      'Rodyti rašymą pasirinktame kanale';
 
   @override
-  String get lookAndFeelShowSelectedChannelTypingIndicatorDescription => 'Kai išjungta (numatyta), rašymo indikatoriai nebus rodomi kanale, kurį šiuo metu žiūrite.';
+  String get lookAndFeelShowSelectedChannelTypingIndicatorDescription =>
+      'Kai išjungta (numatyta), rašymo indikatoriai nebus rodomi kanale, kurį šiuo metu žiūrite.';
 
   @override
   String get lookAndFeelTypingIndicatorPreviewChannelName => 'bendras';
@@ -4885,33 +5295,40 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get lookAndFeelKeyboardHintsTitle => 'Klaviatūros patarimai';
 
   @override
-  String get lookAndFeelKeyboardHintsDescription => 'Valdykite, ar klaviatūros sparčiųjų klavišų užuominos rodomos įrankių patarimuose.';
+  String get lookAndFeelKeyboardHintsDescription =>
+      'Valdykite, ar klaviatūros sparčiųjų klavišų užuominos rodomos įrankių patarimuose.';
 
   @override
-  String get lookAndFeelHideKeyboardHintsLabel => 'Slėpti klaviatūros užuominas įrankių patarimuose';
+  String get lookAndFeelHideKeyboardHintsLabel =>
+      'Slėpti klaviatūros užuominas įrankių patarimuose';
 
   @override
-  String get lookAndFeelHideKeyboardHintsDescription => 'Kai įjungta, sparčiųjų klavišų ženkleliai paslėpti įrankių patarimų iššokančiuose languose.';
+  String get lookAndFeelHideKeyboardHintsDescription =>
+      'Kai įjungta, sparčiųjų klavišų ženkleliai paslėpti įrankių patarimų iššokančiuose languose.';
 
   @override
   String get lookAndFeelGuildSidebarTitle => 'Bendruomenės šoninė juosta';
 
   @override
-  String get lookAndFeelGuildSidebarDescription => 'Konfigūruokite, kaip bendruomenės šoninė juosta rodo tiesioginius pranešimus.';
+  String get lookAndFeelGuildSidebarDescription =>
+      'Konfigūruokite, kaip bendruomenės šoninė juosta rodo tiesioginius pranešimus.';
 
   @override
   String guildUnavailableOutageTooltip(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count bendruomenės laikinai nepasiekiamos dėl srauto kondensatoriaus gedimo.',
-      one: '1 bendruomenė laikinai nepasiekiama dėl srauto kondensatoriaus gedimo.',
+      other:
+          '$count bendruomenės laikinai nepasiekiamos dėl srauto kondensatoriaus gedimo.',
+      one:
+          '1 bendruomenė laikinai nepasiekiama dėl srauto kondensatoriaus gedimo.',
     );
     return '$_temp0';
   }
 
   @override
-  String get communityTemporarilyUnavailable => 'Bendruomenė laikinai nepasiekiama';
+  String get communityTemporarilyUnavailable =>
+      'Bendruomenė laikinai nepasiekiama';
 
   @override
   String get guildUnavailableDescription => 'Kažkas nepavyko. Jau taisome.';
@@ -4920,10 +5337,14 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNotFoundTitle => 'Tai ne ta bendruomenė, kurios ieškote.';
 
   @override
-  String get guildNotFoundDescription => 'Bendruomenė, kurios ieškote, galėjo būti ištrinta arba neturite prieigos prie jos.';
+  String get guildNotFoundDescription =>
+      'Bendruomenė, kurios ieškote, galėjo būti ištrinta arba neturite prieigos prie jos.';
 
   @override
-  String guildStaffOnlyAccessibleNagbar(String communityName, String productName) {
+  String guildStaffOnlyAccessibleNagbar(
+    String communityName,
+    String productName,
+  ) {
     return '$communityName šiuo metu prieinama tik $productName darbuotojams';
   }
 
@@ -4939,46 +5360,56 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get lookAndFeelOpenCommunitiesToLastChannelLabel => 'Atidaryti bendruomenes paskutiniame kanale';
+  String get lookAndFeelOpenCommunitiesToLastChannelLabel =>
+      'Atidaryti bendruomenes paskutiniame kanale';
 
   @override
-  String get lookAndFeelOpenCommunitiesToLastChannelDescription => 'Bakstelėjus bendruomenę, iš karto atidaromas paskutinis jūsų joje žiūrėtas kanalas. Perbraukite į dešinę, kad pamatytumėte jos kanalų sąrašą.';
+  String get lookAndFeelOpenCommunitiesToLastChannelDescription =>
+      'Bakstelėjus bendruomenę, iš karto atidaromas paskutinis jūsų joje žiūrėtas kanalas. Perbraukite į dešinę, kad pamatytumėte jos kanalų sąrašą.';
 
   @override
   String get lookAndFeelChannelListSectionTitle => 'Kanalų sąrašas';
 
   @override
-  String get lookAndFeelChannelListSectionDescription => 'Valdykite, kaip nutildytų kanalų neskaitytų pranešimų indikatorius veikia kanalų sąrašuose.';
+  String get lookAndFeelChannelListSectionDescription =>
+      'Valdykite, kaip nutildytų kanalų neskaitytų pranešimų indikatorius veikia kanalų sąrašuose.';
 
   @override
-  String get lookAndFeelShowFadedUnreadOnMutedChannelsLabel => 'Rodyti neperskaitytų pranešimų indikatorių nutildytuose kanaluose';
+  String get lookAndFeelShowFadedUnreadOnMutedChannelsLabel =>
+      'Rodyti neperskaitytų pranešimų indikatorių nutildytuose kanaluose';
 
   @override
-  String get lookAndFeelShowFadedUnreadOnMutedChannelsDescription => 'Kai įjungta, nutildytuose kanaluose kairėje pusėje rodomas išblukęs neskaitytų pranešimų indikatorius. Paminėjimai vis tiek rodomi nepriklausomai nuo šio nustatymo.';
+  String get lookAndFeelShowFadedUnreadOnMutedChannelsDescription =>
+      'Kai įjungta, nutildytuose kanaluose kairėje pusėje rodomas išblukęs neskaitytų pranešimų indikatorius. Paminėjimai vis tiek rodomi nepriklausomai nuo šio nustatymo.';
 
   @override
   String get lookAndFeelActiveNowSectionTitle => 'Aktyvūs dabar';
 
   @override
-  String get lookAndFeelActiveNowSectionDescription => 'Valdykite, kaip „Dabar aktyvūs“ rodomi visoje programėlėje.';
+  String get lookAndFeelActiveNowSectionDescription =>
+      'Valdykite, kaip „Dabar aktyvūs“ rodomi visoje programėlėje.';
 
   @override
-  String get lookAndFeelShowActiveNowLabel => 'Rodyti, kas dabar aktyvus, pagrindiniame ekrane';
+  String get lookAndFeelShowActiveNowLabel =>
+      'Rodyti, kas dabar aktyvus, pagrindiniame ekrane';
 
   @override
-  String get lookAndFeelShowActiveNowDescription => 'Rodyti „Aktyvūs dabar“ pagrindiniame ekrane, kad matytumėte draugus, kurie aktyvūs balso pokalbiuose. Matysite peržiūrą, kanalo kontekstą, kas jau ten yra, ir greitą būdą prisijungti.';
+  String get lookAndFeelShowActiveNowDescription =>
+      'Rodyti „Aktyvūs dabar“ pagrindiniame ekrane, kad matytumėte draugus, kurie aktyvūs balso pokalbiuose. Matysite peržiūrą, kanalo kontekstą, kas jau ten yra, ir greitą būdą prisijungti.';
 
   @override
   String get lookAndFeelFavoritesSectionTitle => 'Mėgstamiausi';
 
   @override
-  String get lookAndFeelFavoritesSectionDescription => 'Valdykite mėgstamiausių matomumą visoje programėlėje.';
+  String get lookAndFeelFavoritesSectionDescription =>
+      'Valdykite mėgstamiausių matomumą visoje programėlėje.';
 
   @override
   String get lookAndFeelEnableFavoritesLabel => 'Įjungti mėgstamiausius';
 
   @override
-  String get lookAndFeelEnableFavoritesDescription => 'Kai įjungta, galite pažymėti kanalus kaip mėgstamiausius ir jie bus rodomi „Mėgstamiausių“ skiltyje. Kai išjungta, visi su mėgstamiausiais susiję UI elementai (mygtukai, meniu elementai) bus paslėpti. Jūsų esami mėgstamiausi bus išsaugoti.';
+  String get lookAndFeelEnableFavoritesDescription =>
+      'Kai įjungta, galite pažymėti kanalus kaip mėgstamiausius ir jie bus rodomi „Mėgstamiausių“ skiltyje. Kai išjungta, visi su mėgstamiausiais susiję UI elementai (mygtukai, meniu elementai) bus paslėpti. Jūsų esami mėgstamiausi bus išsaugoti.';
 
   @override
   String get favoritesTitle => 'Mėgstamiausi';
@@ -4987,13 +5418,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoritesEmptyTitle => 'Dar nėra mėgstamiausių';
 
   @override
-  String get favoritesEmptyDescription => 'Pažymėkite kanalus iš pokalbių antraštės, kad jie būtų čia.';
+  String get favoritesEmptyDescription =>
+      'Pažymėkite kanalus iš pokalbių antraštės, kad jie būtų čia.';
 
   @override
   String get favoritesWelcomeTitle => 'Sveiki atvykę į mėgstamiausius';
 
   @override
-  String get favoritesWelcomeDescription => 'Jūsų asmeninė erdvė, skirta greitai pasiekti mėgstamus kanalus, tiesiogines žinutes ir grupes. Paspauskite žvaigždutę prie bet kurio kanalo, kad jį čia pridėtumėte.';
+  String get favoritesWelcomeDescription =>
+      'Jūsų asmeninė erdvė, skirta greitai pasiekti mėgstamus kanalus, tiesiogines žinutes ir grupes. Paspauskite žvaigždutę prie bet kurio kanalo, kad jį čia pridėtumėte.';
 
   @override
   String get favoritesWelcomeTip => 'Netinka? Išjunkite bet kada.';
@@ -5062,10 +5495,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoritesRemoveFromSavedMedia => 'Pašalinti iš išsaugotos medijos';
 
   @override
-  String get favoritesAddToUrlOnlyGifFavorites => 'Pridėti prie mėgstamiausių GIF (tik URL)';
+  String get favoritesAddToUrlOnlyGifFavorites =>
+      'Pridėti prie mėgstamiausių GIF (tik URL)';
 
   @override
-  String get favoritesRemoveFromUrlOnlyGifFavorites => 'Pašalinti iš mėgstamiausių GIF (tik URL)';
+  String get favoritesRemoveFromUrlOnlyGifFavorites =>
+      'Pašalinti iš mėgstamiausių GIF (tik URL)';
 
   @override
   String get savedMediaAddTitle => 'Įtraukti į išsaugotą mediją';
@@ -5124,13 +5559,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get savedMediaEmptyTitle => 'Nėra išsaugotos medijos';
 
   @override
-  String get savedMediaEmptyBody => 'Išsaugokite mediją iš žinučių, kad ji būtų rodoma čia.';
+  String get savedMediaEmptyBody =>
+      'Išsaugokite mediją iš žinučių, kad ji būtų rodoma čia.';
 
   @override
   String get savedMediaNoResultsTitle => 'Nėra rezultatų';
 
   @override
-  String get savedMediaNoResultsBody => 'Pabandykite kitą paieškos žodį arba filtrą.';
+  String get savedMediaNoResultsBody =>
+      'Pabandykite kitą paieškos žodį arba filtrą.';
 
   @override
   String get savedMediaFilterAll => 'Visi';
@@ -5151,22 +5588,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get savedMediaGifBadge => 'GIF';
 
   @override
-  String get gifFavoriteFirstTimeTitle => 'Kaip turėtume išsaugoti jūsų mėgstamus GIF?';
+  String get gifFavoriteFirstTimeTitle =>
+      'Kaip turėtume išsaugoti jūsų mėgstamus GIF?';
 
   @override
-  String get gifFavoriteFirstTimeDescription => 'Galite išsaugoti pažymėtus GIF kaip mėgstamiausius tik URL arba įkelti juos į išsaugotą mediją. Pasirinkite tai, kas tinka jūsų naudojimo būdui. Bet kada galite pakeisti tai skiltyje Nustatymai > Papildomi > Medija.';
+  String get gifFavoriteFirstTimeDescription =>
+      'Galite išsaugoti pažymėtus GIF kaip mėgstamiausius tik URL arba įkelti juos į išsaugotą mediją. Pasirinkite tai, kas tinka jūsų naudojimo būdui. Bet kada galite pakeisti tai skiltyje Nustatymai > Papildomi > Medija.';
 
   @override
-  String get gifFavoriteFirstTimeUrlOnlyDetails => 'URL tikri mėgstamiausi (numatytasis): sinchronizuojami visuose jūsų įrenginiuose, neįkeliami, neskaičiuojami į išsaugotą laikmeną. Originali laikmena gali dingti, jei jos priegloba ją pašalins.';
+  String get gifFavoriteFirstTimeUrlOnlyDetails =>
+      'URL tikri mėgstamiausi (numatytasis): sinchronizuojami visuose jūsų įrenginiuose, neįkeliami, neskaičiuojami į išsaugotą laikmeną. Originali laikmena gali dingti, jei jos priegloba ją pašalins.';
 
   @override
-  String get gifFavoriteFirstTimeSavedMediaDetails => 'Išsaugota medija: įkelta, galima žymėti, ieškoti ir nuolatinė, tačiau įskaitoma į jūsų išsaugotos medijos limitą.';
+  String get gifFavoriteFirstTimeSavedMediaDetails =>
+      'Išsaugota medija: įkelta, galima žymėti, ieškoti ir nuolatinė, tačiau įskaitoma į jūsų išsaugotos medijos limitą.';
 
   @override
   String get gifFavoriteFirstTimeHint => 'Klausiame tik kartą.';
 
   @override
-  String get gifFavoriteFirstTimeUseUrlOnly => 'Naudoti tik URL (rekomenduojama)';
+  String get gifFavoriteFirstTimeUseUrlOnly =>
+      'Naudoti tik URL (rekomenduojama)';
 
   @override
   String get gifFavoriteFirstTimeUseSavedMedia => 'Naudoti išsaugotą mediją';
@@ -5175,7 +5617,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoritesHideConfirmTitle => 'Slėpti mėgstamiausius';
 
   @override
-  String get favoritesHideConfirmDescription => 'Tai paslėps visus su parankiniais susijusius UI elementus, įskaitant mygtukus ir meniu elementus. Jūsų esami parankiniai bus išsaugoti ir bet kada galėsite juos vėl įjungti skiltyje Nustatymai > Išplėstiniai > Išvaizda.';
+  String get favoritesHideConfirmDescription =>
+      'Tai paslėps visus su parankiniais susijusius UI elementus, įskaitant mygtukus ir meniu elementus. Jūsų esami parankiniai bus išsaugoti ir bet kada galėsite juos vėl įjungti skiltyje Nustatymai > Išplėstiniai > Išvaizda.';
 
   @override
   String get favoritesDirectMessageSubtitle => 'Tiesioginė žinutė';
@@ -5184,61 +5627,76 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get messagesMediaDisplayGroupTitle => 'Rodymas';
 
   @override
-  String get messagesMediaDisplayGroupDescription => 'Valdykite, kaip rodomi pranešimai, medija ir kitas turinys.';
+  String get messagesMediaDisplayGroupDescription =>
+      'Valdykite, kaip rodomi pranešimai, medija ir kitas turinys.';
 
   @override
   String get messagesMediaMediaGroupTitle => 'Medija';
 
   @override
-  String get messagesMediaMediaGroupDescription => 'Tinkinkite medijos dydžio nuostatas ir mygtukus.';
+  String get messagesMediaMediaGroupDescription =>
+      'Tinkinkite medijos dydžio nuostatas ir mygtukus.';
 
   @override
   String get messagesMediaInputGroupTitle => 'Įvestis';
 
   @override
-  String get messagesMediaInputGroupDescription => 'Tinkinkite pranešimų įvesties nuostatas.';
+  String get messagesMediaInputGroupDescription =>
+      'Tinkinkite pranešimų įvesties nuostatas.';
 
   @override
   String get messagesMediaSidebarGroupTitle => 'Šoninė juosta';
 
   @override
-  String get messagesMediaSidebarGroupDescription => 'Konfigūruokite, kaip rodoma bendruomenės šoninė juosta.';
+  String get messagesMediaSidebarGroupDescription =>
+      'Konfigūruokite, kaip rodoma bendruomenės šoninė juosta.';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsLabel => 'Slėpti nutildytus kanalus pagal numatytuosius nustatymus';
+  String get messagesMediaDefaultHideMutedChannelsLabel =>
+      'Slėpti nutildytus kanalus pagal numatytuosius nustatymus';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsDescription => 'Automatiškai slėpti nutildytus kanalus šoninėje juostoje, kai prisijungiate prie naujų bendruomenių';
+  String get messagesMediaDefaultHideMutedChannelsDescription =>
+      'Automatiškai slėpti nutildytus kanalus šoninėje juostoje, kai prisijungiate prie naujų bendruomenių';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsEnableTitle => 'Slėpti nutildytus kanalus pagal numatytuosius nustatymus?';
+  String get messagesMediaDefaultHideMutedChannelsEnableTitle =>
+      'Slėpti nutildytus kanalus pagal numatytuosius nustatymus?';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsEnableDescription => 'Naujose bendruomenėse, prie kurių prisijungsite, nutildyti kanalai bus automatiškai paslėpti. Ar norėtumėte šį nustatymą pritaikyti ir visoms esamoms bendruomenėms?';
+  String get messagesMediaDefaultHideMutedChannelsEnableDescription =>
+      'Naujose bendruomenėse, prie kurių prisijungsite, nutildyti kanalai bus automatiškai paslėpti. Ar norėtumėte šį nustatymą pritaikyti ir visoms esamoms bendruomenėms?';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsDisableTitle => 'Nebeslėpti nutildytų kanalų pagal numatytuosius nustatymus?';
+  String get messagesMediaDefaultHideMutedChannelsDisableTitle =>
+      'Nebeslėpti nutildytų kanalų pagal numatytuosius nustatymus?';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsDisableDescription => 'Naujose bendruomenėse, prie kurių prisijungsite, nutildyti kanalai nebebus automatiškai slepiami. Ar norėtumėte rodyti nutildytus kanalus ir visose esamose bendruomenėse?';
+  String get messagesMediaDefaultHideMutedChannelsDisableDescription =>
+      'Naujose bendruomenėse, prie kurių prisijungsite, nutildyti kanalai nebebus automatiškai slepiami. Ar norėtumėte rodyti nutildytus kanalus ir visose esamose bendruomenėse?';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsApplyAllAction => 'Taikyti visoms bendruomenėms';
+  String get messagesMediaDefaultHideMutedChannelsApplyAllAction =>
+      'Taikyti visoms bendruomenėms';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsShowAllAction => 'Rodyti visose bendruomenėse';
+  String get messagesMediaDefaultHideMutedChannelsShowAllAction =>
+      'Rodyti visose bendruomenėse';
 
   @override
-  String get messagesMediaDefaultHideMutedChannelsNewOnlyAction => 'Tik naujos bendruomenės';
+  String get messagesMediaDefaultHideMutedChannelsNewOnlyAction =>
+      'Tik naujos bendruomenės';
 
   @override
   String get messagesMediaDisplaySectionTitle => 'Medijos rodymas';
 
   @override
-  String get messagesMediaDisplaySectionDescription => 'Valdykite, kaip rodomi vaizdai, vaizdo įrašai ir kita medija. Visa medija yra pakeisto dydžio ir konvertuojama. Ypač dideli failai, kurių negalima suspausti į peržiūrą, nebus įterpti, nepaisant šių nuostatų.';
+  String get messagesMediaDisplaySectionDescription =>
+      'Valdykite, kaip rodomi vaizdai, vaizdo įrašai ir kita medija. Visa medija yra pakeisto dydžio ir konvertuojama. Ypač dideli failai, kurių negalima suspausti į peržiūrą, nebus įterpti, nepaisant šių nuostatų.';
 
   @override
-  String get messagesMediaDisplayInlineEmbedLabel => 'Kai skelbiami kaip nuorodos į pokalbį';
+  String get messagesMediaDisplayInlineEmbedLabel =>
+      'Kai skelbiami kaip nuorodos į pokalbį';
 
   @override
   String messagesMediaDisplayInlineAttachmentLabel(String productName) {
@@ -5249,25 +5707,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get messagesMediaLinkPreviewsSectionTitle => 'Nuorodų peržiūros';
 
   @override
-  String get messagesMediaLinkPreviewsSectionDescription => 'Valdykite, kaip svetainių nuorodos yra peržiūrimos pokalbyje';
+  String get messagesMediaLinkPreviewsSectionDescription =>
+      'Valdykite, kaip svetainių nuorodos yra peržiūrimos pokalbyje';
 
   @override
-  String get messagesMediaLinkPreviewsToggleLabel => 'Rodyti įterptuosius elementus ir svetainių nuorodų peržiūras';
+  String get messagesMediaLinkPreviewsToggleLabel =>
+      'Rodyti įterptuosius elementus ir svetainių nuorodų peržiūras';
 
   @override
   String get messagesMediaReactionsSectionTitle => 'Reakcijos';
 
   @override
-  String get messagesMediaReactionsSectionDescription => 'Konfigūruoti jaustukų reakcijas į žinutes';
+  String get messagesMediaReactionsSectionDescription =>
+      'Konfigūruoti jaustukų reakcijas į žinutes';
 
   @override
-  String get messagesMediaReactionsToggleLabel => 'Rodyti jaustukų reakcijas prie žinučių';
+  String get messagesMediaReactionsToggleLabel =>
+      'Rodyti jaustukų reakcijas prie žinučių';
 
   @override
   String get messagesMediaSpoilersSectionTitle => 'Paslėptas turinys';
 
   @override
-  String get messagesMediaSpoilersSectionDescription => 'Valdyti, kaip rodomas paskelbtas turinys';
+  String get messagesMediaSpoilersSectionDescription =>
+      'Valdyti, kaip rodomas paskelbtas turinys';
 
   @override
   String get messagesMediaSpoilersRadioLabel => 'Rodyti paskelbtą turinį';
@@ -5276,25 +5739,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get messagesMediaSpoilersOnClickName => 'Spustelėjus';
 
   @override
-  String get messagesMediaSpoilersOnClickDescription => 'Rodyti paslėptą turinį paspaudus';
+  String get messagesMediaSpoilersOnClickDescription =>
+      'Rodyti paslėptą turinį paspaudus';
 
   @override
-  String get messagesMediaSpoilersIfModeratorName => 'Kanaluose, kuriuos moderuoju';
+  String get messagesMediaSpoilersIfModeratorName =>
+      'Kanaluose, kuriuos moderuoju';
 
   @override
-  String get messagesMediaSpoilersIfModeratorDescription => 'Visada rodyti paskelbtą turinį kanaluose, kuriuose turite leidimą „Tvarkyti žinutes“';
+  String get messagesMediaSpoilersIfModeratorDescription =>
+      'Visada rodyti paskelbtą turinį kanaluose, kuriuose turite leidimą „Tvarkyti žinutes“';
 
   @override
   String get messagesMediaSpoilersAlwaysName => 'Visada';
 
   @override
-  String get messagesMediaSpoilersAlwaysDescription => 'Visada rodyti paslėptą turinį';
+  String get messagesMediaSpoilersAlwaysDescription =>
+      'Visada rodyti paslėptą turinį';
 
   @override
   String get messagesMediaSizeSectionTitle => 'Medijos dydžio nuostatos';
 
   @override
-  String get messagesMediaSizeSectionDescription => 'Tinkinti didžiausią įterptos ir pridėtos medijos rodymo dydį. Mažesni dydžiai naudoja mažiau ekrano vietos, o didesni rodo daugiau detalių.';
+  String get messagesMediaSizeSectionDescription =>
+      'Tinkinti didžiausią įterptos ir pridėtos medijos rodymo dydį. Mažesni dydžiai naudoja mažiau ekrano vietos, o didesni rodo daugiau detalių.';
 
   @override
   String get messagesMediaSizeEmbedLabel => 'Medija iš nuorodų (įterptiniai)';
@@ -5312,43 +5780,55 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get messagesMediaSizeComfortableName => 'Patogus (550x400)';
 
   @override
-  String get messagesMediaSizeComfortableDescription => 'Didesnis medijos dydis su daugiau detalių';
+  String get messagesMediaSizeComfortableDescription =>
+      'Didesnis medijos dydis su daugiau detalių';
 
   @override
   String get messagesMediaGifsSectionTitle => 'GIF elgsena';
 
   @override
-  String get messagesMediaGifsSectionDescription => 'Valdyti, kaip GIF failai įterpiami į pokalbį';
+  String get messagesMediaGifsSectionDescription =>
+      'Valdyti, kaip GIF failai įterpiami į pokalbį';
 
   @override
-  String get messagesMediaGifsAutoSendLabel => 'Automatiškai siųsti pasirinktus GIF';
+  String get messagesMediaGifsAutoSendLabel =>
+      'Automatiškai siųsti pasirinktus GIF';
 
   @override
-  String get messagesMediaCameraUploadsSectionTitle => 'Nuotraukų iš kameros įkėlimas';
+  String get messagesMediaCameraUploadsSectionTitle =>
+      'Nuotraukų iš kameros įkėlimas';
 
   @override
-  String get messagesMediaCameraUploadsSectionDescription => 'Pasirinkite, ar nuotraukos ir vaizdo įrašai, padaryti naudojant programos kamerą, bus saugomi jūsų įrenginyje';
+  String get messagesMediaCameraUploadsSectionDescription =>
+      'Pasirinkite, ar nuotraukos ir vaizdo įrašai, padaryti naudojant programos kamerą, bus saugomi jūsų įrenginyje';
 
   @override
-  String get messagesMediaCameraUploadsSaveToDeviceLabel => 'Įrašyti į įrenginį';
+  String get messagesMediaCameraUploadsSaveToDeviceLabel =>
+      'Įrašyti į įrenginį';
 
   @override
-  String get messagesMediaAutocompleteSectionTitle => 'Išraiškos automatinis užbaigimas (dvitaškio automatinis užbaigimas)';
+  String get messagesMediaAutocompleteSectionTitle =>
+      'Išraiškos automatinis užbaigimas (dvitaškio automatinis užbaigimas)';
 
   @override
-  String get messagesMediaAutocompleteSectionDescription => 'Valdykite, kas rodoma išraiškos automatinio užbaigimo laukelyje, kai rašote dvitaškį. Tinkinkite, kokie pasiūlymai rodomi, kad atitiktų jūsų nuostatas.';
+  String get messagesMediaAutocompleteSectionDescription =>
+      'Valdykite, kas rodoma išraiškos automatinio užbaigimo laukelyje, kai rašote dvitaškį. Tinkinkite, kokie pasiūlymai rodomi, kad atitiktų jūsų nuostatas.';
 
   @override
-  String get messagesMediaAutocompleteDefaultEmojisLabel => 'Rodyti numatytuosius jaustukus išraiškų automatiniame pildyme';
+  String get messagesMediaAutocompleteDefaultEmojisLabel =>
+      'Rodyti numatytuosius jaustukus išraiškų automatiniame pildyme';
 
   @override
-  String get messagesMediaAutocompleteCustomEmojisLabel => 'Rodyti pasirinktinius jaustukus išraiškų automatiniame pildyme';
+  String get messagesMediaAutocompleteCustomEmojisLabel =>
+      'Rodyti pasirinktinius jaustukus išraiškų automatiniame pildyme';
 
   @override
-  String get messagesMediaAutocompleteStickersLabel => 'Rodyti lipdukus išraiškų automatiniame pildyme';
+  String get messagesMediaAutocompleteStickersLabel =>
+      'Rodyti lipdukus išraiškų automatiniame pildyme';
 
   @override
-  String get messagesMediaAutocompleteSavedMediaLabel => 'Rodyti išsaugotą mediją išraiškų automatiniame pildyme';
+  String get messagesMediaAutocompleteSavedMediaLabel =>
+      'Rodyti išsaugotą mediją išraiškų automatiniame pildyme';
 
   @override
   String get accessibilitySaturationTitle => 'Sodrumas';
@@ -5357,40 +5837,48 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get accessibilityVisualGroupTitle => 'Vaizdas';
 
   @override
-  String get accessibilityAlwaysUnderlineLinksLabel => 'Visada pabraukti nuorodas';
+  String get accessibilityAlwaysUnderlineLinksLabel =>
+      'Visada pabraukti nuorodas';
 
   @override
-  String get accessibilityShowAltTextOnImagesLabel => 'Rodyti alternatyvųjį tekstą prie paveikslėlių';
+  String get accessibilityShowAltTextOnImagesLabel =>
+      'Rodyti alternatyvųjį tekstą prie paveikslėlių';
 
   @override
-  String get accessibilityShowAltTextOnImagesDescription => 'Rodyti alternatyvųjį tekstą po paveikslėliais, kai jis pasiekiamas.';
+  String get accessibilityShowAltTextOnImagesDescription =>
+      'Rodyti alternatyvųjį tekstą po paveikslėliais, kai jis pasiekiamas.';
 
   @override
-  String get accessibilityDimStrikethroughTextLabel => 'Pritemdyti perbrauktą tekstą';
+  String get accessibilityDimStrikethroughTextLabel =>
+      'Pritemdyti perbrauktą tekstą';
 
   @override
   String get accessibilityDmMessagePreviewGroupTitle => 'DM žinučių peržiūros';
 
   @override
-  String get accessibilityDmMessagePreviewModeLabel => 'DM žinučių peržiūros režimas';
+  String get accessibilityDmMessagePreviewModeLabel =>
+      'DM žinučių peržiūros režimas';
 
   @override
   String get accessibilityDmMessagePreviewAllName => 'Visos žinutės';
 
   @override
-  String get accessibilityDmMessagePreviewAllDescription => 'Rodyti žinučių peržiūras visuose DM pokalbiuose';
+  String get accessibilityDmMessagePreviewAllDescription =>
+      'Rodyti žinučių peržiūras visuose DM pokalbiuose';
 
   @override
   String get accessibilityDmMessagePreviewUnreadOnlyName => 'Tik neskaityti DM';
 
   @override
-  String get accessibilityDmMessagePreviewUnreadOnlyDescription => 'Rodyti žinučių peržiūras tik DM su neskaitytomis žinutėmis';
+  String get accessibilityDmMessagePreviewUnreadOnlyDescription =>
+      'Rodyti žinučių peržiūras tik DM su neskaitytomis žinutėmis';
 
   @override
   String get accessibilityDmMessagePreviewNoneName => 'Nėra';
 
   @override
-  String get accessibilityDmMessagePreviewNoneDescription => 'Nerodyti žinučių peržiūrų DM sąraše';
+  String get accessibilityDmMessagePreviewNoneDescription =>
+      'Nerodyti žinučių peržiūrų DM sąraše';
 
   @override
   String get accessibilityScreenReaderGroupTitle => 'Ekrano skaitytuvas';
@@ -5401,19 +5889,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get accessibilityScreenReaderAnnounceNewMessagesLabel => 'Skelbti naujas žinutes';
+  String get accessibilityScreenReaderAnnounceNewMessagesLabel =>
+      'Skelbti naujas žinutes';
 
   @override
-  String get accessibilityScreenReaderAnnounceNewMessagesDescription => 'Leisti ekrano skaitytuvams pranešti apie naujas žinutes, kai jos gaunamos atidarytame kanale. Pranešimų garsai nepaveikiami.';
+  String get accessibilityScreenReaderAnnounceNewMessagesDescription =>
+      'Leisti ekrano skaitytuvams pranešti apie naujas žinutes, kai jos gaunamos atidarytame kanale. Pranešimų garsai nepaveikiami.';
 
   @override
   String get accessibilityTtsGroupTitle => 'Tekstas į kalbą';
 
   @override
-  String get accessibilityTtsGroupDescription => 'Pasirinkite greitį, kuriuo bus skaitomas tekstas.';
+  String get accessibilityTtsGroupDescription =>
+      'Pasirinkite greitį, kuriuo bus skaitomas tekstas.';
 
   @override
-  String get accessibilityTtsSpeechPlaybackSpeedLabel => 'Kalbos atkūrimo greitis';
+  String get accessibilityTtsSpeechPlaybackSpeedLabel =>
+      'Kalbos atkūrimo greitis';
 
   @override
   String get accessibilityTtsPlaySampleLabel => 'Paleisti pavyzdį';
@@ -5436,25 +5928,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get accessibilityKeyboardGroupTitle => 'Klaviatūra';
 
   @override
-  String get accessibilityShowTextareaFocusRingLabel => 'Rodyti fokusavimo žiedą pokalbio teksto laukelyje';
+  String get accessibilityShowTextareaFocusRingLabel =>
+      'Rodyti fokusavimo žiedą pokalbio teksto laukelyje';
 
   @override
-  String get accessibilityEscapeExitsKeyboardModeLabel => 'Klavišu Esc išeinama iš klaviatūros režimo';
+  String get accessibilityEscapeExitsKeyboardModeLabel =>
+      'Klavišu Esc išeinama iš klaviatūros režimo';
 
   @override
-  String get accessibilityShowContextMenuShortcutsLabel => 'Rodyti kontekstinio meniu sparčiuosius klavišus';
+  String get accessibilityShowContextMenuShortcutsLabel =>
+      'Rodyti kontekstinio meniu sparčiuosius klavišus';
 
   @override
-  String get accessibilityConfirmBeforeStartingCallsLabel => 'Patvirtinti prieš pradedant skambučius';
+  String get accessibilityConfirmBeforeStartingCallsLabel =>
+      'Patvirtinti prieš pradedant skambučius';
 
   @override
   String get accessibilityAnimationGroupTitle => 'Animacija';
 
   @override
-  String get accessibilityReducedMotionActiveNote => 'Sumažintas judesys įjungtas, todėl turinio animacijos pagal numatytuosius nustatymus yra pristabdytos. Vis tiek galite jas vėl įjungti, kad jos būtų rodomos.';
+  String get accessibilityReducedMotionActiveNote =>
+      'Sumažintas judesys įjungtas, todėl turinio animacijos pagal numatytuosius nustatymus yra pristabdytos. Vis tiek galite jas vėl įjungti, kad jos būtų rodomos.';
 
   @override
-  String get accessibilityPlayAnimatedEmojisLabel => 'Leisti animuotus jaustukus';
+  String get accessibilityPlayAnimatedEmojisLabel =>
+      'Leisti animuotus jaustukus';
 
   @override
   String get accessibilityAutoPlayGifsMobileLabel => 'Automatiškai leisti GIF';
@@ -5465,97 +5963,121 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get accessibilityPlayingDespiteReducedMotion => 'Leidžiama, nepaisant sumažinto judesio.';
+  String get accessibilityPlayingDespiteReducedMotion =>
+      'Leidžiama, nepaisant sumažinto judesio.';
 
   @override
-  String get accessibilityPausedEmojiByReducedMotion => 'Pristabdyta dėl sumažinto judesio. Įjunkite, kad animuoti jaustukai būtų rodomi.';
+  String get accessibilityPausedEmojiByReducedMotion =>
+      'Pristabdyta dėl sumažinto judesio. Įjunkite, kad animuoti jaustukai būtų rodomi.';
 
   @override
-  String get accessibilityPausedGifByReducedMotion => 'Pristabdyta dėl sumažinto judesio. Įjunkite, kad GIF failai būtų leidžiami.';
+  String get accessibilityPausedGifByReducedMotion =>
+      'Pristabdyta dėl sumažinto judesio. Įjunkite, kad GIF failai būtų leidžiami.';
 
   @override
   String get accessibilityStickerAnimationsTitle => 'Lipdukų animacijos';
 
   @override
-  String get accessibilityStickerAnimationPreferenceLabel => 'Lipdukų animacijos nuostatos';
+  String get accessibilityStickerAnimationPreferenceLabel =>
+      'Lipdukų animacijos nuostatos';
 
   @override
   String get accessibilityStickerAlwaysAnimateName => 'Visada animuoti';
 
   @override
-  String get accessibilityStickerAlwaysAnimateDescription => 'Lipdukai visada bus animuoti';
+  String get accessibilityStickerAlwaysAnimateDescription =>
+      'Lipdukai visada bus animuoti';
 
   @override
-  String get accessibilityStickerAnimateOnInteractionName => 'Animuoti sąveikaujant';
+  String get accessibilityStickerAnimateOnInteractionName =>
+      'Animuoti sąveikaujant';
 
   @override
-  String get accessibilityStickerAnimateOnPressDescription => 'Lipdukai bus animuojami, kai juos paspausite';
+  String get accessibilityStickerAnimateOnPressDescription =>
+      'Lipdukai bus animuojami, kai juos paspausite';
 
   @override
-  String get accessibilityStickerAnimateOnHoverDescription => 'Lipdukai bus animuojami, kai ant jų užvesite pelę arba su jais sąveikausite';
+  String get accessibilityStickerAnimateOnHoverDescription =>
+      'Lipdukai bus animuojami, kai ant jų užvesite pelę arba su jais sąveikausite';
 
   @override
   String get accessibilityStickerNeverAnimateName => 'Niekada neanimuoti';
 
   @override
-  String get accessibilityStickerNeverAnimateDescription => 'Lipdukai niekada nebus animuojami';
+  String get accessibilityStickerNeverAnimateDescription =>
+      'Lipdukai niekada nebus animuojami';
 
   @override
-  String get accessibilityStickersAlwaysDespiteReducedMotion => 'Visada animuojama, nepaisant sumažinto judesio.';
+  String get accessibilityStickersAlwaysDespiteReducedMotion =>
+      'Visada animuojama, nepaisant sumažinto judesio.';
 
   @override
-  String get accessibilityStickersReducedMotionHint => 'Sumažintas judesys apriboja lipdukų animaciją iki sąveikos. Pasirinkite „visada animuoti“, kad nepaisytumėte.';
+  String get accessibilityStickersReducedMotionHint =>
+      'Sumažintas judesys apriboja lipdukų animaciją iki sąveikos. Pasirinkite „visada animuoti“, kad nepaisytumėte.';
 
   @override
-  String get accessibilityStickersDefaultsOnMobile => 'Numatytoji nuostata – animuoti sąveikaujant mobiliajame įrenginyje, siekiant taupyti baterijos energiją.';
+  String get accessibilityStickersDefaultsOnMobile =>
+      'Numatytoji nuostata – animuoti sąveikaujant mobiliajame įrenginyje, siekiant taupyti baterijos energiją.';
 
   @override
   String get accessibilityMotionGroupTitle => 'Judesys';
 
   @override
-  String get accessibilitySyncReducedMotionWithSystemLabel => 'Sinchronizuoti sumažinto judesio nustatymą su sistema';
+  String get accessibilitySyncReducedMotionWithSystemLabel =>
+      'Sinchronizuoti sumažinto judesio nustatymą su sistema';
 
   @override
-  String get accessibilitySyncReducedMotionWithSystemDescription => 'Naudoti šio įrenginio sistemos sumažinto judesio nuostatą arba tinkinti ją toliau.';
+  String get accessibilitySyncReducedMotionWithSystemDescription =>
+      'Naudoti šio įrenginio sistemos sumažinto judesio nuostatą arba tinkinti ją toliau.';
 
   @override
   String get accessibilityReducedMotionOverrideLabel => 'Sumažinti judesį';
 
   @override
-  String get accessibilityStayInteractiveWhenUnfocusedLabel => 'Stay fully interactive when unfocused';
+  String get accessibilityStayInteractiveWhenUnfocusedLabel =>
+      'Stay fully interactive when unfocused';
 
   @override
-  String get accessibilityStayInteractiveWhenUnfocusedDescription => 'Keep hover effects and message action buttons working while the window is unfocused.';
+  String get accessibilityStayInteractiveWhenUnfocusedDescription =>
+      'Keep hover effects and message action buttons working while the window is unfocused.';
 
   @override
-  String get accessibilityReducedMotionOverrideSyncedDescription => 'Išjungti animacijas ir perėjimus. Šiuo metu valdoma jūsų sistemos nustatymų.';
+  String get accessibilityReducedMotionOverrideSyncedDescription =>
+      'Išjungti animacijas ir perėjimus. Šiuo metu valdoma jūsų sistemos nustatymų.';
 
   @override
-  String get accessibilityReducedMotionOverrideManualDescription => 'Išjungti animacijas ir perėjimus visoje programėlėje.';
+  String get accessibilityReducedMotionOverrideManualDescription =>
+      'Išjungti animacijas ir perėjimus visoje programėlėje.';
 
   @override
-  String get accessibilityReducedMotionAnimationTabHint => 'Animuoti jaustukai, GIF ir lipdukai lieka jūsų valioje animacijos skirtuke.';
+  String get accessibilityReducedMotionAnimationTabHint =>
+      'Animuoti jaustukai, GIF ir lipdukai lieka jūsų valioje animacijos skirtuke.';
 
   @override
   String get accessibilityConfirmStartCallTitle => 'Pradėti skambutį?';
 
   @override
-  String get accessibilityConfirmStartCallDescription => 'Ar tikrai norite pradėti šį skambutį?';
+  String get accessibilityConfirmStartCallDescription =>
+      'Ar tikrai norite pradėti šį skambutį?';
 
   @override
   String get accessibilityConfirmStartCallConfirmLabel => 'Pradėti skambutį';
 
   @override
-  String get accessibilityTtsSampleDescription => 'Išklausykite pavyzdinę eilutę pasirinktu greičiu.';
+  String get accessibilityTtsSampleDescription =>
+      'Išklausykite pavyzdinę eilutę pasirinktu greičiu.';
 
   @override
-  String get accessibilityTtsSampleText => 'Daktare, aš iš ateities. Atkeliavau čia jūsų išrastu laiko aparatu. Dabar man reikia jūsų pagalbos, kad grįžčiau į 1985 metus.';
+  String get accessibilityTtsSampleText =>
+      'Daktare, aš iš ateities. Atkeliavau čia jūsų išrastu laiko aparatu. Dabar man reikia jūsų pagalbos, kad grįžčiau į 1985 metus.';
 
   @override
-  String get accessibilityTtsUnsupportedDescription => 'Šiame įrenginyje kalbos sintezė neprieinama.';
+  String get accessibilityTtsUnsupportedDescription =>
+      'Šiame įrenginyje kalbos sintezė neprieinama.';
 
   @override
-  String get accessibilityTtsPlaybackFailedDescription => 'Nepavyko atkurti kalbos. Bandykite dar kartą arba patikrinkite, ar veikia garso išvestis.';
+  String get accessibilityTtsPlaybackFailedDescription =>
+      'Nepavyko atkurti kalbos. Bandykite dar kartą arba patikrinkite, ar veikia garso išvestis.';
 
   @override
   String get ttsSubstitutionUnknownUser => 'nežinomas naudotojas';
@@ -5588,7 +6110,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String ttsReplyingToSaid(String replyAuthorName, String authorName, String formatted) {
+  String ttsReplyingToSaid(
+    String replyAuthorName,
+    String authorName,
+    String formatted,
+  ) {
     return 'Atsakant į $replyAuthorName žinutę, $authorName parašė: $formatted';
   }
 
@@ -5793,8 +6319,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'Jūs jau esate prisijungę prie šio balso kanalo iš $count kitų įrenginių. Ką norėtumėte daryti?',
-      one: 'Jūs jau esate prisijungę prie šio balso kanalo iš 1 kito įrenginio. Ką norėtumėte daryti?',
+      other:
+          'Jūs jau esate prisijungę prie šio balso kanalo iš $count kitų įrenginių. Ką norėtumėte daryti?',
+      one:
+          'Jūs jau esate prisijungę prie šio balso kanalo iš 1 kito įrenginio. Ką norėtumėte daryti?',
     );
     return '$_temp0';
   }
@@ -5804,8 +6332,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       limit,
       locale: localeName,
-      other: 'You\'re already using all $limit allowed connections for this voice channel. Switch to this device or cancel.',
-      one: 'You\'re already using the one allowed connection for this voice channel. Switch to this device or cancel.',
+      other:
+          'You\'re already using all $limit allowed connections for this voice channel. Switch to this device or cancel.',
+      one:
+          'You\'re already using the one allowed connection for this voice channel. Switch to this device or cancel.',
     );
     return '$_temp0';
   }
@@ -5814,16 +6344,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceConnectionConfirmSwitch => 'Perjungti į šį įrenginį';
 
   @override
-  String get voiceConnectionConfirmJustJoin => 'Tiesiog prisijungti (išlaikyti kitus ryšius)';
+  String get voiceConnectionConfirmJustJoin =>
+      'Tiesiog prisijungti (išlaikyti kitus ryšius)';
 
   @override
-  String get voiceConnectionConfirmDoNothing => 'Nieko nedaryti, nenoriu prisijungti';
+  String get voiceConnectionConfirmDoNothing =>
+      'Nieko nedaryti, nenoriu prisijungti';
 
   @override
   String get voiceJoinFailedTitle => 'Nepavyko prisijungti prie balso';
 
   @override
-  String get voiceMultiDeviceDisconnectFailed => 'Nepavyko atjungti kitų jūsų įrenginių. Pabandykite dar kartą po akimirkos.';
+  String get voiceMultiDeviceDisconnectFailed =>
+      'Nepavyko atjungti kitų jūsų įrenginių. Pabandykite dar kartą po akimirkos.';
 
   @override
   String get voiceChannelJoin => 'Prisijungti prie balso kanalo';
@@ -5835,25 +6368,32 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceChannelJoinConnect => 'Prisijungti prie balso pokalbio';
 
   @override
-  String get voiceChannelNoConnectPermission => 'Neturite leidimo prisijungti prie šio balso kanalo';
+  String get voiceChannelNoConnectPermission =>
+      'Neturite leidimo prisijungti prie šio balso kanalo';
 
   @override
-  String get voiceChannelE2eeEncrypted => 'Mikrofonas, kamera ir bendrinamas ekrano turinys yra užšifruoti nuo galo iki galo.';
+  String get voiceChannelE2eeEncrypted =>
+      'Mikrofonas, kamera ir bendrinamas ekrano turinys yra užšifruoti nuo galo iki galo.';
 
   @override
-  String get voiceCallE2eeEncrypted => 'Mikrofonas, kamera ir bendrinamas ekrano turinys yra užšifruoti nuo galo iki galo.';
+  String get voiceCallE2eeEncrypted =>
+      'Mikrofonas, kamera ir bendrinamas ekrano turinys yra užšifruoti nuo galo iki galo.';
 
   @override
-  String get voiceChannelE2eeBroken => 'Šifravimas nuo galo iki galo nepasiekiamas, nes šiame balso kanale yra nepalaikomas dalyvis.';
+  String get voiceChannelE2eeBroken =>
+      'Šifravimas nuo galo iki galo nepasiekiamas, nes šiame balso kanale yra nepalaikomas dalyvis.';
 
   @override
-  String get voiceCallE2eeBroken => 'Šifravimas nuo galo iki galo nepasiekiamas, nes šiame skambutyje yra nepalaikomas dalyvis.';
+  String get voiceCallE2eeBroken =>
+      'Šifravimas nuo galo iki galo nepasiekiamas, nes šiame skambutyje yra nepalaikomas dalyvis.';
 
   @override
-  String get voiceE2eeUpdateRequired => 'Šis klientas turi būti atnaujintas prieš prisijungiant prie šio šifruoto skambučio.';
+  String get voiceE2eeUpdateRequired =>
+      'Šis klientas turi būti atnaujintas prieš prisijungiant prie šio šifruoto skambučio.';
 
   @override
-  String get voiceMicPublishFailedStayConnected => 'Nepavyko paleisti mikrofono. Jūs vis dar esate skambutyje.';
+  String get voiceMicPublishFailedStayConnected =>
+      'Nepavyko paleisti mikrofono. Jūs vis dar esate skambutyje.';
 
   @override
   String get voiceChannelStatusConnecting => 'Jungiamasi…';
@@ -5871,7 +6411,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceParticipantTooltipMuted => 'Nutildytas';
 
   @override
-  String get voiceParticipantTooltipCommunityDeafened => 'Bendruomenės apkurdintas';
+  String get voiceParticipantTooltipCommunityDeafened =>
+      'Bendruomenės apkurdintas';
 
   @override
   String get voiceParticipantTooltipDeafened => 'Garsas išjungtas';
@@ -6067,10 +6608,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceAnnounceMicUnmuted => 'Microphone unmuted';
 
   @override
-  String get accessibilityAnnounceCallJoinsAndLeavesLabel => 'Announce call joins and leaves';
+  String get accessibilityAnnounceCallJoinsAndLeavesLabel =>
+      'Announce call joins and leaves';
 
   @override
-  String get accessibilityAnnounceCallJoinsAndLeavesDescription => 'Let screen readers say who joins or leaves the voice call you\'re in. Connection changes and moderator actions are always announced.';
+  String get accessibilityAnnounceCallJoinsAndLeavesDescription =>
+      'Let screen readers say who joins or leaves the voice call you\'re in. Connection changes and moderator actions are always announced.';
 
   @override
   String get voiceConnectionDisconnected => 'Atjungta';
@@ -6178,7 +6721,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceParticipantMenuCommunityMute => 'Nutildyti bendruomenėje';
 
   @override
-  String get voiceParticipantMenuCommunityDeafen => 'Išjungti garsą bendruomenėje';
+  String get voiceParticipantMenuCommunityDeafen =>
+      'Išjungti garsą bendruomenėje';
 
   @override
   String get voiceParticipantMenuUserVolume => 'Naudotojo garsumas';
@@ -6235,7 +6779,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voicePanelOnlyShowVideosLabel => 'Rodyti tik vaizdo įrašus';
 
   @override
-  String get voicePanelOnlyShowVideosDescription => 'Rodyti tik dalyvius, kurie įjungę kamerą.';
+  String get voicePanelOnlyShowVideosDescription =>
+      'Rodyti tik dalyvius, kurie įjungę kamerą.';
 
   @override
   String get voicePanelShowOwnCameraLabel => 'Rodyti mano kamerą';
@@ -6258,19 +6803,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get voiceCameraPermissionRequired => 'Vaizdo įrašui reikalingas kameros leidimas.';
+  String get voiceCameraPermissionRequired =>
+      'Vaizdo įrašui reikalingas kameros leidimas.';
 
   @override
-  String get voiceMicPermissionRequired => 'Leiskite prieigą prie mikrofono, kad šiame skambutyje galėtumėte įjungti mikrofoną.';
+  String get voiceMicPermissionRequired =>
+      'Leiskite prieigą prie mikrofono, kad šiame skambutyje galėtumėte įjungti mikrofoną.';
 
   @override
-  String get voiceErrorScreenShareToggle => 'Nepavyko pradėti ekrano bendrinimo. Pabandykite dar kartą.';
+  String get voiceErrorScreenShareToggle =>
+      'Nepavyko pradėti ekrano bendrinimo. Pabandykite dar kartą.';
 
   @override
-  String get voiceErrorScreenSharePermissionDenied => 'Ekrano bendrinimo leidimas buvo atmestas.';
+  String get voiceErrorScreenSharePermissionDenied =>
+      'Ekrano bendrinimo leidimas buvo atmestas.';
 
   @override
-  String get voiceErrorScreenShareUnsupported => 'Ekrano bendrinimas nepasiekiamas šiame įrenginyje.';
+  String get voiceErrorScreenShareUnsupported =>
+      'Ekrano bendrinimas nepasiekiamas šiame įrenginyje.';
 
   @override
   String get voiceWatchStream => 'Žiūrėti transliaciją';
@@ -6279,7 +6829,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceStopWatching => 'Nustoti žiūrėti';
 
   @override
-  String get voiceStopWatchingCurrentStreamTooltip => 'Nustoti žiūrėti dabartinį srautą';
+  String get voiceStopWatchingCurrentStreamTooltip =>
+      'Nustoti žiūrėti dabartinį srautą';
 
   @override
   String get voiceScreenShareEnterFullscreenTooltip => 'Visas ekranas';
@@ -6309,19 +6860,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceScreenSharePickerDisplayFallback => 'Display';
 
   @override
-  String get voiceScreenSharePickerNoWindowsTitle => 'No application windows found';
+  String get voiceScreenSharePickerNoWindowsTitle =>
+      'No application windows found';
 
   @override
-  String get voiceScreenSharePickerNoWindowsBody => 'Open an application window, then try again.';
+  String get voiceScreenSharePickerNoWindowsBody =>
+      'Open an application window, then try again.';
 
   @override
   String get voiceScreenSharePickerNoDisplaysTitle => 'No displays found';
 
   @override
-  String get voiceScreenSharePickerNoDisplaysBody => 'Connect a display, then try again.';
+  String get voiceScreenSharePickerNoDisplaysBody =>
+      'Connect a display, then try again.';
 
   @override
-  String get voiceScreenSharePickerLoadFailed => 'Failed to load shareable sources.';
+  String get voiceScreenSharePickerLoadFailed =>
+      'Failed to load shareable sources.';
 
   @override
   String get voiceScreenSharePickerStreamSettings => 'Stream settings';
@@ -6339,10 +6894,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceScreenShareAudioNone => 'No audio';
 
   @override
-  String get voiceScreenSharePickerCheckingPermission => 'Checking screen recording permission...';
+  String get voiceScreenSharePickerCheckingPermission =>
+      'Checking screen recording permission...';
 
   @override
-  String get voiceScreenSharePickerPermissionRequired => 'Screen recording permission required';
+  String get voiceScreenSharePickerPermissionRequired =>
+      'Screen recording permission required';
 
   @override
   String voiceScreenSharePickerPermissionBody(String productName) {
@@ -6350,7 +6907,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get voiceScreenSharePickerPermissionWaiting => 'Still waiting for screen recording access';
+  String get voiceScreenSharePickerPermissionWaiting =>
+      'Still waiting for screen recording access';
 
   @override
   String voiceScreenSharePickerPermissionRelaunchBody(String productName) {
@@ -6373,7 +6931,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceScreenShareEndTooltip => 'End screen share';
 
   @override
-  String get voiceScreenShareConfigureTooltip => 'Configure or end screen share';
+  String get voiceScreenShareConfigureTooltip =>
+      'Configure or end screen share';
 
   @override
   String voiceVideoZoomLevel(String scale) {
@@ -6384,10 +6943,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceOwnScreenShareTitle => 'Transliuojate';
 
   @override
-  String get voiceOwnScreenShareSubtitle => 'Jūsų srautas dalyviams yra tiesiogiai.';
+  String get voiceOwnScreenShareSubtitle =>
+      'Jūsų srautas dalyviams yra tiesiogiai.';
 
   @override
-  String get voiceBlockedParticipantVideoHidden => 'Užblokuoto naudotojo vaizdo įrašas';
+  String get voiceBlockedParticipantVideoHidden =>
+      'Užblokuoto naudotojo vaizdo įrašas';
 
   @override
   String get voiceLiveBadge => 'Tiesiogiai';
@@ -6447,13 +7008,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsMentionFiltersTitle => 'Paminėjimų filtrai';
 
   @override
-  String get notificationsMentionIncludeEveryone => 'Įtraukti @everyone ir @here paminėjimus';
+  String get notificationsMentionIncludeEveryone =>
+      'Įtraukti @everyone ir @here paminėjimus';
 
   @override
-  String get notificationsMentionIncludeRoles => 'Įtraukti vaidmenų paminėjimus';
+  String get notificationsMentionIncludeRoles =>
+      'Įtraukti vaidmenų paminėjimus';
 
   @override
-  String get notificationsMentionIncludeGuilds => 'Įtraukti visus bendruomenės paminėjimus';
+  String get notificationsMentionIncludeGuilds =>
+      'Įtraukti visus bendruomenės paminėjimus';
 
   @override
   String get notificationsNoUnreadTitle => 'Nėra neskaitytų žinučių';
@@ -6465,13 +7029,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsNoMentionsTitle => 'Nėra naujų paminėjimų';
 
   @override
-  String get notificationsNoMentionsBody => 'Visi jūsų paminėjimai čia bus rodomi 7 dienas.';
+  String get notificationsNoMentionsBody =>
+      'Visi jūsų paminėjimai čia bus rodomi 7 dienas.';
 
   @override
   String get notificationsMentionsEndTitle => 'Pasiekėte pabaigą';
 
   @override
-  String get notificationsMentionsEndBody => 'Matėte visus naujausius paminėjimus. Nesijaudinkite, netrukus čia atsiras daugiau.';
+  String get notificationsMentionsEndBody =>
+      'Matėte visus naujausius paminėjimus. Nesijaudinkite, netrukus čia atsiras daugiau.';
 
   @override
   String get notificationsJump => 'Pereiti';
@@ -6538,14 +7104,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String characterCounterTooLongToast(int maxLength) {
-    final intl.NumberFormat maxLengthNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat maxLengthNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String maxLengthString = maxLengthNumberFormat.format(maxLength);
 
     return 'Žinutės gali būti iki $maxLengthString simbolių. Sutrumpinkite šią žinutę, kad galėtumėte ją išsiųsti.';
   }
 
   @override
-  String characterCounterRemainingPlutoniumUpsell(int remaining, String productName, int premiumMaxLength) {
+  String characterCounterRemainingPlutoniumUpsell(
+    int remaining,
+    String productName,
+    int premiumMaxLength,
+  ) {
     return '$remaining simbolių liko. Gaukite „$productName“, kad galėtumėte rašyti iki $premiumMaxLength simbolių.';
   }
 
@@ -6553,7 +7124,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessageFailedToSend => 'Nepavyko išsiųsti žinutės';
 
   @override
-  String get chatMessageFailedToSendTapForOptions => 'Nepavyko išsiųsti žinutės. Palieskite, kad pamatytumėte parinktis.';
+  String get chatMessageFailedToSendTapForOptions =>
+      'Nepavyko išsiųsti žinutės. Palieskite, kad pamatytumėte parinktis.';
 
   @override
   String chatSendFailureDmRestricted(String settingsPath) {
@@ -6561,19 +7133,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatSendFailureUnclaimedDm => 'Jūsų žinutės nepavyko pristatyti. Norėdami siųsti tiesiogines žinutes, turite užregistruoti savo paskyrą.';
+  String get chatSendFailureUnclaimedDm =>
+      'Jūsų žinutės nepavyko pristatyti. Norėdami siųsti tiesiogines žinutes, turite užregistruoti savo paskyrą.';
 
   @override
-  String get chatSendFailureUnclaimedGeneral => 'Jūsų žinutės nepavyko pristatyti. Norėdami siųsti žinutes, turite užregistruoti savo paskyrą.';
+  String get chatSendFailureUnclaimedGeneral =>
+      'Jūsų žinutės nepavyko pristatyti. Norėdami siųsti žinutes, turite užregistruoti savo paskyrą.';
 
   @override
-  String get chatSendFailureContentBlocked => 'Jūsų žinutė nebuvo pristatyta, nes ją pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su palaikymo komanda.';
+  String get chatSendFailureContentBlocked =>
+      'Jūsų žinutė nebuvo pristatyta, nes ją pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su palaikymo komanda.';
 
   @override
-  String get chatSendFailureContentBlockedSelfHosted => 'Jūsų žinutė nebuvo pristatyta, nes ją pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su šios instancijos administratoriais.';
+  String get chatSendFailureContentBlockedSelfHosted =>
+      'Jūsų žinutė nebuvo pristatyta, nes ją pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su šios instancijos administratoriais.';
 
   @override
-  String get chatSendFailureNsfwEmojiSticker => 'Jūsų žinutė negalėjo būti pristatyta, nes joje yra suaugusiems skirtų jaustukų ar lipdukų, kurie neleidžiami šiame kontekste.';
+  String get chatSendFailureNsfwEmojiSticker =>
+      'Jūsų žinutė negalėjo būti pristatyta, nes joje yra suaugusiems skirtų jaustukų ar lipdukų, kurie neleidžiami šiame kontekste.';
 
   @override
   String get chatClientSystemOnlyYouCanSee => 'Šią žinutę matote tik jūs.';
@@ -6588,7 +7165,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardProfilePrivacySection => 'Profilio privatumas';
 
   @override
-  String get privacyDashboardFriendsAndDirectMessagesSection => 'Draugai ir tiesioginės žinutės';
+  String get privacyDashboardFriendsAndDirectMessagesSection =>
+      'Draugai ir tiesioginės žinutės';
 
   @override
   String get privacyDashboardActivitySharingSection => 'Dalijimasis veikla';
@@ -6603,25 +7181,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardDataDeletionSection => 'Duomenų ištrynimas';
 
   @override
-  String get privacyDashboardProfilePrivacyTitle => 'Kas gali matyti visą jūsų profilį';
+  String get privacyDashboardProfilePrivacyTitle =>
+      'Kas gali matyti visą jūsų profilį';
 
   @override
-  String get privacyDashboardProfilePrivacyAllCommunities => 'Draugai ir visos bendruomenės';
+  String get privacyDashboardProfilePrivacyAllCommunities =>
+      'Draugai ir visos bendruomenės';
 
   @override
-  String get privacyDashboardProfilePrivacyAllCommunitiesDesc => 'Visas jūsų profilis matomas draugams ir visiems jūsų bendruomenių nariams';
+  String get privacyDashboardProfilePrivacyAllCommunitiesDesc =>
+      'Visas jūsų profilis matomas draugams ir visiems jūsų bendruomenių nariams';
 
   @override
-  String get privacyDashboardProfilePrivacySmallCommunities => 'Tik draugai ir mažos bendruomenės';
+  String get privacyDashboardProfilePrivacySmallCommunities =>
+      'Tik draugai ir mažos bendruomenės';
 
   @override
-  String get privacyDashboardProfilePrivacySmallCommunitiesDesc => 'Visas jūsų profilis matomas draugams ir bendruomenių, turinčių 200 ar mažiau narių, nariams';
+  String get privacyDashboardProfilePrivacySmallCommunitiesDesc =>
+      'Visas jūsų profilis matomas draugams ir bendruomenių, turinčių 200 ar mažiau narių, nariams';
 
   @override
   String get privacyDashboardProfilePrivacyFriendsOnly => 'Tik draugai';
 
   @override
-  String get privacyDashboardProfilePrivacyFriendsOnlyDesc => 'Visas jūsų profilis matomas tik jūsų draugams';
+  String get privacyDashboardProfilePrivacyFriendsOnlyDesc =>
+      'Visas jūsų profilis matomas tik jūsų draugams';
 
   @override
   String get privacyDashboardFriendRequestsTitle => 'Draugystės užklausos';
@@ -6633,16 +7217,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardFriendRequestsFriendsOfFriends => 'Draugų draugai';
 
   @override
-  String get privacyDashboardFriendRequestsCommunityMembers => 'Bendruomenės nariai';
+  String get privacyDashboardFriendRequestsCommunityMembers =>
+      'Bendruomenės nariai';
 
   @override
   String get privacyDashboardDirectMessagesTitle => 'Tiesioginės žinutės';
 
   @override
-  String get privacyDashboardDirectMessagesMembers => 'Leisti tiesiogines žinutes iš bendruomenės narių';
+  String get privacyDashboardDirectMessagesMembers =>
+      'Leisti tiesiogines žinutes iš bendruomenės narių';
 
   @override
-  String get privacyDashboardDirectMessagesBots => 'Leisti tiesiogines žinutes iš bendruomenės botų';
+  String get privacyDashboardDirectMessagesBots =>
+      'Leisti tiesiogines žinutes iš bendruomenės botų';
 
   @override
   String get privacyDashboardIncomingCallsTitle => 'Gaunamieji skambučiai';
@@ -6651,16 +7238,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardAllowedCallers => 'Leidžiami skambintojai';
 
   @override
-  String get privacyDashboardIncomingCallNobodyDesc => 'Blokuoti visus gaunamus skambučius';
+  String get privacyDashboardIncomingCallNobodyDesc =>
+      'Blokuoti visus gaunamus skambučius';
 
   @override
-  String get privacyDashboardIncomingCallFriendsOnlyDesc => 'Leiskite skambinti tik draugams (rekomenduojama)';
+  String get privacyDashboardIncomingCallFriendsOnlyDesc =>
+      'Leiskite skambinti tik draugams (rekomenduojama)';
 
   @override
-  String get privacyDashboardIncomingCallCustomDesc => 'Leisti draugams ir papildomoms grupėms, kurias pasirenkate';
+  String get privacyDashboardIncomingCallCustomDesc =>
+      'Leisti draugams ir papildomoms grupėms, kurias pasirenkate';
 
   @override
-  String get privacyDashboardIncomingCallEveryoneDesc => 'Leisti visiems skambinti jums, net nepažįstamiems žmonėms';
+  String get privacyDashboardIncomingCallEveryoneDesc =>
+      'Leisti visiems skambinti jums, net nepažįstamiems žmonėms';
 
   @override
   String get privacyDashboardAdditionalGroups => 'Papildomos grupės';
@@ -6672,46 +7263,59 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardSilentCalls => 'Tylūs skambučiai iš visų';
 
   @override
-  String get privacyDashboardGroupDmTitle => 'Kas gali jus pridėti prie grupinių pokalbių';
+  String get privacyDashboardGroupDmTitle =>
+      'Kas gali jus pridėti prie grupinių pokalbių';
 
   @override
   String get privacyDashboardAllowedInvites => 'Leidžiami kvietimai';
 
   @override
-  String get privacyDashboardGroupDmNobodyDesc => 'Niekas negali jūsų pridėti į grupės pokalbius be jūsų sutikimo';
+  String get privacyDashboardGroupDmNobodyDesc =>
+      'Niekas negali jūsų pridėti į grupės pokalbius be jūsų sutikimo';
 
   @override
-  String get privacyDashboardGroupDmFriendsOnlyDesc => 'Leisti tik draugams pridėti jus be prašymo (rekomenduojama)';
+  String get privacyDashboardGroupDmFriendsOnlyDesc =>
+      'Leisti tik draugams pridėti jus be prašymo (rekomenduojama)';
 
   @override
-  String get privacyDashboardGroupDmCustomDesc => 'Leisti draugams ir papildomoms grupėms jus pridėti';
+  String get privacyDashboardGroupDmCustomDesc =>
+      'Leisti draugams ir papildomoms grupėms jus pridėti';
 
   @override
-  String get privacyDashboardGroupDmEveryoneDesc => 'Leisti bet kam pridėti jus į grupės pokalbius be prašymo';
+  String get privacyDashboardGroupDmEveryoneDesc =>
+      'Leisti bet kam pridėti jus į grupės pokalbius be prašymo';
 
   @override
-  String get privacyDashboardVoiceActivityTitle => 'Balso aktyvumas skiltyje „Aktyvūs dabar“';
+  String get privacyDashboardVoiceActivityTitle =>
+      'Balso aktyvumas skiltyje „Aktyvūs dabar“';
 
   @override
-  String get privacyDashboardShareVoiceActivity => 'Bendrinti balso aktyvumą su draugais';
+  String get privacyDashboardShareVoiceActivity =>
+      'Bendrinti balso aktyvumą su draugais';
 
   @override
-  String get privacyDashboardVoiceActivityEnableTitle => 'Bendrinti balso aktyvumą su visais draugais?';
+  String get privacyDashboardVoiceActivityEnableTitle =>
+      'Bendrinti balso aktyvumą su visais draugais?';
 
   @override
-  String get privacyDashboardVoiceActivityDisableTitle => 'Nebesidalyti balso aktyvumu su visais draugais?';
+  String get privacyDashboardVoiceActivityDisableTitle =>
+      'Nebesidalyti balso aktyvumu su visais draugais?';
 
   @override
-  String get privacyDashboardVoiceActivityEnableDesc => 'Netrukus pradėsite bendrinti savo balso aktyvumą su visais draugais, įskaitant būsimus. Apie tai bus pranešta visiems ir tai vėl galėsite pakeisti tik po 24 valandų.';
+  String get privacyDashboardVoiceActivityEnableDesc =>
+      'Netrukus pradėsite bendrinti savo balso aktyvumą su visais draugais, įskaitant būsimus. Apie tai bus pranešta visiems ir tai vėl galėsite pakeisti tik po 24 valandų.';
 
   @override
-  String get privacyDashboardVoiceActivityDisableDesc => 'Ketinate nustoti bendrinti savo balso aktyvumą su visais savo draugais, įskaitant būsimus. Apie tai bus pranešta visiems ir tai vėl galėsite pakeisti tik po 24 valandų.';
+  String get privacyDashboardVoiceActivityDisableDesc =>
+      'Ketinate nustoti bendrinti savo balso aktyvumą su visais savo draugais, įskaitant būsimus. Apie tai bus pranešta visiems ir tai vėl galėsite pakeisti tik po 24 valandų.';
 
   @override
-  String get privacyDashboardVoiceActivityEnableConfirm => 'Taip, bendrinti su visais draugais';
+  String get privacyDashboardVoiceActivityEnableConfirm =>
+      'Taip, bendrinti su visais draugais';
 
   @override
-  String get privacyDashboardVoiceActivityDisableConfirm => 'Taip, nebebendrinti';
+  String get privacyDashboardVoiceActivityDisableConfirm =>
+      'Taip, nebebendrinti';
 
   @override
   String privacyDashboardVoiceActivityCooldown(String time) {
@@ -6719,55 +7323,69 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get privacyDashboardVoiceActivityUpdated => 'Balso aktyvumo bendrinimas atnaujintas';
+  String get privacyDashboardVoiceActivityUpdated =>
+      'Balso aktyvumo bendrinimas atnaujintas';
 
   @override
-  String get privacyDashboardVoiceActivityUpdateFailed => 'Šiuo metu nepavyko atnaujinti balso aktyvumo bendrinimo';
+  String get privacyDashboardVoiceActivityUpdateFailed =>
+      'Šiuo metu nepavyko atnaujinti balso aktyvumo bendrinimo';
 
   @override
-  String get privacyDashboardDataExportDesc => 'Sukursite atsisiunčiamą savo paskyros duomenų archyvą, įskaitant žinutes ir priedų URL. Dauguma žmonių renkasi viską, bet toliau galite susiaurinti apimtį.';
+  String get privacyDashboardDataExportDesc =>
+      'Sukursite atsisiunčiamą savo paskyros duomenų archyvą, įskaitant žinutes ir priedų URL. Dauguma žmonių renkasi viską, bet toliau galite susiaurinti apimtį.';
 
   @override
   String get privacyDashboardExportMyData => 'Eksportuoti mano duomenis';
 
   @override
-  String get privacyDashboardDataDeletionDesc => 'Visam laikui pašalinkite žinutes, kurias išsiuntėte DM, grupės DM ir bendruomenėse. Darbas vykdomas fone, o kai jis bus baigtas, gausite DM.';
+  String get privacyDashboardDataDeletionDesc =>
+      'Visam laikui pašalinkite žinutes, kurias išsiuntėte DM, grupės DM ir bendruomenėse. Darbas vykdomas fone, o kai jis bus baigtas, gausite DM.';
 
   @override
   String get privacyDashboardDeleteMyMessages => 'Ištrinti mano žinutes';
 
   @override
-  String get privacyDashboardDmConfirmAllowMembersTitle => 'Leisti tiesiogines žinutes iš bendruomenės narių?';
+  String get privacyDashboardDmConfirmAllowMembersTitle =>
+      'Leisti tiesiogines žinutes iš bendruomenės narių?';
 
   @override
-  String get privacyDashboardDmConfirmBlockMembersTitle => 'Blokuoti bendruomenės narių tiesiogines žinutes?';
+  String get privacyDashboardDmConfirmBlockMembersTitle =>
+      'Blokuoti bendruomenės narių tiesiogines žinutes?';
 
   @override
-  String get privacyDashboardDmConfirmAllowBotsTitle => 'Leisti botams siųsti jums tiesiogines žinutes?';
+  String get privacyDashboardDmConfirmAllowBotsTitle =>
+      'Leisti botams siųsti jums tiesiogines žinutes?';
 
   @override
-  String get privacyDashboardDmConfirmBlockBotsTitle => 'Blokuoti botų siunčiamas tiesiogines žinutes?';
+  String get privacyDashboardDmConfirmBlockBotsTitle =>
+      'Blokuoti botų siunčiamas tiesiogines žinutes?';
 
   @override
-  String get privacyDashboardDmConfirmAllowMembersDesc => 'Ar taip pat norite leisti tiesiogines žinutes iš esamų bendruomenių narių?';
+  String get privacyDashboardDmConfirmAllowMembersDesc =>
+      'Ar taip pat norite leisti tiesiogines žinutes iš esamų bendruomenių narių?';
 
   @override
-  String get privacyDashboardDmConfirmBlockMembersDesc => 'Ar taip pat norite blokuoti tiesiogines žinutes iš esamų bendruomenių narių?';
+  String get privacyDashboardDmConfirmBlockMembersDesc =>
+      'Ar taip pat norite blokuoti tiesiogines žinutes iš esamų bendruomenių narių?';
 
   @override
-  String get privacyDashboardDmConfirmAllowBotsDesc => 'Ar taip pat norite leisti botams iš esamų bendruomenių siųsti jums tiesiogines žinutes?';
+  String get privacyDashboardDmConfirmAllowBotsDesc =>
+      'Ar taip pat norite leisti botams iš esamų bendruomenių siųsti jums tiesiogines žinutes?';
 
   @override
-  String get privacyDashboardDmConfirmBlockBotsDesc => 'Ar norite blokuoti robotus ir iš esamų bendruomenių?';
+  String get privacyDashboardDmConfirmBlockBotsDesc =>
+      'Ar norite blokuoti robotus ir iš esamų bendruomenių?';
 
   @override
-  String get privacyDashboardDmConfirmPerCommunityHint => 'Taip pat galite pakeisti šį nustatymą kiekvienai bendruomenei ilgai paspaudę bendruomenės pavadinimą ir pasirinkę „Privatumo nustatymai“.';
+  String get privacyDashboardDmConfirmPerCommunityHint =>
+      'Taip pat galite pakeisti šį nustatymą kiekvienai bendruomenei ilgai paspaudę bendruomenės pavadinimą ir pasirinkę „Privatumo nustatymai“.';
 
   @override
   String get privacyDashboardDmConfirmAllowAll => 'Leisti visoms bendruomenėms';
 
   @override
-  String get privacyDashboardDmConfirmBlockAll => 'Blokuoti visose bendruomenėse';
+  String get privacyDashboardDmConfirmBlockAll =>
+      'Blokuoti visose bendruomenėse';
 
   @override
   String get privacyDashboardDmConfirmSkip => 'Praleisti šį žingsnį';
@@ -6776,16 +7394,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardDataRequestGoBack => 'Grįžti';
 
   @override
-  String get privacyDashboardDataRequestExportTitle => 'Eksportuoti mano duomenis';
+  String get privacyDashboardDataRequestExportTitle =>
+      'Eksportuoti mano duomenis';
 
   @override
   String get privacyDashboardDataRequestDeleteTitle => 'Ištrinti mano žinutes';
 
   @override
-  String get privacyDashboardDataRequestExportSuccess => 'Apdorosime tai kuo greičiau. Gausite el. laišką, kai archyvas bus paruoštas.';
+  String get privacyDashboardDataRequestExportSuccess =>
+      'Apdorosime tai kuo greičiau. Gausite el. laišką, kai archyvas bus paruoštas.';
 
   @override
-  String get privacyDashboardDataRequestDeleteSuccess => 'Apdorosime tai kuo greičiau. Kai bus atlikta, gausite iš mūsų tiesioginę žinutę.';
+  String get privacyDashboardDataRequestDeleteSuccess =>
+      'Apdorosime tai kuo greičiau. Kai bus atlikta, gausite iš mūsų tiesioginę žinutę.';
 
   @override
   String get privacyDashboardDataRequestScopeTitle => 'Ką įtraukti';
@@ -6794,37 +7415,45 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardDataRequestExportEverything => 'Viskas';
 
   @override
-  String get privacyDashboardDataRequestExportEverythingDesc => 'Eksportuoti visas kada nors išsiųstas žinutes, taip pat visus paskyros nustatymus, narystes ir metaduomenis.';
+  String get privacyDashboardDataRequestExportEverythingDesc =>
+      'Eksportuoti visas kada nors išsiųstas žinutes, taip pat visus paskyros nustatymus, narystes ir metaduomenis.';
 
   @override
   String get privacyDashboardDataRequestExportCustom => 'Atskiras pasirinkimas';
 
   @override
-  String get privacyDashboardDataRequestExportCustomDesc => 'Pasirinkite, kokius pokalbių tipus, bendruomenes ir laikotarpį įtraukti į archyvą.';
+  String get privacyDashboardDataRequestExportCustomDesc =>
+      'Pasirinkite, kokius pokalbių tipus, bendruomenes ir laikotarpį įtraukti į archyvą.';
 
   @override
-  String get privacyDashboardDataRequestDeleteSelected => 'Pasirinkite, ką įtraukti';
+  String get privacyDashboardDataRequestDeleteSelected =>
+      'Pasirinkite, ką įtraukti';
 
   @override
-  String get privacyDashboardDataRequestDeleteSelectedDesc => 'Pasirinkite, kokių tipų pokalbius išvalyti.';
+  String get privacyDashboardDataRequestDeleteSelectedDesc =>
+      'Pasirinkite, kokių tipų pokalbius išvalyti.';
 
   @override
-  String get privacyDashboardDataRequestDeleteInaccessible => 'Tik vietos, kurių nebegaliu pasiekti';
+  String get privacyDashboardDataRequestDeleteInaccessible =>
+      'Tik vietos, kurių nebegaliu pasiekti';
 
   @override
-  String get privacyDashboardDataRequestDeleteInaccessibleDesc => 'Ištrinti žinutes tik iš bendruomenių ir grupės DM, iš kurių išėjote arba buvote pašalinti.';
+  String get privacyDashboardDataRequestDeleteInaccessibleDesc =>
+      'Ištrinti žinutes tik iš bendruomenių ir grupės DM, iš kurių išėjote arba buvote pašalinti.';
 
   @override
   String get privacyDashboardDataRequestKindsTitle => 'Kurie pokalbiai';
 
   @override
-  String get privacyDashboardDataRequestKindsBody => 'Nurodykite, kokius pokalbius norite įtraukti.';
+  String get privacyDashboardDataRequestKindsBody =>
+      'Nurodykite, kokius pokalbius norite įtraukti.';
 
   @override
   String get privacyDashboardDataRequestKindDms => 'Atviri DM';
 
   @override
-  String get privacyDashboardDataRequestKindDmsClosed => 'Uždaryti DM pokalbiai';
+  String get privacyDashboardDataRequestKindDmsClosed =>
+      'Uždaryti DM pokalbiai';
 
   @override
   String get privacyDashboardDataRequestKindGroupDms => 'Grupės DM';
@@ -6833,19 +7462,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardDataRequestKindCommunities => 'Bendruomenės';
 
   @override
-  String get privacyDashboardDataRequestCommunitiesTitle => 'Kurios bendruomenės';
+  String get privacyDashboardDataRequestCommunitiesTitle =>
+      'Kurios bendruomenės';
 
   @override
-  String get privacyDashboardDataRequestGuildFilterMode => 'Bendruomenės filtras';
+  String get privacyDashboardDataRequestGuildFilterMode =>
+      'Bendruomenės filtras';
 
   @override
-  String get privacyDashboardDataRequestGuildFilterExclude => 'Įtraukti visus, išskyrus pasirinktus';
+  String get privacyDashboardDataRequestGuildFilterExclude =>
+      'Įtraukti visus, išskyrus pasirinktus';
 
   @override
   String get privacyDashboardDataRequestGuildFilterInclude => 'Tik pasirinkti';
 
   @override
-  String get privacyDashboardDataRequestCommunitiesEmpty => 'Šiuo metu nesate jokioje bendruomenėje.';
+  String get privacyDashboardDataRequestCommunitiesEmpty =>
+      'Šiuo metu nesate jokioje bendruomenėje.';
 
   @override
   String get privacyDashboardDataRequestWhenTitle => 'Laikotarpis';
@@ -6857,7 +7490,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardDataRequestAllTime => 'Visas laikotarpis';
 
   @override
-  String get privacyDashboardDataRequestCustomRange => 'Pasirinktinis laikotarpis';
+  String get privacyDashboardDataRequestCustomRange =>
+      'Pasirinktinis laikotarpis';
 
   @override
   String get privacyDashboardDataRequestStartDate => 'Pradžios data';
@@ -6866,28 +7500,36 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardDataRequestEndDate => 'Pabaigos data';
 
   @override
-  String get privacyDashboardDataRequestDateHelper => 'Palikite bet kurį laukelį tuščią, kad ta laikotarpio riba liktų neribota.';
+  String get privacyDashboardDataRequestDateHelper =>
+      'Palikite bet kurį laukelį tuščią, kad ta laikotarpio riba liktų neribota.';
 
   @override
-  String get privacyDashboardDataRequestNeedInclusion => 'Pasirinkite bent vieną pokalbių tipą, kurį norite įtraukti.';
+  String get privacyDashboardDataRequestNeedInclusion =>
+      'Pasirinkite bent vieną pokalbių tipą, kurį norite įtraukti.';
 
   @override
-  String get privacyDashboardDataRequestDateRangeError => 'Pradžios data turi būti ankstesnė už pabaigos datą.';
+  String get privacyDashboardDataRequestDateRangeError =>
+      'Pradžios data turi būti ankstesnė už pabaigos datą.';
 
   @override
-  String get privacyDashboardDataRequestConfirmTitle => 'Peržiūrėti ir patvirtinti';
+  String get privacyDashboardDataRequestConfirmTitle =>
+      'Peržiūrėti ir patvirtinti';
 
   @override
-  String get privacyDashboardDataRequestExportConfirmEverything => 'Sukursime atsisiunčiamą archyvą su visomis jūsų kada nors išsiųstomis žinutėmis ir atsiųsime jums el. laišką, kai jis bus paruoštas. Atsisiuntimo nuoroda tame el. laiške nustos galioti po 7 dienų.';
+  String get privacyDashboardDataRequestExportConfirmEverything =>
+      'Sukursime atsisiunčiamą archyvą su visomis jūsų kada nors išsiųstomis žinutėmis ir atsiųsime jums el. laišką, kai jis bus paruoštas. Atsisiuntimo nuoroda tame el. laiške nustos galioti po 7 dienų.';
 
   @override
-  String get privacyDashboardDataRequestExportConfirmCustom => 'Sukursime atsisiunčiamą archyvą, atitinkantį toliau nurodytus filtrus, ir atsiųsime jums el. laišką, kai jis bus paruoštas. Atsisiuntimo nuoroda tame el. laiške nustos galioti po 7 dienų.';
+  String get privacyDashboardDataRequestExportConfirmCustom =>
+      'Sukursime atsisiunčiamą archyvą, atitinkantį toliau nurodytus filtrus, ir atsiųsime jums el. laišką, kai jis bus paruoštas. Atsisiuntimo nuoroda tame el. laiške nustos galioti po 7 dienų.';
 
   @override
-  String get privacyDashboardDataRequestDeleteConfirm => 'Visam laikui ištrinti žinutes, atitinkančias toliau nurodytus filtrus. Šio veiksmo anuliuoti negalima.';
+  String get privacyDashboardDataRequestDeleteConfirm =>
+      'Visam laikui ištrinti žinutes, atitinkančias toliau nurodytus filtrus. Šio veiksmo anuliuoti negalima.';
 
   @override
-  String get privacyDashboardDataRequestDeleteDanger => 'Kai tik tai prasidės, atkurti nebebus įmanoma. Baigus procesą, atsiųsime jums tiesioginę žinutę.';
+  String get privacyDashboardDataRequestDeleteDanger =>
+      'Kai tik tai prasidės, atkurti nebebus įmanoma. Baigus procesą, atsiųsime jums tiesioginę žinutę.';
 
   @override
   String get privacyDashboardDataRequestRequestExport => 'Prašyti eksporto';
@@ -6948,19 +7590,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get privacyDashboardDataRequestSummaryDmsOpen => 'Atviros tiesioginės žinutės';
+  String get privacyDashboardDataRequestSummaryDmsOpen =>
+      'Atviros tiesioginės žinutės';
 
   @override
-  String get privacyDashboardDataRequestSummaryDmsClosed => 'Uždarytos tiesioginės žinutės';
+  String get privacyDashboardDataRequestSummaryDmsClosed =>
+      'Uždarytos tiesioginės žinutės';
 
   @override
-  String get privacyDashboardDataRequestSummaryDmsBoth => 'Tiesioginės žinutės (atidarytos ir uždarytos)';
+  String get privacyDashboardDataRequestSummaryDmsBoth =>
+      'Tiesioginės žinutės (atidarytos ir uždarytos)';
 
   @override
   String get privacyDashboardDataRequestSummaryGroupDms => 'Grupės DM';
 
   @override
-  String get privacyDashboardDataRequestSummaryCommunitiesIncluded => 'Bendruomenės';
+  String get privacyDashboardDataRequestSummaryCommunitiesIncluded =>
+      'Bendruomenės';
 
   @override
   String privacyDashboardDurationHoursMinutes(int hours, int minutes) {
@@ -7022,10 +7668,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get privacyDashboardRetry => 'Bandykite dar kartą';
 
   @override
-  String get privacyDashboardSensitiveContentSaveFailed => 'Nepavyko įrašyti jautraus turinio nuostatų.';
+  String get privacyDashboardSensitiveContentSaveFailed =>
+      'Nepavyko įrašyti jautraus turinio nuostatų.';
 
   @override
-  String get privacyDashboardDataRequestFailed => 'Nepavyko užbaigti užklausos.';
+  String get privacyDashboardDataRequestFailed =>
+      'Nepavyko užbaigti užklausos.';
 
   @override
   String get chatMessageDeleteFailed => 'Nepavyko ištrinti';
@@ -7037,10 +7685,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessageOtherReaction => 'Other reaction…';
 
   @override
-  String get doubleTapReactionHint => 'Dukart bakstelėkite žinutę, kad sureaguotumėte';
+  String get doubleTapReactionHint =>
+      'Dukart bakstelėkite žinutę, kad sureaguotumėte';
 
   @override
-  String get doubleTapEditHint => 'Dukart bakstelėkite savo žinutę, kad ją redaguotumėte';
+  String get doubleTapEditHint =>
+      'Dukart bakstelėkite savo žinutę, kad ją redaguotumėte';
 
   @override
   String get doubleTapReactionEdit => 'Redaguoti';
@@ -7049,55 +7699,68 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get doubleTapReactionEditTitle => 'Redaguoti numatytąjį';
 
   @override
-  String get doubleTapReactionEditSubtitle => 'Pasirinkite dukart palietus siunčiamą jaustuką';
+  String get doubleTapReactionEditSubtitle =>
+      'Pasirinkite dukart palietus siunčiamą jaustuką';
 
   @override
   String get messagesMediaGesturesSectionTitle => 'Gestai';
 
   @override
-  String get messagesMediaGesturesSectionDescription => 'Konfigūruokite dvigubą bakstelėjimą ir perbraukimą žinutėse.';
+  String get messagesMediaGesturesSectionDescription =>
+      'Konfigūruokite dvigubą bakstelėjimą ir perbraukimą žinutėse.';
 
   @override
   String get messagesMediaGesturesReactionLabel => 'Reakcijos jaustukas';
 
   @override
-  String get messagesMediaGesturesReactionDescription => 'Naudojamas, kai dvigubas bakstelėjimas prideda reakciją.';
+  String get messagesMediaGesturesReactionDescription =>
+      'Naudojamas, kai dvigubas bakstelėjimas prideda reakciją.';
 
   @override
-  String get messagesMediaGesturesDoubleTapActionLabel => 'Dvigubo bakstelėjimo veiksmas';
+  String get messagesMediaGesturesDoubleTapActionLabel =>
+      'Dvigubo bakstelėjimo veiksmas';
 
   @override
-  String get messagesMediaGesturesDoubleTapActionReactName => 'Pridėti reakciją';
+  String get messagesMediaGesturesDoubleTapActionReactName =>
+      'Pridėti reakciją';
 
   @override
-  String get messagesMediaGesturesDoubleTapActionReactDescription => 'Prideda jūsų numatytąjį dvigubo bakstelėjimo jaustuką kaip reakciją.';
+  String get messagesMediaGesturesDoubleTapActionReactDescription =>
+      'Prideda jūsų numatytąjį dvigubo bakstelėjimo jaustuką kaip reakciją.';
 
   @override
   String get messagesMediaGesturesDoubleTapActionEditName => 'Redaguoti žinutę';
 
   @override
-  String get messagesMediaGesturesDoubleTapActionEditDescription => 'Atidaro redaktorių jūsų išsiųstose žinutėse. Kitoms žinutėms tai neturi įtakos.';
+  String get messagesMediaGesturesDoubleTapActionEditDescription =>
+      'Atidaro redaktorių jūsų išsiųstose žinutėse. Kitoms žinutėms tai neturi įtakos.';
 
   @override
   String get messagesMediaGesturesDoubleTapActionNoneName => 'Nieko';
 
   @override
-  String get messagesMediaGesturesDoubleTapActionNoneDescription => 'Dvigubas bakstelėjimas išjungtas.';
+  String get messagesMediaGesturesDoubleTapActionNoneDescription =>
+      'Dvigubas bakstelėjimas išjungtas.';
 
   @override
-  String get messagesMediaGesturesSwipeRightToLeftLabel => 'Perbraukimas iš dešinės į kairę';
+  String get messagesMediaGesturesSwipeRightToLeftLabel =>
+      'Perbraukimas iš dešinės į kairę';
 
   @override
-  String get messagesMediaGesturesSwipeRightToLeftReplyName => 'Perbraukti ir atsakyti';
+  String get messagesMediaGesturesSwipeRightToLeftReplyName =>
+      'Perbraukti ir atsakyti';
 
   @override
-  String get messagesMediaGesturesSwipeRightToLeftReplyDescription => 'Perbraukite žinutę, kad atsakytumėte, o savo žinutes redaguokite palaikę.';
+  String get messagesMediaGesturesSwipeRightToLeftReplyDescription =>
+      'Perbraukite žinutę, kad atsakytumėte, o savo žinutes redaguokite palaikę.';
 
   @override
-  String get messagesMediaGesturesSwipeRightToLeftChannelDetailsName => 'Rodyti kanalo informaciją';
+  String get messagesMediaGesturesSwipeRightToLeftChannelDetailsName =>
+      'Rodyti kanalo informaciją';
 
   @override
-  String get messagesMediaGesturesSwipeRightToLeftChannelDetailsDescription => 'Perbraukite žinutę arba bakstelėkite kanalo antraštę, kad atidarytumėte kanalo informaciją šoniniame skydelyje.';
+  String get messagesMediaGesturesSwipeRightToLeftChannelDetailsDescription =>
+      'Perbraukite žinutę arba bakstelėkite kanalo antraštę, kad atidarytumėte kanalo informaciją šoniniame skydelyje.';
 
   @override
   String get chatMessageEdit => 'Redaguoti žinutę';
@@ -7127,7 +7790,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationChannelMessagesSilent => 'Žinutės be garso';
 
   @override
-  String get notificationChannelDirectMessagesSilent => 'Asmeninės žinutės be garso';
+  String get notificationChannelDirectMessagesSilent =>
+      'Asmeninės žinutės be garso';
 
   @override
   String get notificationChannelDescription => 'Žinutės ir įspėjimai';
@@ -7184,10 +7848,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forwardSuccessToast => 'Žinutė persiųsta';
 
   @override
-  String get forwardCommentSlowmodeDisabled => 'Komentarai nepasiekiami, nes pasirinktame kanale įjungtas lėtasis režimas.';
+  String get forwardCommentSlowmodeDisabled =>
+      'Komentarai nepasiekiami, nes pasirinktame kanale įjungtas lėtasis režimas.';
 
   @override
-  String get forwardSendSlowmodeBlocked => 'Laukiama, kol pasibaigs lėtasis režimas viename ar keliuose pasirinktuose kanaluose.';
+  String get forwardSendSlowmodeBlocked =>
+      'Laukiama, kol pasibaigs lėtasis režimas viename ar keliuose pasirinktuose kanaluose.';
 
   @override
   String get slowmodeRateLimitedTitle => 'Lėtasis režimas aktyvus';
@@ -7198,7 +7864,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatAttachmentDropSlowmodeDisabled => 'Tiesioginis įkėlimas išjungtas lėtojo režimo metu.';
+  String get chatAttachmentDropSlowmodeDisabled =>
+      'Tiesioginis įkėlimas išjungtas lėtojo režimo metu.';
 
   @override
   String get shareMediaTitle => 'Bendrinti su';
@@ -7221,19 +7888,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get shareMediaFailedToast => 'Nepavyko bendrinti medijos';
 
   @override
-  String get forwardDestinationNoSendPermission => 'Negalite čia siųsti žinučių';
+  String get forwardDestinationNoSendPermission =>
+      'Negalite čia siųsti žinučių';
 
   @override
-  String get forwardDestinationNoEmbedPermission => 'Negalite čia įterpti nuorodų';
+  String get forwardDestinationNoEmbedPermission =>
+      'Negalite čia įterpti nuorodų';
 
   @override
-  String get forwardDestinationNoAttachPermission => 'Negalite čia pridėti failų';
+  String get forwardDestinationNoAttachPermission =>
+      'Negalite čia pridėti failų';
 
   @override
-  String get forwardDestinationGuildSendDisabled => 'Šioje bendruomenėje žinučių siuntimas išjungtas';
+  String get forwardDestinationGuildSendDisabled =>
+      'Šioje bendruomenėje žinučių siuntimas išjungtas';
 
   @override
-  String get forwardDestinationTimedOut => 'Jums taikomas laiko apribojimas šioje bendruomenėje';
+  String get forwardDestinationTimedOut =>
+      'Jums taikomas laiko apribojimas šioje bendruomenėje';
 
   @override
   String forwardDestinationSlowmodeCoolingDown(String remaining) {
@@ -7267,7 +7939,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessageTranslateFailed => 'Nepavyko išversti šio pranešimo.';
 
   @override
-  String get chatMessageTranslateUnavailable => 'Vertimas nepasiekiamas šiame įrenginyje.';
+  String get chatMessageTranslateUnavailable =>
+      'Vertimas nepasiekiamas šiame įrenginyje.';
 
   @override
   String get chatMessageSpeak => 'Perskaityti žinutę';
@@ -7336,7 +8009,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessageDebugCopyJson => 'Kopijuoti JSON';
 
   @override
-  String get chatMessageDebugJsonCopiedToast => 'Žinutės JSON nukopijuota į iškarpinę';
+  String get chatMessageDebugJsonCopiedToast =>
+      'Žinutės JSON nukopijuota į iškarpinę';
 
   @override
   String get chatReactionsSheetTitle => 'Reakcijos';
@@ -7366,7 +8040,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get reportFlowSummaryTitle => 'Peržiūrėkite savo pranešimą';
 
   @override
-  String get reportFlowSummarySubtitle => 'Įsitikinkite, kad viskas atrodo gerai, prieš siųsdami.';
+  String get reportFlowSummarySubtitle =>
+      'Įsitikinkite, kad viskas atrodo gerai, prieš siųsdami.';
 
   @override
   String reportFlowDisclaimer(String guidelines) {
@@ -7377,7 +8052,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get reportFlowCommunityGuidelinesLink => 'bendruomenės gairių';
 
   @override
-  String get reportFlowDisclaimerNoLink => 'Praneškite tik tai, ką sąžiningai laikote taisyklių pažeidimu, ir prašome nesiųsti to paties pranešimo du kartus.';
+  String get reportFlowDisclaimerNoLink =>
+      'Praneškite tik tai, ką sąžiningai laikote taisyklių pažeidimu, ir prašome nesiųsti to paties pranešimo du kartus.';
 
   @override
   String get reportFlowSelectedMessage => 'Žinutė, apie kurią pranešate';
@@ -7407,7 +8083,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get reportFlowThankYouTitle => 'Pranešimas išsiųstas';
 
   @override
-  String get reportFlowThankYouNoReportTitle => 'Ačiū, kad atkreipėte į tai dėmesį';
+  String get reportFlowThankYouNoReportTitle =>
+      'Ačiū, kad atkreipėte į tai dėmesį';
 
   @override
   String reportFlowThankYouBody(String productName) {
@@ -7415,13 +8092,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get reportFlowThankYouBodySelfHosted => 'Šios instancijos administratoriai peržiūrės jūsų pranešimą. Mes neatskleisime, kad jį pateikėte jūs.';
+  String get reportFlowThankYouBodySelfHosted =>
+      'Šios instancijos administratoriai peržiūrės jūsų pranešimą. Mes neatskleisime, kad jį pateikėte jūs.';
 
   @override
-  String get reportFlowThankYouNoReportBody => 'Dėkojame, kad mums pranešėte. Tai savaime nepažeidžia mūsų taisyklių, todėl pranešimo nesiuntėme. Jei tai nukreipta prieš kokį nors asmenį arba vartojami įžeidžiantys epitetai, praneškite apie tai dar kartą ir pasirinkite „Įžeidžiantis ar žalingas turinys“.';
+  String get reportFlowThankYouNoReportBody =>
+      'Dėkojame, kad mums pranešėte. Tai savaime nepažeidžia mūsų taisyklių, todėl pranešimo nesiuntėme. Jei tai nukreipta prieš kokį nors asmenį arba vartojami įžeidžiantys epitetai, praneškite apie tai dar kartą ir pasirinkite „Įžeidžiantis ar žalingas turinys“.';
 
   @override
-  String get reportFlowThankYouNoReportBodyShort => 'Dėkojame, kad mums pranešėte. Tai savaime nepažeidžia mūsų taisyklių, todėl pranešimo nesiuntėme.';
+  String get reportFlowThankYouNoReportBodyShort =>
+      'Dėkojame, kad mums pranešėte. Tai savaime nepažeidžia mūsų taisyklių, todėl pranešimo nesiuntėme.';
 
   @override
   String get reportFlowMoreYouCanDo => 'Jūsų galimybės';
@@ -7432,7 +8112,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get reportFlowBlockDescription => 'Paslepia šio naudotojo žinutes ir neleidžia rašyti jums';
+  String get reportFlowBlockDescription =>
+      'Paslepia šio naudotojo žinutes ir neleidžia rašyti jums';
 
   @override
   String get reportFlowBlockButton => 'Blokuoti';
@@ -7441,7 +8122,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get reportFlowBlockedButton => 'Užblokuota';
 
   @override
-  String get reportFlowUrgentBanner => 'Jei kam nors gresia tiesioginis pavojus, pirmiausia kreipkitės į vietines pagalbos tarnybas.';
+  String get reportFlowUrgentBanner =>
+      'Jei kam nors gresia tiesioginis pavojus, pirmiausia kreipkitės į vietines pagalbos tarnybas.';
 
   @override
   String get reportFlowLoadFailed => 'Nepavyko įkelti pranešimo formos.';
@@ -7450,25 +8132,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get reportFlowTryAgain => 'Bandyti dar kartą';
 
   @override
-  String get reportFlowOutdated => 'Pranešimo forma pasikeitė. Pradėkite iš naujo.';
+  String get reportFlowOutdated =>
+      'Pranešimo forma pasikeitė. Pradėkite iš naujo.';
 
   @override
   String get reportFlowAlreadyReported => 'Jau pranešėte apie šią žinutę.';
 
   @override
-  String get reportFlowAlreadyReportedProfile => 'Jau šiandien pranešėte apie šį profilį.';
+  String get reportFlowAlreadyReportedProfile =>
+      'Jau šiandien pranešėte apie šį profilį.';
 
   @override
-  String get reportFlowAlreadyReportedCommunity => 'Jau pranešėte apie šią bendruomenę.';
+  String get reportFlowAlreadyReportedCommunity =>
+      'Jau pranešėte apie šią bendruomenę.';
 
   @override
-  String get reportFlowRateLimited => 'Siunčiate pranešimus per greitai. Bandykite vėliau.';
+  String get reportFlowRateLimited =>
+      'Siunčiate pranešimus per greitai. Bandykite vėliau.';
 
   @override
-  String get reportFlowSubmitFailed => 'Nepavyko išsiųsti jūsų pranešimo. Bandykite dar kartą.';
+  String get reportFlowSubmitFailed =>
+      'Nepavyko išsiųsti jūsų pranešimo. Bandykite dar kartą.';
 
   @override
-  String get reportFlowAccountSetupRequired => 'Norėdami siųsti pranešimus, užregistruokite paskyrą ir patvirtinkite el. pašto adresą.';
+  String get reportFlowAccountSetupRequired =>
+      'Norėdami siųsti pranešimus, užregistruokite paskyrą ir patvirtinkite el. pašto adresą.';
 
   @override
   String get chatMessageSuppressEmbeds => 'Slėpti įterptuosius elementus';
@@ -7483,16 +8171,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessageDeleteConfirmTitle => 'Ištrinti žinutę';
 
   @override
-  String get chatMessageDeleteConfirmDescription => 'Ar tikrai norite ištrinti šią žinutę?';
+  String get chatMessageDeleteConfirmDescription =>
+      'Ar tikrai norite ištrinti šią žinutę?';
 
   @override
   String get chatMessageDeleteAttachment => 'Ištrinti priedą';
 
   @override
-  String get chatMessageDeleteAttachmentConfirmDescription => 'Ar tikrai norite ištrinti šį priedą?';
+  String get chatMessageDeleteAttachmentConfirmDescription =>
+      'Ar tikrai norite ištrinti šį priedą?';
 
   @override
-  String get chatMessageEditAttachmentAltText => 'Redaguoti alternatyvųjį tekstą';
+  String get chatMessageEditAttachmentAltText =>
+      'Redaguoti alternatyvųjį tekstą';
 
   @override
   String get chatMessageMore => 'Daugiau';
@@ -7504,7 +8195,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatReplyOriginalDeleted => 'Originali žinutė buvo ištrinta';
 
   @override
-  String get chatReplyOriginalFailedToLoad => 'Nepavyko įkelti originalios žinutės';
+  String get chatReplyOriginalFailedToLoad =>
+      'Nepavyko įkelti originalios žinutės';
 
   @override
   String get chatReplyAttachedMedia => 'Žinutėje yra pridėta medija';
@@ -7532,13 +8224,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatReplyHiddenBlockedAuthor => 'Atsakymas paslėptas, nes pradinės žinutės autorius užblokuotas.';
+  String get chatReplyHiddenBlockedAuthor =>
+      'Atsakymas paslėptas, nes pradinės žinutės autorius užblokuotas.';
 
   @override
-  String get chatReplyHiddenSpammerAuthor => 'Atsakymas paslėptas, nes pradinės žinutės autorius pažymėtas kaip šlamšto siuntėjas.';
+  String get chatReplyHiddenSpammerAuthor =>
+      'Atsakymas paslėptas, nes pradinės žinutės autorius pažymėtas kaip šlamšto siuntėjas.';
 
   @override
-  String get devMarkAsSpamLocally => 'Pažymėti kaip šlamštą (tik šiame įrenginyje)';
+  String get devMarkAsSpamLocally =>
+      'Pažymėti kaip šlamštą (tik šiame įrenginyje)';
 
   @override
   String get devIgnoreSpamFlag => 'Nepaisyti šlamšto žymės';
@@ -7572,10 +8267,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatReplyMentionIgnorePreference => 'Nepaisyti nuostatos';
 
   @override
-  String get chatReplyMentionDisableTooltip => 'Spustelėkite, kad nepaminėtumėte naudotojo, kuriam atsakote.';
+  String get chatReplyMentionDisableTooltip =>
+      'Spustelėkite, kad nepaminėtumėte naudotojo, kuriam atsakote.';
 
   @override
-  String get chatReplyMentionEnableTooltip => 'Spustelėkite, kad paminėtumėte naudotoją, kuriam atsakote.';
+  String get chatReplyMentionEnableTooltip =>
+      'Spustelėkite, kad paminėtumėte naudotoją, kuriam atsakote.';
 
   @override
   String chatReplyMentionWantsMentionTooltip(String authorNickname) {
@@ -7598,13 +8295,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatReplyMentionConfirmTurnOffTooltip => 'You\'ll be asked to confirm before turning it off.';
+  String get chatReplyMentionConfirmTurnOffTooltip =>
+      'You\'ll be asked to confirm before turning it off.';
 
   @override
-  String get chatReplyMentionConfirmTurnOnTooltip => 'You\'ll be asked to confirm before turning it on.';
+  String get chatReplyMentionConfirmTurnOnTooltip =>
+      'You\'ll be asked to confirm before turning it on.';
 
   @override
-  String get chatReplyMentionAccessibilityLabel => 'Paminėti atsakytą vartotoją';
+  String get chatReplyMentionAccessibilityLabel =>
+      'Paminėti atsakytą vartotoją';
 
   @override
   String get chatReplyMentionOn => 'ĮJUNGTA';
@@ -7644,7 +8344,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatEditFailedEditAgain => 'Redaguoti dar kartą';
 
   @override
-  String get chatChannelNotReady => 'Šis kanalas dar neparuoštas. Pabandykite dar kartą po akimirkos.';
+  String get chatChannelNotReady =>
+      'Šis kanalas dar neparuoštas. Pabandykite dar kartą po akimirkos.';
 
   @override
   String get chatMessageEdited => '(redaguota)';
@@ -7747,7 +8448,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatImageCouldNotLoad => 'Nepavyko įkelti šio paveikslėlio.';
 
   @override
-  String get composerAutocompleteRoleMentionDescription => 'Pranešti naudotojams, turintiems šį vaidmenį ir leidimą matyti šį kanalą.';
+  String get composerAutocompleteRoleMentionDescription =>
+      'Pranešti naudotojams, turintiems šį vaidmenį ir leidimą matyti šį kanalą.';
 
   @override
   String get composerAutocompleteSuggestions => 'Pasiūlymai';
@@ -7759,7 +8461,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerAutocompleteChoicesHeading => 'Pasirinkimai';
 
   @override
-  String get composerAutocompleteOptionalArgumentsHeading => 'Pasirenkami argumentai';
+  String get composerAutocompleteOptionalArgumentsHeading =>
+      'Pasirenkami argumentai';
 
   @override
   String get composerAutocompleteMediaHeading => 'Medija';
@@ -7777,37 +8480,47 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerAutocompleteNoGifs => 'Nepridedu GIF\'ų';
 
   @override
-  String get composerCommandShrugDescription => 'Prideda ¯\\_(ツ)_/¯ prie jūsų žinutės.';
+  String get composerCommandShrugDescription =>
+      'Prideda ¯\\_(ツ)_/¯ prie jūsų žinutės.';
 
   @override
-  String get composerCommandTableflipDescription => 'Prideda (╯°□°)╯︵ ┻━┻ prie jūsų žinutės.';
+  String get composerCommandTableflipDescription =>
+      'Prideda (╯°□°)╯︵ ┻━┻ prie jūsų žinutės.';
 
   @override
-  String get composerCommandUnflipDescription => 'Prideda ┬─┬ ノ( ゜-゜ノ) prie jūsų žinutės.';
+  String get composerCommandUnflipDescription =>
+      'Prideda ┬─┬ ノ( ゜-゜ノ) prie jūsų žinutės.';
 
   @override
-  String get composerCommandMeDescription => 'Siųsti veiksmo žinutę (apgaubia kursyvu).';
+  String get composerCommandMeDescription =>
+      'Siųsti veiksmo žinutę (apgaubia kursyvu).';
 
   @override
-  String get composerCommandSpoilerDescription => 'Siųsti žinutę su paslėptu tekstu (įterpia paslėpto teksto žymas).';
+  String get composerCommandSpoilerDescription =>
+      'Siųsti žinutę su paslėptu tekstu (įterpia paslėpto teksto žymas).';
 
   @override
   String get composerCommandTtsDescription => 'Siųsti teksto į kalbą žinutę.';
 
   @override
-  String get composerCommandNickDescription => 'Pakeiskite savo slapyvardį šioje bendruomenėje.';
+  String get composerCommandNickDescription =>
+      'Pakeiskite savo slapyvardį šioje bendruomenėje.';
 
   @override
-  String get composerCommandKickDescription => 'Išmesti narį iš šios bendruomenės.';
+  String get composerCommandKickDescription =>
+      'Išmesti narį iš šios bendruomenės.';
 
   @override
-  String get composerCommandBanDescription => 'Užblokuoti narį šioje bendruomenėje.';
+  String get composerCommandBanDescription =>
+      'Užblokuoti narį šioje bendruomenėje.';
 
   @override
-  String get composerCommandMsgDescription => 'Siųsti tiesioginę žinutę naudotojui.';
+  String get composerCommandMsgDescription =>
+      'Siųsti tiesioginę žinutę naudotojui.';
 
   @override
-  String get composerCommandSavedDescription => 'Siųsti išsaugotą medijos elementą.';
+  String get composerCommandSavedDescription =>
+      'Siųsti išsaugotą medijos elementą.';
 
   @override
   String get composerCommandStickerDescription => 'Siųsti lipduką.';
@@ -7828,10 +8541,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerCommandQueryOption => 'Ko ieškoti.';
 
   @override
-  String get composerCommandNicknameOption => 'Jūsų naujas slapyvardis arba palikite tuščią, kad jį atstatytumėte.';
+  String get composerCommandNicknameOption =>
+      'Jūsų naujas slapyvardis arba palikite tuščią, kad jį atstatytumėte.';
 
   @override
-  String get composerCommandDeleteMessagesOption => 'Kokią naujausios nario žinučių istorijos dalį ištrinti.';
+  String get composerCommandDeleteMessagesOption =>
+      'Kokią naujausios nario žinučių istorijos dalį ištrinti.';
 
   @override
   String get composerCommandDeleteMessagesNone => 'Neištrinti jokių';
@@ -7845,13 +8560,17 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerCommandDeleteMessagesOneDay => 'Paskutinės 24 valandos';
 
   @override
-  String get composerCommandOptionRequired => 'Ši parinktis privaloma. Įveskite reikšmę.';
+  String get composerCommandOptionRequired =>
+      'Ši parinktis privaloma. Įveskite reikšmę.';
 
   @override
   String get composerCommandClear => 'Išvalyti komandą';
 
   @override
-  String composerCommandNicknameChanged(String previousNickname, String newNickname) {
+  String composerCommandNicknameChanged(
+    String previousNickname,
+    String newNickname,
+  ) {
     return 'Šioje bendruomenėje savo slapyvardį pakeitėte iš **$previousNickname** į **$newNickname**.';
   }
 
@@ -7872,7 +8591,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addGuildModalTitle => 'Pridėti bendruomenę';
 
   @override
-  String get addGuildModalLandingDescription => 'Sukurti naują bendruomenę arba prisijungti prie esamos.';
+  String get addGuildModalLandingDescription =>
+      'Sukurti naują bendruomenę arba prisijungti prie esamos.';
 
   @override
   String get addGuildCreateCommunity => 'Kurti bendruomenę';
@@ -7887,7 +8607,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addGuildJoinTitle => 'Prisijungti prie bendruomenės';
 
   @override
-  String get addGuildJoinDescription => 'Įveskite kvietimo nuorodą, kad prisijungtumėte prie bendruomenės.';
+  String get addGuildJoinDescription =>
+      'Įveskite kvietimo nuorodą, kad prisijungtumėte prie bendruomenės.';
 
   @override
   String get addGuildInviteLinkLabel => 'Kvietimo nuoroda';
@@ -7896,13 +8617,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addGuildJoinSubmit => 'Prisijungti prie bendruomenės';
 
   @override
-  String get addGuildInviteInvalid => 'Šis kvietimas negalioja arba baigėsi jo galiojimo laikas.';
+  String get addGuildInviteInvalid =>
+      'Šis kvietimas negalioja arba baigėsi jo galiojimo laikas.';
 
   @override
   String get addGuildCreateTitle => 'Sukurti bendruomenę';
 
   @override
-  String get addGuildCreateDescription => 'Sukurkite bendruomenę, kurioje galėsite bendrauti su draugais.';
+  String get addGuildCreateDescription =>
+      'Sukurkite bendruomenę, kurioje galėsite bendrauti su draugais.';
 
   @override
   String get addGuildCreateNameLabel => 'Bendruomenės pavadinimas';
@@ -7911,25 +8634,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addGuildCreateSubmit => 'Kurti bendruomenę';
 
   @override
-  String get addGuildCreateFailed => 'Nepavyko sukurti bendruomenės. Pabandykite dar kartą.';
+  String get addGuildCreateFailed =>
+      'Nepavyko sukurti bendruomenės. Pabandykite dar kartą.';
 
   @override
   String get addGuildCreateClaimTitle => 'Užregistruokite paskyrą';
 
   @override
-  String get addGuildCreateClaimDescription => 'Prieš kurdami bendruomenę turite užregistruoti savo paskyrą.';
+  String get addGuildCreateClaimDescription =>
+      'Prieš kurdami bendruomenę turite užregistruoti savo paskyrą.';
 
   @override
   String get addGuildCreateVerifyTitle => 'Patvirtinkite savo el. paštą';
 
   @override
-  String get addGuildCreateVerifyDescription => 'Prieš kurdami bendruomenę, turite patvirtinti savo el. pašto adresą.';
+  String get addGuildCreateVerifyDescription =>
+      'Prieš kurdami bendruomenę, turite patvirtinti savo el. pašto adresą.';
 
   @override
-  String get addGuildCreateAnimatedIconUnsupported => 'Animuotų piktogramų negalima naudoti kuriant naują bendruomenę. Naudokite statinį paveikslėlį.';
+  String get addGuildCreateAnimatedIconUnsupported =>
+      'Animuotų piktogramų negalima naudoti kuriant naują bendruomenę. Naudokite statinį paveikslėlį.';
 
   @override
-  String get addGuildCreateGuidelinesBefore => 'Kurdamas bendruomenę, sutinki laikytis ir palaikyti ';
+  String get addGuildCreateGuidelinesBefore =>
+      'Kurdamas bendruomenę, sutinki laikytis ir palaikyti ';
 
   @override
   String addGuildCreateGuidelinesLink(String productName) {
@@ -7937,7 +8665,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get addGuildCreateSingleCommunityBlocked => 'Ši instancija yra vienos bendruomenės, todėl papildomų bendruomenių sukurti negalima.';
+  String get addGuildCreateSingleCommunityBlocked =>
+      'Ši instancija yra vienos bendruomenės, todėl papildomų bendruomenių sukurti negalima.';
 
   @override
   String get addGuildCreateChangeIcon => 'Keisti piktogramą';
@@ -7946,28 +8675,38 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addGuildCreateIconLabel => 'Bendruomenės piktograma';
 
   @override
-  String get addGuildCreateIconHint => 'PNG, JPEG, WebP, AVIF, HEIC, HEIF, JXL, SVG. Daugiausia 10 MB. Rekomenduojama: 512×512 px';
+  String get addGuildCreateIconHint =>
+      'PNG, JPEG, WebP, AVIF, HEIC, HEIF, JXL, SVG. Daugiausia 10 MB. Rekomenduojama: 512×512 px';
 
   @override
-  String get addGuildImportDescription => 'Įklijuokite Discord šablono URL, kad importuotumėte jo struktūrą į naują bendruomenę.';
+  String get addGuildImportDescription =>
+      'Įklijuokite Discord šablono URL, kad importuotumėte jo struktūrą į naują bendruomenę.';
 
   @override
   String get addGuildImportUrlLabel => 'Šablono URL';
 
   @override
-  String get addGuildImportUrlInvalid => 'Įveskite galiojantį „Discord“ šablono URL arba kodą.';
+  String get addGuildImportUrlInvalid =>
+      'Įveskite galiojantį „Discord“ šablono URL arba kodą.';
 
   @override
-  String get addGuildImportFetchFailed => 'Nepavyko gauti bendruomenės šablono. Šablono gali nebūti arba išorinė tarnyba nepasiekiama.';
+  String get addGuildImportFetchFailed =>
+      'Nepavyko gauti bendruomenės šablono. Šablono gali nebūti arba išorinė tarnyba nepasiekiama.';
 
   @override
-  String get addGuildImportInvalidResponse => 'Tai neatrodo kaip tinkamas šablono atsakymas.';
+  String get addGuildImportInvalidResponse =>
+      'Tai neatrodo kaip tinkamas šablono atsakymas.';
 
   @override
   String get addGuildImportTemplateLabel => 'Šablonas';
 
   @override
-  String addGuildImportTemplateStats(int textChannelCount, int voiceChannelCount, int categoryCount, int roleCount) {
+  String addGuildImportTemplateStats(
+    int textChannelCount,
+    int voiceChannelCount,
+    int categoryCount,
+    int roleCount,
+  ) {
     return '$textChannelCount teksto, $voiceChannelCount balso, $categoryCount kategorijų, $roleCount vaidmenų';
   }
 
@@ -7975,28 +8714,37 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get addGuildImportRemoveIcon => 'Pašalinti piktogramą';
 
   @override
-  String get addGuildImportTemplateInvalid => 'Bendruomenės šablono duomenys neteisingi arba sugadinti.';
+  String get addGuildImportTemplateInvalid =>
+      'Bendruomenės šablono duomenys neteisingi arba sugadinti.';
 
   @override
-  String get chatMessageRemoveAllReactionsConfirmTitle => 'Pašalinti visas reakcijas';
+  String get chatMessageRemoveAllReactionsConfirmTitle =>
+      'Pašalinti visas reakcijas';
 
   @override
-  String get chatMessageRemoveAllReactionsConfirmDescription => 'Ar tikrai norite pašalinti visas reakcijas iš šios žinutės?';
+  String get chatMessageRemoveAllReactionsConfirmDescription =>
+      'Ar tikrai norite pašalinti visas reakcijas iš šios žinutės?';
 
   @override
   String get chatMessagePinConfirm => 'Prisegti';
 
   @override
-  String get chatMessagePinConfirmDescription => 'Prisegti šią žinutę prie kanalo, kad visi matytų.';
+  String get chatMessagePinConfirmDescription =>
+      'Prisegti šią žinutę prie kanalo, kad visi matytų.';
 
   @override
   String get chatMessageUnpinConfirmTitle => 'Atsegti žinutę';
 
   @override
-  String get chatMessageUnpinConfirmDescription => 'Išsiųsti šį prisegimą atgal į praeitį?';
+  String get chatMessageUnpinConfirmDescription =>
+      'Išsiųsti šį prisegimą atgal į praeitį?';
 
   @override
-  String systemPinMessage(String username, String messageLink, String allPinsLink) {
+  String systemPinMessage(
+    String username,
+    String messageLink,
+    String allPinsLink,
+  ) {
     return '$username prisegė $messageLink šiame kanale. Žr. $allPinsLink.';
   }
 
@@ -8152,13 +8900,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsTopicTooLongTitle => 'Kanalo tema per ilga.';
 
   @override
-  String get channelSettingsTopicTooLongMessage => 'Sutrumpinkite temą ir bandykite dar kartą.';
+  String get channelSettingsTopicTooLongMessage =>
+      'Sutrumpinkite temą ir bandykite dar kartą.';
 
   @override
   String get channelSettingsSlowmode => 'Lėtasis režimas';
 
   @override
-  String channelSettingsSlowmodeDescription(String bypassSlowmodePermissionLabel) {
+  String channelSettingsSlowmodeDescription(
+    String bypassSlowmodePermissionLabel,
+  ) {
     return 'Laikas tarp pranešimų. „$bypassSlowmodePermissionLabel“ gali jį apeiti.';
   }
 
@@ -8194,7 +8945,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsVoiceQuality => 'Balso kokybė';
 
   @override
-  String get channelSettingsVoiceQualityDescription => 'Didels bitreitas = geresnė kokybė ir didesnis pralaidumo naudojimas.';
+  String get channelSettingsVoiceQualityDescription =>
+      'Didels bitreitas = geresnė kokybė ir didesnis pralaidumo naudojimas.';
 
   @override
   String channelSettingsVoiceQualityKbps(int kilobits) {
@@ -8205,7 +8957,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsParticipantLimit => 'Dalyvių skaičiaus limitas';
 
   @override
-  String get channelSettingsParticipantLimitDescription => 'Didžiausias narių skaičius, galintis prisijungti vienu metu. 0 reiškia neribotą.';
+  String get channelSettingsParticipantLimitDescription =>
+      'Didžiausias narių skaičius, galintis prisijungti vienu metu. 0 reiškia neribotą.';
 
   @override
   String channelSettingsParticipantLimitValue(int count) {
@@ -8223,7 +8976,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsConnectionLimit => 'Ryšių limitas';
 
   @override
-  String get channelSettingsConnectionLimitDescription => 'Didžiausias aktyvių ryšių, kuriuos vienas narys gali palaikyti šiame kanale.';
+  String get channelSettingsConnectionLimitDescription =>
+      'Didžiausias aktyvių ryšių, kuriuos vienas narys gali palaikyti šiame kanale.';
 
   @override
   String channelSettingsConnectionLimitValue(int count) {
@@ -8240,16 +8994,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsVoiceRegion => 'Balso regionas';
 
   @override
-  String get channelSettingsVoiceRegionDescription => 'Pasirinkite šiam kanalui balso regioną. Automatinis naudoja artimiausią regioną.';
+  String get channelSettingsVoiceRegionDescription =>
+      'Pasirinkite šiam kanalui balso regioną. Automatinis naudoja artimiausią regioną.';
 
   @override
   String get channelSettingsVoiceRegionAutomatic => 'Automatinis';
 
   @override
-  String get channelSettingsVoiceRegionsLoadFailed => 'Nepavyko įkelti balso regionų';
+  String get channelSettingsVoiceRegionsLoadFailed =>
+      'Nepavyko įkelti balso regionų';
 
   @override
-  String get channelSettingsVoiceRegionsLoadFailedDescription => 'Bandyti dar kartą po akimirkos.';
+  String get channelSettingsVoiceRegionsLoadFailedDescription =>
+      'Bandyti dar kartą po akimirkos.';
 
   @override
   String channelSettingsMatureContentSectionDescription(String scopeLevel) {
@@ -8266,10 +9023,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsMatureContentOff => 'Išjungta';
 
   @override
-  String get channelSettingsMatureContentOnDescription => 'Žymi šį kanalą kaip skirtą suaugusiems.';
+  String get channelSettingsMatureContentOnDescription =>
+      'Žymi šį kanalą kaip skirtą suaugusiems.';
 
   @override
-  String get channelSettingsMatureContentOffDescription => 'Palikite šį kanalą atvirą brandžiam turiniui.';
+  String get channelSettingsMatureContentOffDescription =>
+      'Palikite šį kanalą atvirą brandžiam turiniui.';
 
   @override
   String channelSettingsMatureContentInheritsOn(String inheritedSourceLabel) {
@@ -8288,16 +9047,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsMatureContentCommunityScope => 'Bendruomenė';
 
   @override
-  String get channelSettingsContentWarningToggle => 'Rodyti įspėjimą apie turinį šiame kanale';
+  String get channelSettingsContentWarningToggle =>
+      'Rodyti įspėjimą apie turinį šiame kanale';
 
   @override
-  String get channelSettingsContentWarningToggleDescription => 'Įjungia sutikimo raginimą prieš įeinant į šį kanalą.';
+  String get channelSettingsContentWarningToggleDescription =>
+      'Įjungia sutikimo raginimą prieš įeinant į šį kanalą.';
 
   @override
-  String get channelSettingsContentWarningText => 'Pasirinktinis įspėjimo tekstas';
+  String get channelSettingsContentWarningText =>
+      'Pasirinktinis įspėjimo tekstas';
 
   @override
-  String get channelSettingsContentWarningDefault => 'Čia yra jautraus turinio.';
+  String get channelSettingsContentWarningDefault =>
+      'Čia yra jautraus turinio.';
 
   @override
   String get channelSettingsUnknownRole => 'Nežinomas vaidmuo';
@@ -8317,55 +9080,66 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelSettingsPermissionsBackToOverrides => 'Grįžti prie perrašymų';
+  String get channelSettingsPermissionsBackToOverrides =>
+      'Grįžti prie perrašymų';
 
   @override
-  String get channelSettingsPermissionsConfigureBaseAccess => 'Konfigūruoti pagrindinę prieigą šiam kanalui';
+  String get channelSettingsPermissionsConfigureBaseAccess =>
+      'Konfigūruoti pagrindinę prieigą šiam kanalui';
 
   @override
-  String get channelSettingsPermissionsConfigureRoleOverrides => 'Konfigūruoti šio vaidmens perrašymus';
+  String get channelSettingsPermissionsConfigureRoleOverrides =>
+      'Konfigūruoti šio vaidmens perrašymus';
 
   @override
-  String get channelSettingsPermissionsConfigureMemberOverrides => 'Konfigūruoti šio nario perrašymus';
+  String get channelSettingsPermissionsConfigureMemberOverrides =>
+      'Konfigūruoti šio nario perrašymus';
 
   @override
   String get channelSettingsPermissionsSearchPlaceholder => 'Ieškoti leidimų…';
 
   @override
-  String get channelSettingsPermissionsChannelAccessUpdated => 'Kanalo prieiga atnaujinta';
+  String get channelSettingsPermissionsChannelAccessUpdated =>
+      'Kanalo prieiga atnaujinta';
 
   @override
   String get channelSettingsPermissionsTitle => 'Valdyti prieigą';
 
   @override
-  String get channelSettingsPermissionsSyncedWithParentPrefix => 'Šis kanalas sinchronizuotas su pagrindine kategorija ';
+  String get channelSettingsPermissionsSyncedWithParentPrefix =>
+      'Šis kanalas sinchronizuotas su pagrindine kategorija ';
 
   @override
   String get channelSettingsPermissionsSyncedWithParentSuffix => '.';
 
   @override
-  String get channelSettingsPermissionsNotSyncedWithParentPrefix => 'Šis kanalas nesinchronizuojamas su pagrindine kategorija ';
+  String get channelSettingsPermissionsNotSyncedWithParentPrefix =>
+      'Šis kanalas nesinchronizuojamas su pagrindine kategorija ';
 
   @override
   String get channelSettingsPermissionsNotSyncedWithParentSuffix => '.';
 
   @override
-  String get channelSettingsPermissionsSyncWithCategory => 'Sinchronizuoti su kategorija';
+  String get channelSettingsPermissionsSyncWithCategory =>
+      'Sinchronizuoti su kategorija';
 
   @override
-  String get channelSettingsPermissionsSyncedWithParentToast => 'Kanalas sinchronizuotas su pagrindine kategorija';
+  String get channelSettingsPermissionsSyncedWithParentToast =>
+      'Kanalas sinchronizuotas su pagrindine kategorija';
 
   @override
   String get channelSettingsPermissionsAddOverride => 'Pridėti perrašymą';
 
   @override
-  String get channelSettingsPermissionsSearchRolesOrMembers => 'Ieškoti vaidmenų ar narių…';
+  String get channelSettingsPermissionsSearchRolesOrMembers =>
+      'Ieškoti vaidmenų ar narių…';
 
   @override
   String get channelSettingsDeleteInvite => 'Ištrinti kvietimą';
 
   @override
-  String get channelSettingsDeleteInviteConfirm => 'Ištrinti šį kvietimą? Atšaukti nebus galima.';
+  String get channelSettingsDeleteInviteConfirm =>
+      'Ištrinti šį kvietimą? Atšaukti nebus galima.';
 
   @override
   String get channelSettingsCopyInviteCode => 'Kopijuoti kvietimo kodą';
@@ -8383,7 +9157,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsCreateWebhook => 'Sukurti webhooką';
 
   @override
-  String get channelSettingsInvitesDescription => 'Tvarkykite šio kanalo kvietimo nuorodas.';
+  String get channelSettingsInvitesDescription =>
+      'Tvarkykite šio kanalo kvietimo nuorodas.';
 
   @override
   String get channelSettingsInvitesCreate => 'Kurti kvietimą';
@@ -8392,22 +9167,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsInvitesEmpty => 'Nėra kvietimo nuorodų';
 
   @override
-  String get channelSettingsInvitesEmptyDescription => 'Šis kanalas dar neturi jokių kvietimo nuorodų. Sukurkite ją, kad pakviestumėte žmones į šį kanalą.';
+  String get channelSettingsInvitesEmptyDescription =>
+      'Šis kanalas dar neturi jokių kvietimo nuorodų. Sukurkite ją, kad pakviestumėte žmones į šį kanalą.';
 
   @override
-  String get channelSettingsInvitesLoadFailedDescription => 'Įkeliant šio kanalo kvietimo nuorodas įvyko klaida. Bandykite dar kartą.';
+  String get channelSettingsInvitesLoadFailedDescription =>
+      'Įkeliant šio kanalo kvietimo nuorodas įvyko klaida. Bandykite dar kartą.';
 
   @override
-  String get channelSettingsWebhooksDescription => 'Tvarkykite gaunamus webhookus, kurie gali skelbti žinutes šiame kanale.';
+  String get channelSettingsWebhooksDescription =>
+      'Tvarkykite gaunamus webhookus, kurie gali skelbti žinutes šiame kanale.';
 
   @override
   String get channelSettingsWebhooksEmpty => 'Nėra webhookų';
 
   @override
-  String get channelSettingsWebhooksEmptyDescription => 'Šiam kanalui nesukonfigūruota nė vieno webhooko. Sukurkite webhooką, kad išorinės programos galėtų skelbti žinutes.';
+  String get channelSettingsWebhooksEmptyDescription =>
+      'Šiam kanalui nesukonfigūruota nė vieno webhooko. Sukurkite webhooką, kad išorinės programos galėtų skelbti žinutes.';
 
   @override
-  String get channelSettingsWebhooksUnsupported => 'Šis kanalas nepalaiko webhookų.';
+  String get channelSettingsWebhooksUnsupported =>
+      'Šis kanalas nepalaiko webhookų.';
 
   @override
   String channelSettingsWebhooksPermissionRequired(String permission) {
@@ -8415,10 +9195,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelSettingsWebhooksLoadFailedTitle => 'Nepavyko įkelti webhookų';
+  String get channelSettingsWebhooksLoadFailedTitle =>
+      'Nepavyko įkelti webhookų';
 
   @override
-  String get channelSettingsWebhooksLoadFailedDescription => 'Įkeliant šio kanalo webhookus įvyko klaida. Bandykite dar kartą.';
+  String get channelSettingsWebhooksLoadFailedDescription =>
+      'Įkeliant šio kanalo webhookus įvyko klaida. Bandykite dar kartą.';
 
   @override
   String channelSettingsWebhooksCreatedBy(String creator, String date) {
@@ -8453,13 +9235,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsWebhooksDelete => 'Ištrinti webhooką';
 
   @override
-  String get channelSettingsWebhooksDeleteFailed => 'Nepavyko ištrinti šio webhooko';
+  String get channelSettingsWebhooksDeleteFailed =>
+      'Nepavyko ištrinti šio webhooko';
 
   @override
-  String get channelSettingsWebhooksDeleteConfirm => 'Ištrinti šį webhook? Negalima atšaukti.';
+  String get channelSettingsWebhooksDeleteConfirm =>
+      'Ištrinti šį webhook? Negalima atšaukti.';
 
   @override
-  String get channelSettingsWebhookTryAgainInAMoment => 'Bandyti dar kartą po akimirkos.';
+  String get channelSettingsWebhookTryAgainInAMoment =>
+      'Bandyti dar kartą po akimirkos.';
 
   @override
   String get channelMenuOpenChat => 'Atidaryti pokalbį';
@@ -8492,13 +9277,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelMenuResetMatureContentAgreeState => 'Iš naujo nustatyti sutikimo su brandaus turinio taisyklėmis būseną';
+  String get channelMenuResetMatureContentAgreeState =>
+      'Iš naujo nustatyti sutikimo su brandaus turinio taisyklėmis būseną';
 
   @override
-  String get channelMenuDeleteMyMessagesTitle => 'Ištrinti savo žinutes šiame kanale?';
+  String get channelMenuDeleteMyMessagesTitle =>
+      'Ištrinti savo žinutes šiame kanale?';
 
   @override
-  String get channelMenuDeleteMyMessagesDescription => 'Tai visam laikui ištrins visas žinutes, kurias kada nors išsiuntėte šiame kanale. Šio veiksmo anuliuoti negalima.';
+  String get channelMenuDeleteMyMessagesDescription =>
+      'Tai visam laikui ištrins visas žinutes, kurias kada nors išsiuntėte šiame kanale. Šio veiksmo anuliuoti negalima.';
 
   @override
   String get channelMenuDeleteMyMessagesConfirm => 'Ištrinti mano žinutes';
@@ -8507,7 +9295,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelMenuDeletedYourMessages => 'Ištrynei savo žinutes';
 
   @override
-  String get channelMenuCouldNotDeleteYourMessages => 'Nepavyko ištrinti jūsų žinučių';
+  String get channelMenuCouldNotDeleteYourMessages =>
+      'Nepavyko ištrinti jūsų žinučių';
 
   @override
   String get channelDetailsSystemMessage => 'Sisteminė žinutė';
@@ -8540,7 +9329,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsUnmutedChannel => 'Kanalas nutildytas';
 
   @override
-  String get channelDetailsNotificationSettingsUpdated => 'Pranešimų nuostatos atnaujintos';
+  String get channelDetailsNotificationSettingsUpdated =>
+      'Pranešimų nuostatos atnaujintos';
 
   @override
   String get channelDetailsTabMembers => 'Nariai';
@@ -8561,31 +9351,38 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsActionMore => 'Daugiau';
 
   @override
-  String get channelDetailsMembersEmptyTitle => 'Nėra narių, kuriuos būtų galima rodyti';
+  String get channelDetailsMembersEmptyTitle =>
+      'Nėra narių, kuriuos būtų galima rodyti';
 
   @override
-  String get channelDetailsMembersEmptyBody => 'Nariai čia pasirodys, kai bus įkelti bendruomenės duomenys.';
+  String get channelDetailsMembersEmptyBody =>
+      'Nariai čia pasirodys, kai bus įkelti bendruomenės duomenys.';
 
   @override
   String get memberListPermissionDeniedTitle => 'Negalite peržiūrėti narių';
 
   @override
-  String get memberListPermissionDeniedBody => 'Šioje bendruomenėje negalite peržiūrėti šio kanalo narių';
+  String get memberListPermissionDeniedBody =>
+      'Šioje bendruomenėje negalite peržiūrėti šio kanalo narių';
 
   @override
   String get memberListUnavailableTitle => 'Narių sąrašas nepasiekiamas';
 
   @override
-  String get memberListUnavailableBody => 'Šiuo metu bendruomenės narių sąrašai nepasiekiami';
+  String get memberListUnavailableBody =>
+      'Šiuo metu bendruomenės narių sąrašai nepasiekiami';
 
   @override
-  String get channelDetailsPinsLoadFailedTitle => 'Nepavyko įkelti prisegtų žinučių';
+  String get channelDetailsPinsLoadFailedTitle =>
+      'Nepavyko įkelti prisegtų žinučių';
 
   @override
-  String get channelDetailsPinsGuildEndHint => 'Nariai, turintys leidimą „Smeigti pranešimus“, gali smeigti pranešimus, kad juos matytų visi.';
+  String get channelDetailsPinsGuildEndHint =>
+      'Nariai, turintys leidimą „Smeigti pranešimus“, gali smeigti pranešimus, kad juos matytų visi.';
 
   @override
-  String get channelDetailsPinsDmEndHint => 'Galite prisegti žinutes šiame pokalbyje, kad jas matytų visi.';
+  String get channelDetailsPinsDmEndHint =>
+      'Galite prisegti žinutes šiame pokalbyje, kad jas matytų visi.';
 
   @override
   String get channelDetailsPinsEndReached => 'Pasiekėte pabaigą';
@@ -8594,7 +9391,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderPinnedMessages => 'Prisegtos žinutės';
 
   @override
-  String get channelHeaderPinnedMessagesUnread => 'Smeigtos žinutės, neskaitytos';
+  String get channelHeaderPinnedMessagesUnread =>
+      'Smeigtos žinutės, neskaitytos';
 
   @override
   String get channelHeaderMemberList => 'Narių sąrašas';
@@ -8603,7 +9401,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderInbox => 'Gauta';
 
   @override
-  String get channelHeaderNotificationSettingsMuted => 'Pranešimų nustatymai, nutildyta';
+  String get channelHeaderNotificationSettingsMuted =>
+      'Pranešimų nustatymai, nutildyta';
 
   @override
   String get channelHeaderOpenDetails => 'Atidaryti kanalo informaciją';
@@ -8685,7 +9484,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchMoreFiltersPickDate => 'Pasirinkite datą';
 
   @override
-  String get channelDetailsSearchMoreFiltersLink => 'Nuorodos pagrindinis domenas';
+  String get channelDetailsSearchMoreFiltersLink =>
+      'Nuorodos pagrindinis domenas';
 
   @override
   String get channelDetailsSearchMoreFiltersFileName => 'Failo pavadinimas yra';
@@ -8697,13 +9497,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchContentPoll => 'Apklausa';
 
   @override
-  String get channelDetailsSearchContentPollDescription => 'Žinutės su apklausa';
+  String get channelDetailsSearchContentPollDescription =>
+      'Žinutės su apklausa';
 
   @override
   String get channelDetailsSearchContentForward => 'Persiųsti';
 
   @override
-  String get channelDetailsSearchContentForwardDescription => 'Persiųsti pranešimai';
+  String get channelDetailsSearchContentForwardDescription =>
+      'Persiųsti pranešimai';
 
   @override
   String get channelDetailsSearchFilterSort => 'Rūšiuoti';
@@ -8748,7 +9550,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSearchFilterMentionsLabel => 'Paminėtas konkretus asmuo';
 
   @override
-  String get channelSearchFilterHasLabel => 'Yra nuoroda, failas arba įterptinis elementas';
+  String get channelSearchFilterHasLabel =>
+      'Yra nuoroda, failas arba įterptinis elementas';
 
   @override
   String get channelSearchFilterInLabel => 'Konkrečiame kanale';
@@ -8791,7 +9594,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String channelSearchTabCount(String label, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     return '$label ($countString)';
@@ -8801,7 +9605,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSearchOpenFailedTitle => 'Couldn\'t open search result';
 
   @override
-  String get channelSearchOpenFailedBody => 'That message is gone, or you lost access to the conversation.';
+  String get channelSearchOpenFailedBody =>
+      'That message is gone, or you lost access to the conversation.';
 
   @override
   String get channelSearchErrorTitle => 'Error';
@@ -8825,7 +9630,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String channelSearchPageLimitNotice(int maxPages) {
-    final intl.NumberFormat maxPagesNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat maxPagesNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String maxPagesString = maxPagesNumberFormat.format(maxPages);
 
     return 'Only the first $maxPagesString pages of results can be shown. Try a more specific search.';
@@ -8859,7 +9665,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderSearchFilterDescMentions => 'naudotojas';
 
   @override
-  String get channelHeaderSearchFilterDescHas => 'nuoroda, įterpinys, vaizdas, vaizdo įrašas, garsas, failas, lipdukas, …';
+  String get channelHeaderSearchFilterDescHas =>
+      'nuoroda, įterpinys, vaizdas, vaizdo įrašas, garsas, failas, lipdukas, …';
 
   @override
   String get channelHeaderSearchFilterDescBefore => 'data arba datų intervalas';
@@ -8880,16 +9687,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderSearchFilterDescPinned => 'taip arba ne';
 
   @override
-  String get channelHeaderSearchFilterDescAuthorType => 'naudotojas, robotas arba \"webhook\"';
+  String get channelHeaderSearchFilterDescAuthorType =>
+      'naudotojas, robotas arba \"webhook\"';
 
   @override
-  String get channelHeaderSearchFilterDescLinkFrom => 'kompiuterio pavadinimas, pvz., example.com';
+  String get channelHeaderSearchFilterDescLinkFrom =>
+      'kompiuterio pavadinimas, pvz., example.com';
 
   @override
-  String get channelHeaderSearchFilterDescFileName => 'priedo failo pavadinimo dalis';
+  String get channelHeaderSearchFilterDescFileName =>
+      'priedo failo pavadinimo dalis';
 
   @override
-  String get channelHeaderSearchFilterDescFileType => 'failo plėtinys, pvz., png';
+  String get channelHeaderSearchFilterDescFileType =>
+      'failo plėtinys, pvz., png';
 
   @override
   String get channelHeaderSearchFilterDescSort => 'laikas arba tinkamumas';
@@ -8909,13 +9720,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderSearchFilterDescExcludeIn => 'exclude a channel';
 
   @override
-  String get channelHeaderSearchFilterDescExcludeLink => 'exclude a hostname, e.g. example.com';
+  String get channelHeaderSearchFilterDescExcludeLink =>
+      'exclude a hostname, e.g. example.com';
 
   @override
-  String get channelHeaderSearchFilterDescExcludeFileName => 'exclude part of an attachment filename';
+  String get channelHeaderSearchFilterDescExcludeFileName =>
+      'exclude part of an attachment filename';
 
   @override
-  String get channelHeaderSearchFilterDescExcludeFileType => 'exclude a file extension, e.g. png';
+  String get channelHeaderSearchFilterDescExcludeFileType =>
+      'exclude a file extension, e.g. png';
 
   @override
   String channelHeaderSearchScopeButtonLabel(String label) {
@@ -8926,7 +9740,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderSearchSuggestionsLabel => 'Search suggestions';
 
   @override
-  String get channelHeaderSearchShortcutsHint => 'Arrow keys review suggestions. Enter selects, Escape clears, Tab moves on.';
+  String get channelHeaderSearchShortcutsHint =>
+      'Arrow keys review suggestions. Enter selects, Escape clears, Tab moves on.';
 
   @override
   String channelHeaderSearchSuggestionsAvailable(int count) {
@@ -8952,7 +9767,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String channelDetailsSearchResultCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -8980,19 +9796,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchEmptyTitle => 'Ieškoti šioje pokalbyje';
 
   @override
-  String get channelDetailsSearchEmptyBody => 'Įveskite tekstą, autorių arba turinio filtrą, kad rastumėte žinutes.';
+  String get channelDetailsSearchEmptyBody =>
+      'Įveskite tekstą, autorių arba turinio filtrą, kad rastumėte žinutes.';
 
   @override
   String get channelDetailsSearchIndexingTitle => 'Pranešimai yra indeksuojami';
 
   @override
-  String get channelDetailsSearchIndexingBody => 'Pabandykite dar kartą netrukus, kai bus baigta indeksuoti šią sritį.';
+  String get channelDetailsSearchIndexingBody =>
+      'Pabandykite dar kartą netrukus, kai bus baigta indeksuoti šią sritį.';
 
   @override
   String get channelDetailsSearchNoResultsTitle => 'Nėra rezultatų';
 
   @override
-  String get channelDetailsSearchNoResultsBody => 'Pabandykite kitų paieškos terminų arba filtrų.';
+  String get channelDetailsSearchNoResultsBody =>
+      'Pabandykite kitų paieškos terminų arba filtrų.';
 
   @override
   String get channelDetailsMembersOnline => 'Prisijungęs';
@@ -9007,7 +9826,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchUsersHint => 'Ieškoti naudotojų';
 
   @override
-  String get channelDetailsSearchUsersTypeToSearch => 'Rašykite, kad ieškoti narių';
+  String get channelDetailsSearchUsersTypeToSearch =>
+      'Rašykite, kad ieškoti narių';
 
   @override
   String get channelDetailsSearchUsersEmpty => 'Naudotojų nerasta';
@@ -9067,37 +9887,48 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchScopeOpenDms => 'Atviri DM';
 
   @override
-  String get channelDetailsSearchScopeAllDmsAndCommunities => 'Visi DM + bendruomenės';
+  String get channelDetailsSearchScopeAllDmsAndCommunities =>
+      'Visi DM + bendruomenės';
 
   @override
-  String get channelDetailsSearchScopeOpenDmsAndCommunities => 'Atviri DM + bendruomenės';
+  String get channelDetailsSearchScopeOpenDmsAndCommunities =>
+      'Atviri DM + bendruomenės';
 
   @override
-  String get channelDetailsSearchScopeCurrentCommunityDescription => 'Ieškoti tik šioje bendruomenėje';
+  String get channelDetailsSearchScopeCurrentCommunityDescription =>
+      'Ieškoti tik šioje bendruomenėje';
 
   @override
-  String get channelDetailsSearchScopeCurrentDmDescription => 'Ieškoti tik šiame DM pokalbyje';
+  String get channelDetailsSearchScopeCurrentDmDescription =>
+      'Ieškoti tik šiame DM pokalbyje';
 
   @override
-  String get channelDetailsSearchScopeAllCommunitiesDescription => 'Visose bendruomenėse, kuriose esate dabar';
+  String get channelDetailsSearchScopeAllCommunitiesDescription =>
+      'Visose bendruomenėse, kuriose esate dabar';
 
   @override
-  String get channelDetailsSearchScopeAllDmsOnlyGuildDescription => 'Tik visuose DM, kuriuose kada nors dalyvavote';
+  String get channelDetailsSearchScopeAllDmsOnlyGuildDescription =>
+      'Tik visuose DM, kuriuose kada nors dalyvavote';
 
   @override
-  String get channelDetailsSearchScopeAllDmsDescription => 'Visuose DM, kuriuose kada nors dalyvavote';
+  String get channelDetailsSearchScopeAllDmsDescription =>
+      'Visuose DM, kuriuose kada nors dalyvavote';
 
   @override
-  String get channelDetailsSearchScopeOpenDmsOnlyGuildDescription => 'Visuose jūsų šiuo metu atidarytuose DM tik';
+  String get channelDetailsSearchScopeOpenDmsOnlyGuildDescription =>
+      'Visuose jūsų šiuo metu atidarytuose DM tik';
 
   @override
-  String get channelDetailsSearchScopeOpenDmsDescription => 'Visuose jūsų šiuo metu atidarytuose DM';
+  String get channelDetailsSearchScopeOpenDmsDescription =>
+      'Visuose jūsų šiuo metu atidarytuose DM';
 
   @override
-  String get channelDetailsSearchScopeAllDmsAndCommunitiesDescription => 'Visuose jūsų kada nors buvusiuose tiesioginiuose pranešimuose + visose bendruomenėse, kuriose šiuo metu esate';
+  String get channelDetailsSearchScopeAllDmsAndCommunitiesDescription =>
+      'Visuose jūsų kada nors buvusiuose tiesioginiuose pranešimuose + visose bendruomenėse, kuriose šiuo metu esate';
 
   @override
-  String get channelDetailsSearchScopeOpenDmsAndCommunitiesDescription => 'Visuose jūsų atidarytuose DM + visose bendruomenėse, kuriose esate dabar';
+  String get channelDetailsSearchScopeOpenDmsAndCommunitiesDescription =>
+      'Visuose jūsų atidarytuose DM + visose bendruomenėse, kuriose esate dabar';
 
   @override
   String get channelDetailsSearchSortNewest => 'Pirmiausia naujausi';
@@ -9109,13 +9940,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchSortRelevance => 'Tinkamiausi';
 
   @override
-  String get channelDetailsSearchSortNewestDescription => 'Pirmiausia rodyti naujausias žinutes';
+  String get channelDetailsSearchSortNewestDescription =>
+      'Pirmiausia rodyti naujausias žinutes';
 
   @override
-  String get channelDetailsSearchSortOldestDescription => 'Pirmiausia rodyti seniausias žinutes';
+  String get channelDetailsSearchSortOldestDescription =>
+      'Pirmiausia rodyti seniausias žinutes';
 
   @override
-  String get channelDetailsSearchSortRelevanceDescription => 'Pirmiausia rodyti tinkamiausias žinutes';
+  String get channelDetailsSearchSortRelevanceDescription =>
+      'Pirmiausia rodyti tinkamiausias žinutes';
 
   @override
   String get channelDetailsSearchContentImage => 'Vaizdo įkėlimas';
@@ -9133,31 +9967,39 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDetailsSearchContentLink => 'Nuoroda';
 
   @override
-  String get channelDetailsSearchContentEmbed => 'Nuorodos peržiūra arba įterptasis elementas';
+  String get channelDetailsSearchContentEmbed =>
+      'Nuorodos peržiūra arba įterptasis elementas';
 
   @override
   String get channelDetailsSearchContentSticker => 'Lipdukas';
 
   @override
-  String get channelDetailsSearchContentImageDescription => 'Tik įkelti paveikslėliai';
+  String get channelDetailsSearchContentImageDescription =>
+      'Tik įkelti paveikslėliai';
 
   @override
-  String get channelDetailsSearchContentVideoDescription => 'Tik įkelti vaizdo įrašai';
+  String get channelDetailsSearchContentVideoDescription =>
+      'Tik įkelti vaizdo įrašai';
 
   @override
-  String get channelDetailsSearchContentAudioDescription => 'Tik įkelti garso failai';
+  String get channelDetailsSearchContentAudioDescription =>
+      'Tik įkelti garso failai';
 
   @override
-  String get channelDetailsSearchContentFileDescription => 'Bet koks įkeltas priedas';
+  String get channelDetailsSearchContentFileDescription =>
+      'Bet koks įkeltas priedas';
 
   @override
-  String get channelDetailsSearchContentLinkDescription => 'Įvestas URL žinutės tekste';
+  String get channelDetailsSearchContentLinkDescription =>
+      'Įvestas URL žinutės tekste';
 
   @override
-  String get channelDetailsSearchContentEmbedDescription => 'Nuorodų peržiūros ir įterptieji elementai, ne įkelti failai';
+  String get channelDetailsSearchContentEmbedDescription =>
+      'Nuorodų peržiūros ir įterptieji elementai, ne įkelti failai';
 
   @override
-  String get channelDetailsSearchContentStickerDescription => 'Prie žinutės pridėtas lipdukas';
+  String get channelDetailsSearchContentStickerDescription =>
+      'Prie žinutės pridėtas lipdukas';
 
   @override
   String channelDetailsSearchContentTypesCount(int count) {
@@ -9168,7 +10010,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get personalNotesTitle => 'Asmeniniai užrašai';
 
   @override
-  String get personalNotesSubtitle => 'Jūsų privati erdvė mintims ir priminimams';
+  String get personalNotesSubtitle =>
+      'Jūsų privati erdvė mintims ir priminimams';
 
   @override
   String groupDmWelcome(String displayName) {
@@ -9194,7 +10037,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get groupDmMyGroup => 'Mano grupė';
 
   @override
-  String get groupDmGroupNameMaxLength => 'Grupės pavadinimas negali viršyti 100 simbolių';
+  String get groupDmGroupNameMaxLength =>
+      'Grupės pavadinimas negali viršyti 100 simbolių';
 
   @override
   String get groupDmGroupIcon => 'Grupės piktograma';
@@ -9212,13 +10056,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get groupDmUpdated => 'Grupė atnaujinta';
 
   @override
-  String get groupDmUpdateFailed => 'Nepavyko atnaujinti grupės. Pabandykite dar kartą.';
+  String get groupDmUpdateFailed =>
+      'Nepavyko atnaujinti grupės. Pabandykite dar kartą.';
 
   @override
-  String get groupDmAnimatedIconNotSupported => 'Animuotos piktogramos nepalaikomos. Naudokite statinį paveikslėlį.';
+  String get groupDmAnimatedIconNotSupported =>
+      'Animuotos piktogramos nepalaikomos. Naudokite statinį paveikslėlį.';
 
   @override
-  String get groupDmAnimatedIconNotSupportedTitle => 'Animuotos piktogramos nepalaikomos';
+  String get groupDmAnimatedIconNotSupportedTitle =>
+      'Animuotos piktogramos nepalaikomos';
 
   @override
   String get groupDmIconFileTooLargeTitle => 'Piktogramos failas per didelis';
@@ -9229,7 +10076,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get groupDmUnsupportedIconFormat => 'Nepalaikomas piktogramos formatas';
+  String get groupDmUnsupportedIconFormat =>
+      'Nepalaikomas piktogramos formatas';
 
   @override
   String get groupDmUnsupportedIconFormatBody => 'Nepalaikomas failo tipas.';
@@ -9238,7 +10086,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get groupDmInvalidImage => 'Netinkamas paveikslėlis';
 
   @override
-  String get groupDmInvalidImageBody => 'Šis paveikslėlis netinkamas. Pabandykite kitą.';
+  String get groupDmInvalidImageBody =>
+      'Šis paveikslėlis netinkamas. Pabandykite kitą.';
 
   @override
   String get groupDmAddFriends => 'Pridėti';
@@ -9253,34 +10102,44 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get groupDmCreateInvite => 'Sukurti';
 
   @override
-  String get groupDmInviteExpires24Hours => 'Jūsų kvietimas baigs galioti po 24 valandų';
+  String get groupDmInviteExpires24Hours =>
+      'Jūsų kvietimas baigs galioti po 24 valandų';
 
   @override
-  String get groupDmAddFriendFailed => 'Nepavyko pridėti šio draugo į grupę. Bandykite dar kartą.';
+  String get groupDmAddFriendFailed =>
+      'Nepavyko pridėti šio draugo į grupę. Bandykite dar kartą.';
 
   @override
-  String get groupDmGroupFull => 'Ši grupė pilna. Pašalinkite ką nors prieš pridėdami daugiau žmonių.';
+  String get groupDmGroupFull =>
+      'Ši grupė pilna. Pašalinkite ką nors prieš pridėdami daugiau žmonių.';
 
   @override
-  String get groupDmRateLimited => 'Veikiate per greitai. Truputį palaukite ir bandykite dar kartą.';
+  String get groupDmRateLimited =>
+      'Veikiate per greitai. Truputį palaukite ir bandykite dar kartą.';
 
   @override
-  String get groupDmCreateInviteFailedBody => 'Nepavyko sugeneruoti kvietimo nuorodos. Bandykite dar kartą.';
+  String get groupDmCreateInviteFailedBody =>
+      'Nepavyko sugeneruoti kvietimo nuorodos. Bandykite dar kartą.';
 
   @override
-  String get guildNavbarCreateInviteFailed => 'Nepavyko sukurti kvietimo nuorodos. Pabandykite dar kartą.';
+  String get guildNavbarCreateInviteFailed =>
+      'Nepavyko sukurti kvietimo nuorodos. Pabandykite dar kartą.';
 
   @override
-  String get guildNavbarCreateInviteMissingPermissions => 'Neturite leidimo kurti kvietimo šiame kanale.';
+  String get guildNavbarCreateInviteMissingPermissions =>
+      'Neturite leidimo kurti kvietimo šiame kanale.';
 
   @override
-  String get guildNavbarCreateInviteMaxInvites => 'Ši bendruomenė pasiekė kvietimų limitą.';
+  String get guildNavbarCreateInviteMaxInvites =>
+      'Ši bendruomenė pasiekė kvietimų limitą.';
 
   @override
-  String get groupDmCopyInviteFailed => 'Nepavyko nukopijuoti kvietimo nuorodos';
+  String get groupDmCopyInviteFailed =>
+      'Nepavyko nukopijuoti kvietimo nuorodos';
 
   @override
-  String get groupDmInvitesOwnerOnly => 'Tik grupės savininkas gali tvarkyti kvietimus.';
+  String get groupDmInvitesOwnerOnly =>
+      'Tik grupės savininkas gali tvarkyti kvietimus.';
 
   @override
   String get groupDmNoInvitesCreated => 'Nėra sukurtų kvietimų';
@@ -9289,10 +10148,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get groupDmLoadingInvites => 'Įkeliami kvietimai...';
 
   @override
-  String get groupDmInvitesLoadFailed => 'Nepavyko įkelti kvietimų. Bandykite dar kartą.';
+  String get groupDmInvitesLoadFailed =>
+      'Nepavyko įkelti kvietimų. Bandykite dar kartą.';
 
   @override
-  String get groupDmInvitesRevokeConfirm => 'Atšaukti šį kvietimą? Veiksmo anuliuoti nebus galima.';
+  String get groupDmInvitesRevokeConfirm =>
+      'Atšaukti šį kvietimą? Veiksmo anuliuoti nebus galima.';
 
   @override
   String get groupDmInviteRevoked => 'Kvietimas atšauktas';
@@ -9351,7 +10212,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerHint => 'Žinutė';
 
   @override
-  String get composerOpenExpressionPicker => 'Atidaryti jaustukų ir medijos pasirinktuvę';
+  String get composerOpenExpressionPicker =>
+      'Atidaryti jaustukų ir medijos pasirinktuvę';
 
   @override
   String get composerShowKeyboard => 'Rodyti klaviatūrą';
@@ -9369,16 +10231,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatAttachmentPanelFiles => 'Failai';
 
   @override
-  String get chatAttachmentLibraryPermissionTitle => 'Reikalinga prieiga prie nuotraukų bibliotekos';
+  String get chatAttachmentLibraryPermissionTitle =>
+      'Reikalinga prieiga prie nuotraukų bibliotekos';
 
   @override
-  String get chatAttachmentLibraryPermissionBody => 'Leiskite prieigą prie nuotraukų bibliotekos, kad galėtumėte peržiūrėti ir pridėti naujausias nuotraukas bei vaizdo įrašus.';
+  String get chatAttachmentLibraryPermissionBody =>
+      'Leiskite prieigą prie nuotraukų bibliotekos, kad galėtumėte peržiūrėti ir pridėti naujausias nuotraukas bei vaizdo įrašus.';
 
   @override
   String get chatAttachmentLibraryPermissionSettings => 'Atidaryti nustatymus';
 
   @override
-  String get chatAttachmentLibraryLimitedBody => 'Čia rodomos tik nuotraukos ir vaizdo įrašai, kuriuos pasirinkote bendrinti.';
+  String get chatAttachmentLibraryLimitedBody =>
+      'Čia rodomos tik nuotraukos ir vaizdo įrašai, kuriuos pasirinkote bendrinti.';
 
   @override
   String get chatAttachmentLibraryLimitedManage => 'Tvarkyti';
@@ -9422,7 +10287,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get messageAccessibilitySpoilerAttachmentSummary => 'paslėptas priedas';
+  String get messageAccessibilitySpoilerAttachmentSummary =>
+      'paslėptas priedas';
 
   @override
   String get messageAccessibilityEmbedSummary => 'įterptasis elementas';
@@ -9437,7 +10303,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get purgePersonalNotes => 'Išvalyti asmeninius užrašus';
 
   @override
-  String get purgePersonalNotesConfirmDescription => 'Tai visam laikui ištrins kiekvieną žinutę ir priedą jūsų asmeninėse pastabose. To negalima atšaukti.';
+  String get purgePersonalNotesConfirmDescription =>
+      'Tai visam laikui ištrins kiekvieną žinutę ir priedą jūsų asmeninėse pastabose. To negalima atšaukti.';
 
   @override
   String get purgePersonalNotesConfirmButton => 'Išvalyti';
@@ -9448,7 +10315,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get purgePersonalNotesAlreadyEmpty => 'Asmeniniai užrašai jau buvo tušti';
+  String get purgePersonalNotesAlreadyEmpty =>
+      'Asmeniniai užrašai jau buvo tušti';
 
   @override
   String get purgePersonalNotesFailed => 'Nepavyko išvalyti asmeninių pastabų';
@@ -9504,13 +10372,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftSettingsClaimAccountTitle => 'Užregistruokite paskyrą';
 
   @override
-  String get giftSettingsClaimAccountDescription => 'Susiekite savo paskyrą, kad galėtumėte išpirkti arba tvarkyti „Premium“ dovanų kodus.';
+  String get giftSettingsClaimAccountDescription =>
+      'Susiekite savo paskyrą, kad galėtumėte išpirkti arba tvarkyti „Premium“ dovanų kodus.';
 
   @override
   String get giftSettingsRedeemTitle => 'Išpirkti dovaną';
 
   @override
-  String get giftSettingsRedeemDescription => 'Įveskite dovanos kodą, kad aktyvuotumėte „Premium“ savo paskyroje.';
+  String get giftSettingsRedeemDescription =>
+      'Įveskite dovanos kodą, kad aktyvuotumėte „Premium“ savo paskyroje.';
 
   @override
   String get giftSettingsRedeemPlaceholder => 'Įveskite dovanos kodą…';
@@ -9519,25 +10389,29 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftSettingsRedeemButton => 'Išpirkti';
 
   @override
-  String get giftSettingsRedeemSuccess => 'Dovaną pavyko panaudoti. Mėgaukitės „Premium“.';
+  String get giftSettingsRedeemSuccess =>
+      'Dovaną pavyko panaudoti. Mėgaukitės „Premium“.';
 
   @override
   String get giftSettingsPurchasedTitle => 'Įsigytos dovanos';
 
   @override
-  String get giftSettingsPurchasedDescription => 'Tvarkykite įsigytus „Premium“ dovanų kodus. Pasidalinkite dovanos URL su ypatingu žmogumi arba išpirkite jį sau!';
+  String get giftSettingsPurchasedDescription =>
+      'Tvarkykite įsigytus „Premium“ dovanų kodus. Pasidalinkite dovanos URL su ypatingu žmogumi arba išpirkite jį sau!';
 
   @override
   String get giftSettingsEmptyTitle => 'Dar nėra dovanų';
 
   @override
-  String get giftSettingsEmptyDescription => 'Pirkite „Premium“ dovaną iš „Premium“ skirtuko, kad pasidalintumėte su draugais.';
+  String get giftSettingsEmptyDescription =>
+      'Pirkite „Premium“ dovaną iš „Premium“ skirtuko, kad pasidalintumėte su draugais.';
 
   @override
   String get giftSettingsGoToPlutonium => 'Eiti į Premium';
 
   @override
-  String get giftSettingsLoadFailedTitle => 'Nepavyko įkelti dovanų inventoriaus';
+  String get giftSettingsLoadFailedTitle =>
+      'Nepavyko įkelti dovanų inventoriaus';
 
   @override
   String get giftSettingsLoadFailedDescription => 'Bandyti dar kartą vėliau.';
@@ -9590,7 +10464,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get giftCommunityMembersOnlyUnknown => 'Only members of the community this gift is for can claim it.';
+  String get giftCommunityMembersOnlyUnknown =>
+      'Only members of the community this gift is for can claim it.';
 
   @override
   String giftNonPremiumOnlyMessage(String productName) {
@@ -9616,7 +10491,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get giftBusy => 'Someone is claiming this gift right now. Try again in a moment.';
+  String get giftBusy =>
+      'Someone is claiming this gift right now. Try again in a moment.';
 
   @override
   String get giftUpdateFailedTitle => 'Couldn\'t update gift';
@@ -9714,7 +10590,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftInventoryReadyTitle => 'Ready to send';
 
   @override
-  String get giftInventoryReadyDescription => 'Nobody can claim these until you send them.';
+  String get giftInventoryReadyDescription =>
+      'Nobody can claim these until you send them.';
 
   @override
   String giftInventoryReadyCount(int count) {
@@ -9732,7 +10609,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String giftInventorySentMenuTitleForCommunity(String length, String communityName) {
+  String giftInventorySentMenuTitleForCommunity(
+    String length,
+    String communityName,
+  ) {
     return '$length for members of $communityName';
   }
 
@@ -9763,7 +10643,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftInventoryRedeemOneForYourself => 'Redeem one for yourself';
 
   @override
-  String get giftInventoryRedeemConfirmTitle => 'Redeem this gift for yourself?';
+  String get giftInventoryRedeemConfirmTitle =>
+      'Redeem this gift for yourself?';
 
   @override
   String giftInventoryRedeemConfirmBody(String duration) {
@@ -9777,7 +10658,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftInventoryClaimedTitle => 'Claimed';
 
   @override
-  String get giftInventoryClaimedDescription => 'Gifts claimed in the last 7 days.';
+  String get giftInventoryClaimedDescription =>
+      'Gifts claimed in the last 7 days.';
 
   @override
   String giftInventoryClaimedBy(String name, String date) {
@@ -9802,10 +10684,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftInventoryStopLink => 'Stop link';
 
   @override
-  String get giftInventoryLinkStopped => 'Link stopped. The gift is ready to send again.';
+  String get giftInventoryLinkStopped =>
+      'Link stopped. The gift is ready to send again.';
 
   @override
-  String get giftInventoryCantBeClaimed => 'Can\'t be claimed right now. Edit it to choose someone else.';
+  String get giftInventoryCantBeClaimed =>
+      'Can\'t be claimed right now. Edit it to choose someone else.';
 
   @override
   String get giftInventoryLinkCopied => 'Gift link copied';
@@ -9857,7 +10741,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftSendChooseCommunity => 'Choose a community';
 
   @override
-  String get giftSendAnyoneNote => 'Anyone who sees the link can claim it, even with a script.';
+  String get giftSendAnyoneNote =>
+      'Anyone who sees the link can claim it, even with a script.';
 
   @override
   String get giftSendLinkExpires => 'Link stops working';
@@ -9913,7 +10798,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get giftSendLinkReadyTitle => 'Gift link ready';
 
   @override
-  String get giftSendNotDelivered => 'The gift link is ready, but it couldn\'t be sent. Copy it and send it yourself.';
+  String get giftSendNotDelivered =>
+      'The gift link is ready, but it couldn\'t be sent. Copy it and send it yourself.';
 
   @override
   String get giftSendCopy => 'Copy';
@@ -10085,7 +10971,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumBuyGift => 'Pirkti dovaną';
 
   @override
-  String get premiumScrollPrompt => 'Slinkite žemyn, kad pamatytumėte visas „Premium“ teikiamas privilegijas';
+  String get premiumScrollPrompt =>
+      'Slinkite žemyn, kad pamatytumėte visas „Premium“ teikiamas privilegijas';
 
   @override
   String get premiumFreeVsPlutonium => 'Nemokama ir Premium';
@@ -10123,7 +11010,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumCancelSubscriptionTitle => 'Atšaukti prenumeratą?';
 
   @override
-  String get premiumCancelSubscriptionBody => 'Privilegijas išsaugosite iki kito atnaujinimo datos, o tada turėsite 3 dienų pereinamąjį laikotarpį, kad vėl užsiprenumeruotumėte ir išsaugotumėte prenumeratos istoriją.';
+  String get premiumCancelSubscriptionBody =>
+      'Privilegijas išsaugosite iki kito atnaujinimo datos, o tada turėsite 3 dienų pereinamąjį laikotarpį, kad vėl užsiprenumeruotumėte ir išsaugotumėte prenumeratos istoriją.';
 
   @override
   String get premiumCancelSubscriptionConfirm => 'Atšaukti prenumeratą';
@@ -10132,7 +11020,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumPurchaseHistoryTitle => 'Pirkimų istorija';
 
   @override
-  String get premiumPurchaseHistoryDescription => 'Jūsų naujausios sąskaitos faktūros. Norėdami pakeisti savo prenumeratos mokėjimo būdą, pridėkite arba pasirinkite jį atsiskaitymo portale ir nustatykite kaip numatytąjį.';
+  String get premiumPurchaseHistoryDescription =>
+      'Jūsų naujausios sąskaitos faktūros. Norėdami pakeisti savo prenumeratos mokėjimo būdą, pridėkite arba pasirinkite jį atsiskaitymo portale ir nustatykite kaip numatytąjį.';
 
   @override
   String get premiumManagePaymentMethods => 'Tvarkyti mokėjimo būdus';
@@ -10142,40 +11031,36 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String premiumDisclaimerAgreement(String links) {
-    String _temp0 = intl.Intl.selectLogic(
-      links,
-      {
-        'both': 'Pirkdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>.',
-        'terms': 'Pirkdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms>.',
-        'other': 'Pirkdami sutinkate su <privacy>Privatumo politika</privacy>.',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(links, {
+      'both':
+          'Pirkdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>.',
+      'terms':
+          'Pirkdami sutinkate su <terms>Paslaugų teikimo sąlygomis</terms>.',
+      'other': 'Pirkdami sutinkate su <privacy>Privatumo politika</privacy>.',
+    });
     return '$_temp0';
   }
 
   @override
   String premiumDisclaimerAgreementPast(String links) {
-    String _temp0 = intl.Intl.selectLogic(
-      links,
-      {
-        'both': 'Pirkdami sutikote su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>.',
-        'terms': 'Pirkdami sutikote su <terms>Paslaugų teikimo sąlygomis</terms>.',
-        'other': 'Pirkdami sutikote su <privacy>Privatumo politika</privacy>.',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(links, {
+      'both':
+          'Pirkdami sutikote su <terms>Paslaugų teikimo sąlygomis</terms> ir <privacy>Privatumo politika</privacy>.',
+      'terms':
+          'Pirkdami sutikote su <terms>Paslaugų teikimo sąlygomis</terms>.',
+      'other': 'Pirkdami sutikote su <privacy>Privatumo politika</privacy>.',
+    });
     return '$_temp0';
   }
 
   @override
   String instanceLegalLinksList(String links) {
-    String _temp0 = intl.Intl.selectLogic(
-      links,
-      {
-        'both': '<terms>Paslaugų teikimo sąlygos</terms> ir <privacy>Privatumo politika</privacy>',
-        'terms': '<terms>Paslaugų teikimo sąlygos</terms>',
-        'other': '<privacy>Privatumo politika</privacy>',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(links, {
+      'both':
+          '<terms>Paslaugų teikimo sąlygos</terms> ir <privacy>Privatumo politika</privacy>',
+      'terms': '<terms>Paslaugų teikimo sąlygos</terms>',
+      'other': '<privacy>Privatumo politika</privacy>',
+    });
     return '$_temp0';
   }
 
@@ -10201,16 +11086,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumGiftGraceEnded => 'Jūsų dovanos laikas baigėsi. Prenumeruokite, kad išsaugotumėte Premium.';
+  String get premiumGiftGraceEnded =>
+      'Jūsų dovanos laikas baigėsi. Prenumeruokite, kad išsaugotumėte Premium.';
 
   @override
-  String get premiumGiftTimeAddedAfterSubscription => 'Jums bus apmokestinta dabar. Jūsų likęs dovanų laikas bus pridėtas po apmokėto laikotarpio, todėl niekas nebus prarasta.';
+  String get premiumGiftTimeAddedAfterSubscription =>
+      'Jums bus apmokestinta dabar. Jūsų likęs dovanų laikas bus pridėtas po apmokėto laikotarpio, todėl niekas nebus prarasta.';
 
   @override
   String get premiumComparisonFeatureColumn => 'Funkcija';
 
   @override
-  String get premiumDisclaimerRefund => 'Pinigų grąžinimas savitarnos būdu galimas per 3 dienas nuo apmokėjimo, kartą per 30 dienų. Grąžinus pinigus už prenumeratą, ji atšaukiama. Pirkėjai iš ES / EEE atsiskaitydami atsisako 14 dienų teisės atsisakyti sutarties, kad turinį galėtų pasiekti iš karto. Naudokite programėlės pinigų grąžinimo mygtuką, o ne mokėjimo ginčijimą banke. Ginčijimai banke gali visam laikui apriboti jūsų paskyrą. „Stripe“ saugiai tvarko mokėjimus. Mes niekada nematome viso jūsų kortelės numerio.';
+  String get premiumDisclaimerRefund =>
+      'Pinigų grąžinimas savitarnos būdu galimas per 3 dienas nuo apmokėjimo, kartą per 30 dienų. Grąžinus pinigus už prenumeratą, ji atšaukiama. Pirkėjai iš ES / EEE atsiskaitydami atsisako 14 dienų teisės atsisakyti sutarties, kad turinį galėtų pasiekti iš karto. Naudokite programėlės pinigų grąžinimo mygtuką, o ne mokėjimo ginčijimą banke. Ginčijimai banke gali visam laikui apriboti jūsų paskyrą. „Stripe“ saugiai tvarko mokėjimus. Mes niekada nematome viso jūsų kortelės numerio.';
 
   @override
   String get premiumTermsOfService => 'Paslaugų teikimo sąlygos';
@@ -10222,13 +11110,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumCheckoutStartFailedTitle => 'Nepavyko pradėti atsiskaitymo';
 
   @override
-  String get premiumCheckoutStartFailedBody => 'Nepavyko pradėti atsiskaitymo. Bandykite dar kartą po akimirkos.';
+  String get premiumCheckoutStartFailedBody =>
+      'Nepavyko pradėti atsiskaitymo. Bandykite dar kartą po akimirkos.';
 
   @override
-  String get premiumPlanUnavailable => 'Šis planas nepasiekiamas. Susisiekite su palaikymo komanda.';
+  String get premiumPlanUnavailable =>
+      'Šis planas nepasiekiamas. Susisiekite su palaikymo komanda.';
 
   @override
-  String get premiumPlanUnavailableSelfHosted => 'Šis planas nepasiekiamas. Susisiekite su šios instancijos administratoriais.';
+  String get premiumPlanUnavailableSelfHosted =>
+      'Šis planas nepasiekiamas. Susisiekite su šios instancijos administratoriais.';
 
   @override
   String premiumDistributionPriceNote(String percent) {
@@ -10239,19 +11130,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumCompletePaymentTitle => 'Užbaigti mokėjimą';
 
   @override
-  String get premiumCompletePaymentBody => 'Dabar būsite nukreipti į „Stripe“, kad užbaigtumėte mokėjimą. Grįžkite į „Larixy“, kai baigsite.';
+  String get premiumCompletePaymentBody =>
+      'Dabar būsite nukreipti į „Stripe“, kad užbaigtumėte mokėjimą. Grįžkite į „Larixy“, kai baigsite.';
 
   @override
   String get premiumChoosePaymentMethodTitle => 'Pasirinkite mokėjimo būdą';
 
   @override
-  String get premiumPixPaymentPromptDescription => 'Mokėkite „Pix automático“, kad tiesiogiai įgaliotumėte pasikartojančius mokesčius iš savo Brazilijos banko. Arba pasirinkite „naudoti kortelę“, kad kitame „Stripe“ ekrane įvestumėte kredito kortelę.';
+  String get premiumPixPaymentPromptDescription =>
+      'Mokėkite „Pix automático“, kad tiesiogiai įgaliotumėte pasikartojančius mokesčius iš savo Brazilijos banko. Arba pasirinkite „naudoti kortelę“, kad kitame „Stripe“ ekrane įvestumėte kredito kortelę.';
 
   @override
   String get premiumUsePix => 'Naudoti „Pix“';
 
   @override
-  String get premiumUpiPaymentPromptDescription => 'Mokėkite naudodami UPI, kad nustatytumėte Indijos banko RBI reikalavimus atitinkantį elektroninį įgaliojimą. Arba pasirinkite naudoti kortelę, kad kitame „Stripe“ ekrane įvestumėte kredito kortelės duomenis.';
+  String get premiumUpiPaymentPromptDescription =>
+      'Mokėkite naudodami UPI, kad nustatytumėte Indijos banko RBI reikalavimus atitinkantį elektroninį įgaliojimą. Arba pasirinkite naudoti kortelę, kad kitame „Stripe“ ekrane įvestumėte kredito kortelės duomenis.';
 
   @override
   String get premiumUseUpi => 'Naudoti UPI';
@@ -10260,22 +11154,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumUseCard => 'Naudoti kortelę';
 
   @override
-  String get premiumCustomerPortalOpenFailedTitle => 'Nepavyko atidaryti atsiskaitymo portalo';
+  String get premiumCustomerPortalOpenFailedTitle =>
+      'Nepavyko atidaryti atsiskaitymo portalo';
 
   @override
-  String get premiumCustomerPortalOpenFailedBody => 'Nepavyko atidaryti atsiskaitymo portalo. Bandykite dar kartą po akimirkos.';
+  String get premiumCustomerPortalOpenFailedBody =>
+      'Nepavyko atidaryti atsiskaitymo portalo. Bandykite dar kartą po akimirkos.';
 
   @override
   String get premiumAlreadyVisionaryTitle => 'Jau esate Visionary';
 
   @override
-  String get premiumAlreadyVisionaryBody => '„Visionary“ jau apima nuolatinę prieigą, todėl pasikartojanti prenumerata nereikalinga. Vis tiek galite pirkti dovanų kitiems.';
+  String get premiumAlreadyVisionaryBody =>
+      '„Visionary“ jau apima nuolatinę prieigą, todėl pasikartojanti prenumerata nereikalinga. Vis tiek galite pirkti dovanų kitiems.';
 
   @override
   String get premiumExistingSubscriptionTitle => 'Prenumerata jau yra';
 
   @override
-  String get premiumExistingSubscriptionBody => 'Jūsų paskyrai radome galiojančią „Larixy Premium“ prenumeratą. Tvarkykite ją saugiame atsiskaitymo portale, kad atnaujintumėte mokėjimo duomenis arba patikrintumėte atnaujinimo būseną. Jei ką tik sumokėjote, palaukite minutę ir iš naujo atidarykite šį puslapį.';
+  String get premiumExistingSubscriptionBody =>
+      'Jūsų paskyrai radome galiojančią „Larixy Premium“ prenumeratą. Tvarkykite ją saugiame atsiskaitymo portale, kad atnaujintumėte mokėjimo duomenis arba patikrintumėte atnaujinimo būseną. Jei ką tik sumokėjote, palaukite minutę ir iš naujo atidarykite šį puslapį.';
 
   @override
   String get premiumPurchasesDisabledTitle => 'Pirkimai negalimi';
@@ -10286,13 +11184,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumPurchasesDisabledBodySelfHosted => 'Pirkimai šiai paskyrai yra išjungti. Jei manote, kad tai klaida, susisiekite su šios instancijos administratoriais.';
+  String get premiumPurchasesDisabledBodySelfHosted =>
+      'Pirkimai šiai paskyrai yra išjungti. Jei manote, kad tai klaida, susisiekite su šios instancijos administratoriais.';
 
   @override
-  String get premiumClaimAccountToPurchase => 'Prisijunkite prie savo paskyros, kad įsigytumėte Larixy Premium.';
+  String get premiumClaimAccountToPurchase =>
+      'Prisijunkite prie savo paskyros, kad įsigytumėte Larixy Premium.';
 
   @override
-  String get premiumVerifyEmailToPurchase => 'Norėdami įsigyti „Larixy Premium“, turite patvirtinti savo el. paštą.';
+  String get premiumVerifyEmailToPurchase =>
+      'Norėdami įsigyti „Larixy Premium“, turite patvirtinti savo el. paštą.';
 
   @override
   String get premiumPerkCommunities => 'Bendruomenės';
@@ -10313,7 +11214,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumPerkVideoQuality => 'Vaizdo kokybė';
 
   @override
-  String get premiumPerkAnimatedAvatarsBanners => 'Animuoti avatarai ir profilio reklamjuostės';
+  String get premiumPerkAnimatedAvatarsBanners =>
+      'Animuoti avatarai ir profilio reklamjuostės';
 
   @override
   String get premiumPerkEarlyAccess => 'Ankstyvoji prieiga prie naujų funkcijų';
@@ -10336,43 +11238,54 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get storePlutoniumManageHeading => 'Jūsų prenumerata';
 
   @override
-  String get storePlutoniumCompareProfile => 'Atskiras profilis kiekvienai bendruomenei';
+  String get storePlutoniumCompareProfile =>
+      'Atskiras profilis kiekvienai bendruomenei';
 
   @override
-  String get storePlutoniumCompareBadge => 'Prenumeratoriaus ženklelis jūsų profilyje';
+  String get storePlutoniumCompareBadge =>
+      'Prenumeratoriaus ženklelis jūsų profilyje';
 
   @override
-  String get storePlutoniumCompareBackgrounds => 'Vaizdo skambučių fonai, kuriuos galite išsaugoti';
+  String get storePlutoniumCompareBackgrounds =>
+      'Vaizdo skambučių fonai, kuriuos galite išsaugoti';
 
   @override
-  String get storePlutoniumCompareCommunities => 'Bendruomenės, prie kurių galite prisijungti';
+  String get storePlutoniumCompareCommunities =>
+      'Bendruomenės, prie kurių galite prisijungti';
 
   @override
   String get storePlutoniumCompareCharacters => 'Simbolių vienoje žinutėje';
 
   @override
-  String get storePlutoniumCompareBookmarks => 'Žinutės, kurias galite pažymėti';
+  String get storePlutoniumCompareBookmarks =>
+      'Žinutės, kurias galite pažymėti';
 
   @override
-  String get storePlutoniumCompareUpload => 'Didžiausias failas, kurį galite įkelti';
+  String get storePlutoniumCompareUpload =>
+      'Didžiausias failas, kurį galite įkelti';
 
   @override
-  String get storePlutoniumCompareSavedMedia => 'Medijos elementai, kuriuos galite išsaugoti vėliau';
+  String get storePlutoniumCompareSavedMedia =>
+      'Medijos elementai, kuriuos galite išsaugoti vėliau';
 
   @override
-  String get storePlutoniumCompareAnimatedEmoji => 'Naudokite animuotus jaustukus žinutėse';
+  String get storePlutoniumCompareAnimatedEmoji =>
+      'Naudokite animuotus jaustukus žinutėse';
 
   @override
-  String get storePlutoniumCompareCustomEmoji => 'Naudokite pasirinktinius jaustukus ir lipdukus bet kurioje bendruomenėje';
+  String get storePlutoniumCompareCustomEmoji =>
+      'Naudokite pasirinktinius jaustukus ir lipdukus bet kurioje bendruomenėje';
 
   @override
-  String get storePlutoniumCompareAvatar => 'Animuotas avataras ir profilio reklamjuostė';
+  String get storePlutoniumCompareAvatar =>
+      'Animuotas avataras ir profilio reklamjuostė';
 
   @override
   String get storePlutoniumCompareThemes => 'Pasirinktinės temos programai';
 
   @override
-  String get premiumPageTagFootnoteTags => 'You can only pick a tag that nobody else with the same username already has. Usernames aren\'t case sensitive, so Mina#4821 and mina#4821 count as the same.';
+  String get premiumPageTagFootnoteTags =>
+      'You can only pick a tag that nobody else with the same username already has. Usernames aren\'t case sensitive, so Mina#4821 and mina#4821 count as the same.';
 
   @override
   String premiumPageTagFootnoteVisionary(String productName) {
@@ -10380,7 +11293,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get storePlutoniumLearnVisionary => 'Sužinokite daugiau apie Visionary.';
+  String get storePlutoniumLearnVisionary =>
+      'Sužinokite daugiau apie Visionary.';
 
   @override
   String premiumPageSummaryLead(String productName) {
@@ -10404,25 +11318,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get storePlutoniumHighlightEmoji => 'Pasirinktiniai jaustukai ir lipdukai bet kuriame pokalbyje';
+  String get storePlutoniumHighlightEmoji =>
+      'Pasirinktiniai jaustukai ir lipdukai bet kuriame pokalbyje';
 
   @override
-  String get storePlutoniumHighlightProfile => 'Animuotas profilis, ženklelis ir pasirinktas 4 skaitmenų numeris';
+  String get storePlutoniumHighlightProfile =>
+      'Animuotas profilis, ženklelis ir pasirinktas 4 skaitmenų numeris';
 
   @override
-  String get storePlutoniumHighlightCommunityProfile => 'Atskiras profilis kiekvienai bendruomenei';
+  String get storePlutoniumHighlightCommunityProfile =>
+      'Atskiras profilis kiekvienai bendruomenei';
 
   @override
   String get storePlutoniumHighlightsMore => 'Ir dar daugiau';
 
   @override
-  String get storePlutoniumRenewsThroughPlay => 'Automatiškai atnaujinama per Google Play, kol neatšauksite.';
+  String get storePlutoniumRenewsThroughPlay =>
+      'Automatiškai atnaujinama per Google Play, kol neatšauksite.';
 
   @override
-  String get storePlutoniumRenewsThroughAppStore => 'Automatiškai atnaujinama per App Store, kol neatšauksite.';
+  String get storePlutoniumRenewsThroughAppStore =>
+      'Automatiškai atnaujinama per App Store, kol neatšauksite.';
 
   @override
-  String get storePlutoniumAppleEula => 'Standartinės Apple naudojimo sąlygos (EULA)';
+  String get storePlutoniumAppleEula =>
+      'Standartinės Apple naudojimo sąlygos (EULA)';
 
   @override
   String get storePlutoniumRestorePurchases => 'Atkurti pirkinius';
@@ -10431,31 +11351,39 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get storePlutoniumRestoreDone => 'Jūsų Premium prenumerata atkurta.';
 
   @override
-  String get storePlutoniumRestoreNothing => 'Šiai Apple Account nėra Premium prenumeratos, kurią būtų galima atkurti.';
+  String get storePlutoniumRestoreNothing =>
+      'Šiai Apple Account nėra Premium prenumeratos, kurią būtų galima atkurti.';
 
   @override
-  String get storePlutoniumRestoreFailed => 'Nepavyko atkurti pirkinių. Bandykite dar kartą po akimirkos.';
+  String get storePlutoniumRestoreFailed =>
+      'Nepavyko atkurti pirkinių. Bandykite dar kartą po akimirkos.';
 
   @override
-  String get storePlutoniumAlreadySubscribed => 'Jau turite Larixy Premium prenumeratą.';
+  String get storePlutoniumAlreadySubscribed =>
+      'Jau turite Larixy Premium prenumeratą.';
 
   @override
-  String get storePlutoniumOwnedByOtherAccount => 'Šiame įrenginyje naudojama Apple Account jau moka už Premium kitai Larixy paskyrai.';
+  String get storePlutoniumOwnedByOtherAccount =>
+      'Šiame įrenginyje naudojama Apple Account jau moka už Premium kitai Larixy paskyrai.';
 
   @override
   String get storePlutoniumClaimFailedTitle => 'Premium nepridėtas';
 
   @override
-  String get storePlutoniumClaimFailedBody => 'App Store patvirtino jūsų pirkinį, bet Premium nepavyko pridėti prie šios paskyros. Bakstelėkite „Atkurti pirkinius“, kad bandytumėte dar kartą, arba susisiekite su pagalbos tarnyba, jei vis tiek neveikia.';
+  String get storePlutoniumClaimFailedBody =>
+      'App Store patvirtino jūsų pirkinį, bet Premium nepavyko pridėti prie šios paskyros. Bakstelėkite „Atkurti pirkinius“, kad bandytumėte dar kartą, arba susisiekite su pagalbos tarnyba, jei vis tiek neveikia.';
 
   @override
-  String get storePlutoniumWaiting => 'Pirkinys gautas. Premium čia atsiras, kai tik bus aktyvuotas.';
+  String get storePlutoniumWaiting =>
+      'Pirkinys gautas. Premium čia atsiras, kai tik bus aktyvuotas.';
 
   @override
-  String get storePlutoniumApprovalPending => 'Jūsų pirkinys laukia patvirtinimo. Premium bus pridėtas prie jūsų paskyros, kai pirkinys bus patvirtintas.';
+  String get storePlutoniumApprovalPending =>
+      'Jūsų pirkinys laukia patvirtinimo. Premium bus pridėtas prie jūsų paskyros, kai pirkinys bus patvirtintas.';
 
   @override
-  String get storePlutoniumLoadFailed => 'Nepavyko įkelti Premium planų. Patikrinkite ryšį ir bandykite dar kartą.';
+  String get storePlutoniumLoadFailed =>
+      'Nepavyko įkelti Premium planų. Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
   String get storePlutoniumRetry => 'Bandyti dar kartą';
@@ -10525,7 +11453,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumPageGrace => 'We could not renew your subscription. Update your payment method to keep your perks.';
+  String get premiumPageGrace =>
+      'We could not renew your subscription. Update your payment method to keep your perks.';
 
   @override
   String premiumPageGiftGrace(String premiumProductName) {
@@ -10533,7 +11462,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumPageAboutCompany => 'Larixy is made by Larixy Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Larixy is paid for by the people who use it and choose to support it.';
+  String get premiumPageAboutCompany =>
+      'Larixy is made by Larixy Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Larixy is paid for by the people who use it and choose to support it.';
 
   @override
   String get premiumPageAboutFounderRole => 'Creator of Larixy';
@@ -10574,7 +11504,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumPagePerkCustomTag => 'Pick the 4-digit number after your username';
+  String get premiumPagePerkCustomTag =>
+      'Pick the 4-digit number after your username';
 
   @override
   String get premiumPagePerkScreenShare => 'Screen share quality';
@@ -10583,7 +11514,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumPagePerkCamera => 'Camera quality';
 
   @override
-  String get premiumPagePerkEntranceSound => 'An entrance sound that plays when you join a voice channel';
+  String get premiumPagePerkEntranceSound =>
+      'An entrance sound that plays when you join a voice channel';
 
   @override
   String get premiumPageTagFootnoteMarker => 'Footnote about custom tags';
@@ -10688,13 +11620,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumPageOperatorPassBody => 'A one-time purchase that comes with a numbered certificate.';
+  String get premiumPageOperatorPassBody =>
+      'A one-time purchase that comes with a numbered certificate.';
 
   @override
   String get premiumPageDonateTitle => 'Donate';
 
   @override
-  String get premiumPageDonateBody => 'Give any amount, once, every month or every year.';
+  String get premiumPageDonateBody =>
+      'Give any amount, once, every month or every year.';
 
   @override
   String premiumPageClosing(String productName) {
@@ -10702,13 +11636,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumPageClosingGift => 'Your remaining gift time is added after your paid period.';
+  String get premiumPageClosingGift =>
+      'Your remaining gift time is added after your paid period.';
 
   @override
-  String get storePlutoniumVisionaryStatus => 'Visionary jau apima nuolatinę prieigą, todėl pasikartojanti prenumerata nereikalinga.';
+  String get storePlutoniumVisionaryStatus =>
+      'Visionary jau apima nuolatinę prieigą, todėl pasikartojanti prenumerata nereikalinga.';
 
   @override
-  String get userSettingsNavPrivacyDashboard => 'Privatumo informacijos suvestinė';
+  String get userSettingsNavPrivacyDashboard =>
+      'Privatumo informacijos suvestinė';
 
   @override
   String get userSettingsNavAuthorizedApps => 'Įgaliotosios programos';
@@ -10741,19 +11678,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoAudioSectionTitle => 'Garsas';
 
   @override
-  String get audioAndVideoAudioSectionDescription => 'Nustatykite mikrofoną, garsiakalbius ir balso apdorojimą.';
+  String get audioAndVideoAudioSectionDescription =>
+      'Nustatykite mikrofoną, garsiakalbius ir balso apdorojimą.';
 
   @override
   String get audioAndVideoVideoSectionTitle => 'Vaizdo įrašas';
 
   @override
-  String get audioAndVideoVideoSectionDescription => 'Nustatykite savo kameros ir ekrano bendrinimo kokybę.';
+  String get audioAndVideoVideoSectionDescription =>
+      'Nustatykite savo kameros ir ekrano bendrinimo kokybę.';
 
   @override
-  String get audioAndVideoInCallBehaviorSectionTitle => 'Elgesys skambučio metu';
+  String get audioAndVideoInCallBehaviorSectionTitle =>
+      'Elgesys skambučio metu';
 
   @override
-  String get audioAndVideoInCallBehaviorSectionDescription => 'Valdyti patvirtinimo raginimus balso ir vaizdo skambučiuose.';
+  String get audioAndVideoInCallBehaviorSectionDescription =>
+      'Valdyti patvirtinimo raginimus balso ir vaizdo skambučiuose.';
 
   @override
   String get audioAndVideoInputAndOutputTitle => 'Input and output';
@@ -10771,7 +11712,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoUseSpeakerLabel => 'Naudoti garsiakalbį';
 
   @override
-  String get audioAndVideoUseSpeakerDescription => 'Kai išjungta, garsas bus leidžiamas per ausinę arba prijungtas ausines.';
+  String get audioAndVideoUseSpeakerDescription =>
+      'Kai išjungta, garsas bus leidžiamas per ausinę arba prijungtas ausines.';
 
   @override
   String get audioAndVideoInputVolumeLabel => 'Įvesties garsumas';
@@ -10786,19 +11728,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoFocusedVoiceLabel => 'Fokusuotas balsas';
 
   @override
-  String get audioAndVideoFocusedVoiceDescription => 'Rekomenduojama. Išvalo mikrofoną, kad kalba būtų aiški.';
+  String get audioAndVideoFocusedVoiceDescription =>
+      'Rekomenduojama. Išvalo mikrofoną, kad kalba būtų aiški.';
 
   @override
   String get audioAndVideoDirectInputLabel => 'Tiesioginė įvestis';
 
   @override
-  String get audioAndVideoDirectInputDescription => 'Siunčia jūsų garsą be pakeitimų. Geriausia, jei naudojate išorinę garso programinę įrangą.';
+  String get audioAndVideoDirectInputDescription =>
+      'Siunčia jūsų garsą be pakeitimų. Geriausia, jei naudojate išorinę garso programinę įrangą.';
 
   @override
   String get audioAndVideoCustomProfileLabel => 'Pasirinktinis';
 
   @override
-  String get audioAndVideoCustomProfileDescription => 'Reguliuokite kiekvieną nustatymą patys: triukšmo slopinimą, aido slopinimą ir stiprinimą.';
+  String get audioAndVideoCustomProfileDescription =>
+      'Reguliuokite kiekvieną nustatymą patys: triukšmo slopinimą, aido slopinimą ir stiprinimą.';
 
   @override
   String get audioAndVideoNoiseSuppressionSectionTitle => 'Triukšmo slopinimas';
@@ -10810,48 +11755,62 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoEchoCancellationLabel => 'Aido slopinimas';
 
   @override
-  String get audioAndVideoAutomaticGainControlLabel => 'Automatinis stiprinimo valdymas';
+  String get audioAndVideoAutomaticGainControlLabel =>
+      'Automatinis stiprinimo valdymas';
 
   @override
-  String get audioAndVideoAutoGainControlDescription => 'Evens out your mic volume so you are not too quiet.';
+  String get audioAndVideoAutoGainControlDescription =>
+      'Evens out your mic volume so you are not too quiet.';
 
   @override
   String get audioAndVideoNoiseSuppressionGateLabel => 'Noise gate';
 
   @override
-  String get audioAndVideoNoiseSuppressionNoneDescription => 'Keeps all background noise.';
+  String get audioAndVideoNoiseSuppressionNoneDescription =>
+      'Keeps all background noise.';
 
   @override
-  String get audioAndVideoNoiseSuppressionStandardDescription => 'Reduces steady sounds like fans.';
+  String get audioAndVideoNoiseSuppressionStandardDescription =>
+      'Reduces steady sounds like fans.';
 
   @override
-  String get audioAndVideoNoiseSuppressionGateDescription => 'Mutes your mic while you\'re quiet. Doesn\'t remove noise while you talk.';
+  String get audioAndVideoNoiseSuppressionGateDescription =>
+      'Mutes your mic while you\'re quiet. Doesn\'t remove noise while you talk.';
 
   @override
-  String get audioAndVideoNoiseSuppressionRnnoiseDescription => 'Recommended. Removes noise like typing and fans while you talk.';
+  String get audioAndVideoNoiseSuppressionRnnoiseDescription =>
+      'Recommended. Removes noise like typing and fans while you talk.';
 
   @override
-  String audioAndVideoNoiseSuppressionFallback(String requested, String effective) {
+  String audioAndVideoNoiseSuppressionFallback(
+    String requested,
+    String effective,
+  ) {
     return '$requested could not start. Using $effective instead.';
   }
 
   @override
-  String get audioAndVideoEchoCancellationDescription => 'Stops your speakers from looping back into your mic.';
+  String get audioAndVideoEchoCancellationDescription =>
+      'Stops your speakers from looping back into your mic.';
 
   @override
-  String get voiceAudioProcessingDirectInput => 'Audio processing (direct input, raw)';
+  String get voiceAudioProcessingDirectInput =>
+      'Audio processing (direct input, raw)';
 
   @override
-  String get voiceAudioProcessingFocusedVoice => 'Audio processing (focused voice)';
+  String get voiceAudioProcessingFocusedVoice =>
+      'Audio processing (focused voice)';
 
   @override
-  String get voiceAudioProcessingCustomEnhanced => 'Audio processing (custom, enhanced)';
+  String get voiceAudioProcessingCustomEnhanced =>
+      'Audio processing (custom, enhanced)';
 
   @override
   String get voiceAudioProcessingCustom => 'Audio processing (custom)';
 
   @override
-  String get voiceAudioProcessingCustomNoSuppression => 'Audio processing (custom, no suppression)';
+  String get voiceAudioProcessingCustomNoSuppression =>
+      'Audio processing (custom, no suppression)';
 
   @override
   String audioAndVideoExternalProcessorWarning(String processor) {
@@ -10889,7 +11848,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoCameraQuality1080pLabel => '1080p';
 
   @override
-  String get audioAndVideoScreenShareQualitySectionTitle => 'Ekrano bendrinimo kokybė';
+  String get audioAndVideoScreenShareQualitySectionTitle =>
+      'Ekrano bendrinimo kokybė';
 
   @override
   String get audioAndVideoFrameRateSectionTitle => 'Kadrų dažnis';
@@ -10925,17 +11885,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoStreamingModeCustom => 'Custom';
 
   @override
-  String audioAndVideoStreamingModeGamingDescription(int frameRate, String resolution) {
+  String audioAndVideoStreamingModeGamingDescription(
+    int frameRate,
+    String resolution,
+  ) {
     return 'Smooth $frameRate FPS at up to $resolution';
   }
 
   @override
-  String audioAndVideoStreamingModeScreenShareDescription(String resolution, int frameRate) {
+  String audioAndVideoStreamingModeScreenShareDescription(
+    String resolution,
+    int frameRate,
+  ) {
     return 'Sharp text at up to $resolution, $frameRate FPS';
   }
 
   @override
-  String get audioAndVideoStreamingModeCustomDescription => 'Dial in your own numbers';
+  String get audioAndVideoStreamingModeCustomDescription =>
+      'Dial in your own numbers';
 
   @override
   String audioAndVideoScreenSharePresetOwned(String preset) {
@@ -10943,7 +11910,13 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String audioAndVideoScreenShareSavedNeedsPremium(String savedResolution, int savedFrameRate, String premiumProductName, String resolution, int frameRate) {
+  String audioAndVideoScreenShareSavedNeedsPremium(
+    String savedResolution,
+    int savedFrameRate,
+    String premiumProductName,
+    String resolution,
+    int frameRate,
+  ) {
     return 'Your saved $savedResolution at $savedFrameRate FPS needs $premiumProductName, so shares use $resolution at $frameRate FPS.';
   }
 
@@ -10956,10 +11929,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get audioAndVideoScreenShareUpsellDescription => 'Share your screen in high definition (1080p), quad HD (1440p), or native source resolution, at up to 60 FPS.';
+  String get audioAndVideoScreenShareUpsellDescription =>
+      'Share your screen in high definition (1080p), quad HD (1440p), or native source resolution, at up to 60 FPS.';
 
   @override
-  String get audioAndVideoScreenShareUpsellDescriptionMobile => 'Share your screen in 1080p in the app, and in quad HD (1440p) or native source resolution at up to 60 FPS in the desktop app.';
+  String get audioAndVideoScreenShareUpsellDescriptionMobile =>
+      'Share your screen in 1080p in the app, and in quad HD (1440p) or native source resolution at up to 60 FPS in the desktop app.';
 
   @override
   String audioAndVideoGetPremium(String premiumProductName) {
@@ -10967,10 +11942,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get audioAndVideoAdvancedVideoSettingsLabel => 'Advanced video settings';
+  String get audioAndVideoAdvancedVideoSettingsLabel =>
+      'Advanced video settings';
 
   @override
-  String get audioAndVideoOpenAdvancedMediaSettings => 'Open advanced media settings';
+  String get audioAndVideoOpenAdvancedMediaSettings =>
+      'Open advanced media settings';
 
   @override
   String audioAndVideoHighFrameRateRequiresPremium(String premiumProductName) {
@@ -10978,18 +11955,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String audioAndVideoInstanceScreenShareLimit(String resolution, int frameRate) {
+  String audioAndVideoInstanceScreenShareLimit(
+    String resolution,
+    int frameRate,
+  ) {
     return 'This instance currently allows screen sharing up to $resolution at $frameRate FPS.';
   }
 
   @override
-  String get audioAndVideoIosScreenShareLimit => 'Screen sharing on iOS is limited to 1080p.';
+  String get audioAndVideoIosScreenShareLimit =>
+      'Screen sharing on iOS is limited to 1080p.';
 
   @override
   String get audioAndVideoScreenShareBitrateLabel => 'Bitrate';
 
   @override
-  String get audioAndVideoScreenShareBitrateDescription => 'With Automatic, the bitrate follows your resolution and frame rate. Higher values keep fast motion sharper and use more upload bandwidth.';
+  String get audioAndVideoScreenShareBitrateDescription =>
+      'With Automatic, the bitrate follows your resolution and frame rate. Higher values keep fast motion sharper and use more upload bandwidth.';
 
   @override
   String get audioAndVideoScreenShareBitrateAutomatic => 'Automatic';
@@ -11000,10 +11982,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get audioAndVideoSkipHideOwnCameraConfirmLabel => 'Neklausti, kai slėpsiu savo kamerą';
+  String get audioAndVideoSkipHideOwnCameraConfirmLabel =>
+      'Neklausti, kai slėpsiu savo kamerą';
 
   @override
-  String get audioAndVideoSkipHideOwnScreenshareConfirmLabel => 'Neberodyti perspėjimo, kai slėpsiu savo ekrano bendrinimą';
+  String get audioAndVideoSkipHideOwnScreenshareConfirmLabel =>
+      'Neberodyti perspėjimo, kai slėpsiu savo ekrano bendrinimą';
 
   @override
   String get userSettingsNavNotifications => 'Pranešimai';
@@ -11020,13 +12004,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get notificationsEnableDesktopNotificationsLabel => 'Įjungti darbalaukio pranešimus';
+  String get notificationsEnableDesktopNotificationsLabel =>
+      'Įjungti darbalaukio pranešimus';
 
   @override
-  String get notificationsEnableDesktopNotificationsDescription => 'Naudoja OS pranešimų centrą. Norėdami valdyti pranešimus pagal kanalą / bendruomenę, dešiniuoju pelės mygtuku spustelėkite bendruomenės piktogramą ir atidarykite pranešimų nustatymus.';
+  String get notificationsEnableDesktopNotificationsDescription =>
+      'Naudoja OS pranešimų centrą. Norėdami valdyti pranešimus pagal kanalą / bendruomenę, dešiniuoju pelės mygtuku spustelėkite bendruomenės piktogramą ir atidarykite pranešimų nustatymus.';
 
   @override
-  String get notificationsPushInactiveTimeoutLabel => 'Neaktyvumo laikas iki pranešimų siuntimo';
+  String get notificationsPushInactiveTimeoutLabel =>
+      'Neaktyvumo laikas iki pranešimų siuntimo';
 
   @override
   String notificationsPushInactiveTimeoutDescription(String productName) {
@@ -11044,40 +12031,49 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get notificationsMentionPreferenceSectionTitle => 'Paminėjimo nuostatos';
+  String get notificationsMentionPreferenceSectionTitle =>
+      'Paminėjimo nuostatos';
 
   @override
-  String get notificationsReplyMentionPreferenceAriaLabel => 'Atsakymo paminėjimo nuostatos';
+  String get notificationsReplyMentionPreferenceAriaLabel =>
+      'Atsakymo paminėjimo nuostatos';
 
   @override
   String get notificationsMentionNoPreferenceName => 'Nesvarbu';
 
   @override
-  String get notificationsMentionNoPreferenceBody => 'People choose whether to @mention you when they reply.';
+  String get notificationsMentionNoPreferenceBody =>
+      'People choose whether to @mention you when they reply.';
 
   @override
   String get notificationsMentionPreferMentionName => 'Geriau su @paminėjimu';
 
   @override
-  String get notificationsMentionPreferMentionBody => 'Replies @mention you by default. People can turn it off without a warning.';
+  String get notificationsMentionPreferMentionBody =>
+      'Replies @mention you by default. People can turn it off without a warning.';
 
   @override
-  String get notificationsMentionPreferMentionWarnName => 'Prefer @mention, with a warning';
+  String get notificationsMentionPreferMentionWarnName =>
+      'Prefer @mention, with a warning';
 
   @override
-  String get notificationsMentionPreferMentionWarnBody => 'Replies @mention you by default. People see a lock on the @ button and are asked to confirm before turning it off.';
+  String get notificationsMentionPreferMentionWarnBody =>
+      'Replies @mention you by default. People see a lock on the @ button and are asked to confirm before turning it off.';
 
   @override
   String get notificationsMentionPreferNoMentionName => 'Geriau be @paminėjimo';
 
   @override
-  String get notificationsMentionPreferNoMentionBody => 'Replies don\'t @mention you by default. People can turn it on without a warning.';
+  String get notificationsMentionPreferNoMentionBody =>
+      'Replies don\'t @mention you by default. People can turn it on without a warning.';
 
   @override
-  String get notificationsMentionPreferNoMentionWarnName => 'Prefer no @mention, with a warning';
+  String get notificationsMentionPreferNoMentionWarnName =>
+      'Prefer no @mention, with a warning';
 
   @override
-  String get notificationsMentionPreferNoMentionWarnBody => 'Replies don\'t @mention you by default. People see a lock on the @ button and are asked to confirm before turning it on.';
+  String get notificationsMentionPreferNoMentionWarnBody =>
+      'Replies don\'t @mention you by default. People see a lock on the @ button and are asked to confirm before turning it on.';
 
   @override
   String get notificationsMentionPreferenceSearchWarning => 'Warning';
@@ -11089,43 +12085,52 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsTtsSectionTitle => 'Teksto į kalbą pranešimai';
 
   @override
-  String get notificationsTtsEnableCommandLabel => 'Įjungti /tts kalbos atkūrimą';
+  String get notificationsTtsEnableCommandLabel =>
+      'Įjungti /tts kalbos atkūrimą';
 
   @override
-  String get notificationsTtsEnableCommandDescription => 'Leisti /tts perskaityti jūsų žinutę balsu. Išjungus šį nustatymą, šios komandos liks kaip įprastas tekstas.';
+  String get notificationsTtsEnableCommandDescription =>
+      'Leisti /tts perskaityti jūsų žinutę balsu. Išjungus šį nustatymą, šios komandos liks kaip įprastas tekstas.';
 
   @override
-  String get notificationsTtsAccessibilityLinkPrefix => 'Koreguoti atkūrimo greitį čia ';
+  String get notificationsTtsAccessibilityLinkPrefix =>
+      'Koreguoti atkūrimo greitį čia ';
 
   @override
-  String get notificationsTtsAccessibilityLinkLabel => 'Pritaikymas neįgaliesiems';
+  String get notificationsTtsAccessibilityLinkLabel =>
+      'Pritaikymas neįgaliesiems';
 
   @override
   String get notificationsTtsAccessibilityLinkSuffix => '.';
 
   @override
-  String get notificationsTtsAutoNarrationTitle => 'Automatinis žinučių įgarsinimas';
+  String get notificationsTtsAutoNarrationTitle =>
+      'Automatinis žinučių įgarsinimas';
 
   @override
-  String get notificationsTtsAutoNarrationDescription => 'Konvertuoja gaunamą turinį į kalbą, nepriklausomai nuo to, ar jis gautas iš /tts.';
+  String get notificationsTtsAutoNarrationDescription =>
+      'Konvertuoja gaunamą turinį į kalbą, nepriklausomai nuo to, ar jis gautas iš /tts.';
 
   @override
   String get notificationsTtsModeAllChannelsName => 'Visi kanalai';
 
   @override
-  String get notificationsTtsModeAllChannelsDescription => 'Skaityti balsu kiekvieną gaunamą žinutę, nesvarbu, kuris kanalas atidarytas.';
+  String get notificationsTtsModeAllChannelsDescription =>
+      'Skaityti balsu kiekvieną gaunamą žinutę, nesvarbu, kuris kanalas atidarytas.';
 
   @override
   String get notificationsTtsModeCurrentChannelName => 'Tik aktyvus kanalas';
 
   @override
-  String get notificationsTtsModeCurrentChannelDescription => 'Įgarsina tik kanalą, kurį šiuo metu žiūrite. Įgarsinimas seka jus tarp kanalų.';
+  String get notificationsTtsModeCurrentChannelDescription =>
+      'Įgarsina tik kanalą, kurį šiuo metu žiūrite. Įgarsinimas seka jus tarp kanalų.';
 
   @override
   String get notificationsTtsModeNeverName => 'Niekada automatiškai';
 
   @override
-  String get notificationsTtsModeNeverDescription => 'Tylėti, nebent kas nors rankiniu būdu paleidžia /tts.';
+  String get notificationsTtsModeNeverDescription =>
+      'Tylėti, nebent kas nors rankiniu būdu paleidžia /tts.';
 
   @override
   String get notificationsTtsModeAriaLabel => 'Skaityti visas žinutes balsu';
@@ -11137,22 +12142,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsMasterVolumeLabel => 'Pagrindinis garsumas';
 
   @override
-  String get notificationsMasterVolumeDescription => 'Nustato visų garso efektų lygį. Atskirų garsų nustatymai šio nepaiso.';
+  String get notificationsMasterVolumeDescription =>
+      'Nustato visų garso efektų lygį. Atskirų garsų nustatymai šio nepaiso.';
 
   @override
   String get notificationsResetToDefaultVolume => 'Atkurti numatytąjį garsumą';
 
   @override
-  String get notificationsDisableAllSoundsLabel => 'Išjungti visus pranešimų garsus';
+  String get notificationsDisableAllSoundsLabel =>
+      'Išjungti visus pranešimų garsus';
 
   @override
-  String get notificationsDisableAllSoundsDescription => 'Jūsų esami pranešimų garso nustatymai bus išsaugoti.';
+  String get notificationsDisableAllSoundsDescription =>
+      'Jūsų esami pranešimų garso nustatymai bus išsaugoti.';
 
   @override
   String get notificationsSoundCooldownLabel => 'Quiet follow-up messages';
 
   @override
-  String get notificationsSoundCooldownDescription => 'Only the first message in a conversation plays a sound. Messages that follow soon after arrive silently until you open it. While the app is open, messages that mention you always play a sound.';
+  String get notificationsSoundCooldownDescription =>
+      'Only the first message in a conversation plays a sound. Messages that follow soon after arrive silently until you open it. While the app is open, messages that mention you always play a sound.';
 
   @override
   String get notificationsSoundCooldownDurationLabel => 'Stay quiet for';
@@ -11170,7 +12179,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsPerSoundVolumeTitle => 'Garsumo lygis';
 
   @override
-  String get notificationsPerSoundVolumeDescription => 'Nustatykite pasirinktinius atskirų garsų lygius. Garsams be individualių nustatymų bus taikomas pagrindinis garso lygis.';
+  String get notificationsPerSoundVolumeDescription =>
+      'Nustatykite pasirinktinius atskirų garsų lygius. Garsams be individualių nustatymų bus taikomas pagrindinis garso lygis.';
 
   @override
   String notificationsPerSoundVolumeOverrideDescription(int overrideCount) {
@@ -11204,10 +12214,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsSoundMessage => 'Bendruomenės žinučių pranešimai';
 
   @override
-  String get notificationsSoundDirectMessage => 'Tiesioginių žinučių pranešimai';
+  String get notificationsSoundDirectMessage =>
+      'Tiesioginių žinučių pranešimai';
 
   @override
-  String get notificationsSoundSameChannelMessage => 'Dabartinio kanalo žinučių pranešimai';
+  String get notificationsSoundSameChannelMessage =>
+      'Dabartinio kanalo žinučių pranešimai';
 
   @override
   String get notificationsSoundMute => 'Mikrofono nutildymas';
@@ -11231,7 +12243,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsSoundUserMove => 'Vartotojas perkėlė kanalą';
 
   @override
-  String get notificationsSoundViewerJoin => 'Žiūrintysis prisijungia prie srauto';
+  String get notificationsSoundViewerJoin =>
+      'Žiūrintysis prisijungia prie srauto';
 
   @override
   String get notificationsSoundViewerLeave => 'Žiūrintysis palieka srautą';
@@ -11255,19 +12268,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsSoundScreenShareStop => 'Ekrano bendrinimo pabaiga';
 
   @override
-  String get notificationsAfkTimeoutSyncFailed => 'Nepavyko atnaujinti tiesioginių pranešimų laiko limito. Pabandykite dar kartą.';
+  String get notificationsAfkTimeoutSyncFailed =>
+      'Nepavyko atnaujinti tiesioginių pranešimų laiko limito. Pabandykite dar kartą.';
 
   @override
-  String get notificationsMentionPreferenceSyncFailed => 'Nepavyko atnaujinti minimų nuostatų. Pabandykite dar kartą.';
+  String get notificationsMentionPreferenceSyncFailed =>
+      'Nepavyko atnaujinti minimų nuostatų. Pabandykite dar kartą.';
 
   @override
   String get notificationsPermissionDeniedTitle => 'Pranešimai užblokuoti';
 
   @override
-  String get notificationsEnableNotificationsPermissionDenied => 'Nepavyko įjungti pranešimų. Norėdami tęsti, leiskite pranešimų leidimus.';
+  String get notificationsEnableNotificationsPermissionDenied =>
+      'Nepavyko įjungti pranešimų. Norėdami tęsti, leiskite pranešimų leidimus.';
 
   @override
-  String get notificationsPushDeliveryProviderLabel => 'Tiesioginių pranešimų teikėjas';
+  String get notificationsPushDeliveryProviderLabel =>
+      'Tiesioginių pranešimų teikėjas';
 
   @override
   String get notificationsPushDeliveryDistributorLabel => 'Platintojas';
@@ -11276,10 +12293,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsPushDeliveryDistributorNone => 'Nepasirinkta';
 
   @override
-  String get notificationsPushDeliveryDistributorSheetTitle => 'Pasirinkite platintoją';
+  String get notificationsPushDeliveryDistributorSheetTitle =>
+      'Pasirinkite platintoją';
 
   @override
-  String get notificationsPushDeliveryDistributorPickAccessibility => 'Keisti tiesioginių pranešimų platintoją';
+  String get notificationsPushDeliveryDistributorPickAccessibility =>
+      'Keisti tiesioginių pranešimų platintoją';
 
   @override
   String get notificationsPushDeliveryGatewayLabel => 'Šliuzas';
@@ -11291,7 +12310,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsPushDeliveryBackgroundRestricted => 'Restricted';
 
   @override
-  String get notificationsPushDeliveryBackgroundAllowAccessibility => 'Background delivery restricted. Allow Larixy to run in the background so notifications arrive on time';
+  String get notificationsPushDeliveryBackgroundAllowAccessibility =>
+      'Background delivery restricted. Allow Larixy to run in the background so notifications arrive on time';
 
   @override
   String get notificationsPushDeliveryRelayLabel => 'Larixy Push perdavimas';
@@ -11306,7 +12326,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsPushDeliveryRelayNotUsed => 'Nenaudojamas';
 
   @override
-  String get notificationsPushRelaySectionTitle => 'Tiesioginių pranešimų perdavimas';
+  String get notificationsPushRelaySectionTitle =>
+      'Tiesioginių pranešimų perdavimas';
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
@@ -11314,10 +12335,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get notificationsPushRelayConsentLabel => 'Naudoti Larixy pranešimų perdavimą';
+  String get notificationsPushRelayConsentLabel =>
+      'Naudoti Larixy pranešimų perdavimą';
 
   @override
-  String get notificationsPushRelayConsentDescription => 'Išjungus tai, šio įrenginio pranešimų registracija pašalinama ir įrenginys nebegauna tiesioginių pranešimų.';
+  String get notificationsPushRelayConsentDescription =>
+      'Išjungus tai, šio įrenginio pranešimų registracija pašalinama ir įrenginys nebegauna tiesioginių pranešimų.';
 
   @override
   String get pushRelayConsentTitle => 'Tiesioginių pranešimų perdavimas';
@@ -11331,10 +12354,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get pushRelayConsentNoticePrefix => 'Sutik su ';
 
   @override
-  String get pushRelayConsentNoticeLink => 'pranešimų perdavimo privatumo pranešimu';
+  String get pushRelayConsentNoticeLink =>
+      'pranešimų perdavimo privatumo pranešimu';
 
   @override
-  String get pushRelayConsentNoticeSuffix => ', kad įjungtum tiesioginius pranešimus šiame įrenginyje. Sutikti reikia tik kartą kiekviename įrenginyje.';
+  String get pushRelayConsentNoticeSuffix =>
+      ', kad įjungtum tiesioginius pranešimus šiame įrenginyje. Sutikti reikia tik kartą kiekviename įrenginyje.';
 
   @override
   String get pushRelayConsentAgree => 'Sutinku ir tęsti';
@@ -11357,16 +12382,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get languageAndTimeLanguageSectionTitle => 'Sąsajos kalba';
 
   @override
-  String get languageAndTimeLanguageSectionDescription => 'Pasirinkite kalbą, naudojamą visoje programėlėje';
+  String get languageAndTimeLanguageSectionDescription =>
+      'Pasirinkite kalbą, naudojamą visoje programėlėje';
 
   @override
   String get languageAndTimeTimeFormatSectionTitle => 'Laiko formatas';
 
   @override
-  String get languageAndTimeTimeFormatSectionDescription => 'Pasirinkite, kaip laikas rodomas programėlėje';
+  String get languageAndTimeTimeFormatSectionDescription =>
+      'Pasirinkite, kaip laikas rodomas programėlėje';
 
   @override
-  String get languageAndTimeTimeFormatSelectionLabel => 'Laiko formato pasirinkimas';
+  String get languageAndTimeTimeFormatSelectionLabel =>
+      'Laiko formato pasirinkimas';
 
   @override
   String get languageAndTimeTimeFormatAuto => 'Automatinis';
@@ -11388,10 +12416,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get languageAndTimeUseSystemLocaleForTimeFormat => 'Naudoti sistemos lokalę laiko formatui';
+  String get languageAndTimeUseSystemLocaleForTimeFormat =>
+      'Naudoti sistemos lokalę laiko formatui';
 
   @override
-  String get languageAndTimeTimeFormatSyncFailed => 'Nepavyko atnaujinti laiko formato';
+  String get languageAndTimeTimeFormatSyncFailed =>
+      'Nepavyko atnaujinti laiko formato';
 
   @override
   String get userSettingsNavDefaultApps => 'Numatytosios programos';
@@ -11400,10 +12430,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get defaultAppsWebBrowserSectionTitle => 'Naršyklė';
 
   @override
-  String get defaultAppsWebBrowserSectionDescription => 'Pasirinkite, kuris naršyklė atsidarys palietus nuorodą.';
+  String get defaultAppsWebBrowserSectionDescription =>
+      'Pasirinkite, kuris naršyklė atsidarys palietus nuorodą.';
 
   @override
-  String get defaultAppsWebBrowserNativeAppNote => 'Jei svetainei yra įdiegta programa, nuorodos pirmiausia atsidarys toje programoje.';
+  String get defaultAppsWebBrowserNativeAppNote =>
+      'Jei svetainei yra įdiegta programa, nuorodos pirmiausia atsidarys toje programoje.';
 
   @override
   String get defaultAppsWebBrowserInApp => 'Naršyklė programoje';
@@ -11418,16 +12450,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appIconSectionTitle => 'Programėlės piktograma';
 
   @override
-  String get appIconSectionDescription => 'Pasirinkite, kuri piktograma bus rodoma pagrindiniame ekrane.';
+  String get appIconSectionDescription =>
+      'Pasirinkite, kuri piktograma bus rodoma pagrindiniame ekrane.';
 
   @override
-  String get appIconSectionDescriptionAndroid => 'Pasirinkite, kuri piktograma rodoma pagrindiniame ekrane. Pakeitus piktogramą, programėlė paleidžiama iš naujo.';
+  String get appIconSectionDescriptionAndroid =>
+      'Pasirinkite, kuri piktograma rodoma pagrindiniame ekrane. Pakeitus piktogramą, programėlė paleidžiama iš naujo.';
 
   @override
   String get appIconAndroidChangeTitle => 'Keisti programėlės piktogramą?';
 
   @override
-  String get appIconAndroidChangeDescription => 'Larixy bus paleista iš naujo, kad būtų pritaikyta nauja pagrindinio ekrano piktograma.';
+  String get appIconAndroidChangeDescription =>
+      'Larixy bus paleista iš naujo, kad būtų pritaikyta nauja pagrindinio ekrano piktograma.';
 
   @override
   String get appIconAndroidChangeConfirm => 'Keisti piktogramą';
@@ -11460,7 +12495,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appIconOptionGreyscaleBrutalist => 'Pilkų atspalvių brutalistinė';
 
   @override
-  String get appIconUnsupported => 'Programėlės piktogramos keitimas šiame įrenginyje negalimas.';
+  String get appIconUnsupported =>
+      'Programėlės piktogramos keitimas šiame įrenginyje negalimas.';
 
   @override
   String get userSettingsNavAdvanced => 'Išplėstiniai';
@@ -11469,22 +12505,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedPerformanceReportingTitle => 'Našumo ataskaitos';
 
   @override
-  String get advancedCrashReportingSectionDescription => 'Padėkite Larixy taisyti šios programėlės klaidas bendrindami gedimų ir našumo duomenis. Pagal numatytuosius nustatymus tai išjungta.';
+  String get advancedCrashReportingSectionDescription =>
+      'Padėkite Larixy taisyti šios programėlės klaidas bendrindami gedimų ir našumo duomenis. Pagal numatytuosius nustatymus tai išjungta.';
 
   @override
-  String get advancedPerformanceReportingLabel => 'Siųsti ataskaitas apie gedimus ir našumą';
+  String get advancedPerformanceReportingLabel =>
+      'Siųsti ataskaitas apie gedimus ir našumą';
 
   @override
-  String get advancedCrashReportingDescription => 'Ataskaitos siunčiamos į Larixy klaidų sekimo sistemą, net jei esate prisijungę prie kito egzemplioriaus. Jos susietos su atsitiktiniu šio įdiegimo ID, ir jose nėra jūsų paskyros ID, egzempliorių pavadinimų ar žinučių turinio.';
+  String get advancedCrashReportingDescription =>
+      'Ataskaitos siunčiamos į Larixy klaidų sekimo sistemą, net jei esate prisijungę prie kito egzemplioriaus. Jos susietos su atsitiktiniu šio įdiegimo ID, ir jose nėra jūsų paskyros ID, egzempliorių pavadinimų ar žinučių turinio.';
 
   @override
   String get observabilityReportingConsentTitle => 'Padėkite taisyti gedimus';
 
   @override
-  String get observabilityReportingConsentSubtitle => 'Larixy netikėtai užsidarė. Išsiuntę gedimo ataskaitą padėsite mums greičiau rasti ir ištaisyti problemą.';
+  String get observabilityReportingConsentSubtitle =>
+      'Larixy netikėtai užsidarė. Išsiuntę gedimo ataskaitą padėsite mums greičiau rasti ir ištaisyti problemą.';
 
   @override
-  String get observabilityReportingConsentBody => 'Ataskaitose yra gedimų žurnalai, klaidos, našumo duomenys, tinklo užklausų trukmės ir ekranai bei bakstelėjimai, po kurių kilo problema. Jie susiejami su atsitiktiniu šio įdiegimo ID. Ataskaitose niekada nebūna žinučių turinio, ir jos siunčiamos tik į paties Larixy klaidų sekimo sistemą. Tai galite bet kada išjungti.';
+  String get observabilityReportingConsentBody =>
+      'Ataskaitose yra gedimų žurnalai, klaidos, našumo duomenys, tinklo užklausų trukmės ir ekranai bei bakstelėjimai, po kurių kilo problema. Jie susiejami su atsitiktiniu šio įdiegimo ID. Ataskaitose niekada nebūna žinučių turinio, ir jos siunčiamos tik į paties Larixy klaidų sekimo sistemą. Tai galite bet kada išjungti.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {
@@ -11510,7 +12551,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingsCategoryAppearance => 'Išvaizda';
 
   @override
-  String get advancedSettingsCategoryAccessibility => 'Pritaikymas neįgaliesiems';
+  String get advancedSettingsCategoryAccessibility =>
+      'Pritaikymas neįgaliesiems';
 
   @override
   String get advancedSettingsCategoryChat => 'Pokalbis';
@@ -11525,196 +12567,248 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingsCategoryDeveloper => 'Kūrėjas';
 
   @override
-  String get advancedSettingEnableTextSelectionLabel => 'Įjungti teksto žymėjimą';
+  String get advancedSettingEnableTextSelectionLabel =>
+      'Įjungti teksto žymėjimą';
 
   @override
-  String get advancedSettingEnableTextSelectionDescription => 'Leisti pasirinkti tekstą programoje';
+  String get advancedSettingEnableTextSelectionDescription =>
+      'Leisti pasirinkti tekstą programoje';
 
   @override
-  String get advancedSettingVideoSeekThumbnailsLabel => 'Įjungti vaizdo įrašų peržiūros miniatiūras';
+  String get advancedSettingVideoSeekThumbnailsLabel =>
+      'Įjungti vaizdo įrašų peržiūros miniatiūras';
 
   @override
-  String get advancedSettingVideoSeekThumbnailsDescription => 'Miniatiūra arba tiesioginis kadras slenkant vaizdo įrašą';
+  String get advancedSettingVideoSeekThumbnailsDescription =>
+      'Miniatiūra arba tiesioginis kadras slenkant vaizdo įrašą';
 
   @override
   String get advancedSettingHapticFeedbackLabel => 'Haptinis grįžtamasis ryšys';
 
   @override
-  String get advancedSettingHapticFeedbackDescription => 'Vibracijos grįžtamasis ryšys palietus ir atliekant veiksmus. Nesinchronizuojama tarp įrenginių.';
+  String get advancedSettingHapticFeedbackDescription =>
+      'Vibracijos grįžtamasis ryšys palietus ir atliekant veiksmus. Nesinchronizuojama tarp įrenginių.';
 
   @override
   String get advancedSettingShowNekoLabel => 'Rodyti Neko';
 
   @override
-  String get advancedSettingShowNekoDescription => 'Neko katė, kuri vejasi jūsų žymeklį';
+  String get advancedSettingShowNekoDescription =>
+      'Neko katė, kuri vejasi jūsų žymeklį';
 
   @override
-  String get advancedSettingShowNekoDescriptionTouch => 'Rodyti Neko jūsų pokalbio įvestyje';
+  String get advancedSettingShowNekoDescriptionTouch =>
+      'Rodyti Neko jūsų pokalbio įvestyje';
 
   @override
-  String get advancedSettingMobileSplashZoomAnimationLabel => 'Animacijos mastelio keitimas';
+  String get advancedSettingMobileSplashZoomAnimationLabel =>
+      'Animacijos mastelio keitimas';
 
   @override
-  String get advancedSettingMobileSplashZoomAnimationDescription => 'Sumažinti logotipą, išeinant iš paleidimo ekrano';
+  String get advancedSettingMobileSplashZoomAnimationDescription =>
+      'Sumažinti logotipą, išeinant iš paleidimo ekrano';
 
   @override
   String get advancedSettingSplashQuotesLabel => 'Citatos pradžios ekrane';
 
   @override
-  String get advancedSettingSplashQuotesDescription => 'Rodyti atsitiktinę citatą pradžios ekrane. Nesinchronizuojama tarp įrenginių.';
+  String get advancedSettingSplashQuotesDescription =>
+      'Rodyti atsitiktinę citatą pradžios ekrane. Nesinchronizuojama tarp įrenginių.';
 
   @override
   String get advancedSettingKeyboardHintsLabel => 'Klaviatūros patarimai';
 
   @override
-  String get advancedSettingKeyboardHintsDescription => 'Sparčiųjų klavišų užuominos patarimuose';
+  String get advancedSettingKeyboardHintsDescription =>
+      'Sparčiųjų klavišų užuominos patarimuose';
 
   @override
   String get advancedSettingEnableFavoritesLabel => 'Įjungti mėgstamiausius';
 
   @override
-  String get advancedSettingEnableFavoritesDescription => 'Rodyti mėgstamiausius elementus visoje programoje';
+  String get advancedSettingEnableFavoritesDescription =>
+      'Rodyti mėgstamiausius elementus visoje programoje';
 
   @override
-  String get advancedSettingVoiceChannelJoinBehaviorLabel => 'Prisijungimo prie balso kanalo veiksena';
+  String get advancedSettingVoiceChannelJoinBehaviorLabel =>
+      'Prisijungimo prie balso kanalo veiksena';
 
   @override
-  String get advancedSettingVoiceChannelJoinBehaviorDescription => 'Patvirtinimas arba dvigubas spustelėjimas prisijungiant prie bendruomenės balso kanalų';
+  String get advancedSettingVoiceChannelJoinBehaviorDescription =>
+      'Patvirtinimas arba dvigubas spustelėjimas prisijungiant prie bendruomenės balso kanalų';
 
   @override
-  String get advancedSettingRequireDoubleClickJoinLabel => 'Reikalauti dukart spustelėti norint prisijungti prie balso kanalų';
+  String get advancedSettingRequireDoubleClickJoinLabel =>
+      'Reikalauti dukart spustelėti norint prisijungti prie balso kanalų';
 
   @override
-  String get advancedSettingConfirmBeforeJoiningVoiceLabel => 'Patvirtinti prieš prisijungiant prie balso kanalų';
+  String get advancedSettingConfirmBeforeJoiningVoiceLabel =>
+      'Patvirtinti prieš prisijungiant prie balso kanalų';
 
   @override
-  String get advancedSettingAutoSendGifsLabel => 'Automatiškai siųsti pasirinktus GIF';
+  String get advancedSettingAutoSendGifsLabel =>
+      'Automatiškai siųsti pasirinktus GIF';
 
   @override
-  String get advancedSettingAutoSendGifsDescription => 'Automatiškai siųsti GIF iš parinkiklio be patvirtinimo';
+  String get advancedSettingAutoSendGifsDescription =>
+      'Automatiškai siųsti GIF iš parinkiklio be patvirtinimo';
 
   @override
-  String get advancedSettingSaveGifFavoritesLabel => 'Įrašyti mėgstamiausius GIF kaip išsaugotą mediją';
+  String get advancedSettingSaveGifFavoritesLabel =>
+      'Įrašyti mėgstamiausius GIF kaip išsaugotą mediją';
 
   @override
-  String get advancedSettingSaveGifFavoritesDescription => 'Pasirinkite, kaip saugomi žvaigždute pažymėti mėgstamiausi GIF';
+  String get advancedSettingSaveGifFavoritesDescription =>
+      'Pasirinkite, kaip saugomi žvaigždute pažymėti mėgstamiausi GIF';
 
   @override
   String get advancedSettingMediaButtonsLabel => 'Medijos mygtukai';
 
   @override
-  String get advancedSettingMediaButtonsDescription => 'Tinkinti, kurie mygtukai ir indikatoriai rodomi medijos prieduose ir įterptuosiuose elementuose';
+  String get advancedSettingMediaButtonsDescription =>
+      'Tinkinti, kurie mygtukai ir indikatoriai rodomi medijos prieduose ir įterptuosiuose elementuose';
 
   @override
-  String get advancedSettingPreuploadAttachmentsLabel => 'Įkelti priedus prieš siunčiant';
+  String get advancedSettingPreuploadAttachmentsLabel =>
+      'Įkelti priedus prieš siunčiant';
 
   @override
-  String get advancedSettingPreuploadAttachmentsDescription => 'Priedai įkeliami iš karto, kai tik pridedami į žinutės lauką';
+  String get advancedSettingPreuploadAttachmentsDescription =>
+      'Priedai įkeliami iš karto, kai tik pridedami į žinutės lauką';
 
   @override
-  String get advancedSettingStripTrackingLabel => 'Pašalinti sekimo parametrus iš URL';
+  String get advancedSettingStripTrackingLabel =>
+      'Pašalinti sekimo parametrus iš URL';
 
   @override
-  String get advancedSettingStripTrackingDescription => 'Automatiškai pašalinti sekimo parametrus iš URL nuorodų siunčiamose žinutėse';
+  String get advancedSettingStripTrackingDescription =>
+      'Automatiškai pašalinti sekimo parametrus iš URL nuorodų siunčiamose žinutėse';
 
   @override
-  String get advancedSettingTrustAllLinksLabel => 'Pasitikėti visomis išorinėmis nuorodomis';
+  String get advancedSettingTrustAllLinksLabel =>
+      'Pasitikėti visomis išorinėmis nuorodomis';
 
   @override
   String get advancedSettingSearchEnginesLabel => 'Paieškos sistemos';
 
   @override
-  String get advancedSettingSearchEnginesDescription => 'Konfigūruoti paieškos sistemas, naudojamas pasirinktam tekstui';
+  String get advancedSettingSearchEnginesDescription =>
+      'Konfigūruoti paieškos sistemas, naudojamas pasirinktam tekstui';
 
   @override
   String get advancedSettingTranslatorsLabel => 'Vertėjai';
 
   @override
-  String get advancedSettingTranslatorsDescription => 'Konfigūruoti vertimo paslaugas, naudojamas pasirinktam tekstui';
+  String get advancedSettingTranslatorsDescription =>
+      'Konfigūruoti vertimo paslaugas, naudojamas pasirinktam tekstui';
 
   @override
-  String get advancedSettingReverseImageSearchLabel => 'Atvirkštinė vaizdų paieška';
+  String get advancedSettingReverseImageSearchLabel =>
+      'Atvirkštinė vaizdų paieška';
 
   @override
-  String get advancedSettingReverseImageSearchDescription => 'Atvirkštinės vaizdų paieškos teikėjai';
+  String get advancedSettingReverseImageSearchDescription =>
+      'Atvirkštinės vaizdų paieškos teikėjai';
 
   @override
   String get advancedSettingMessageActionBarLabel => 'Žinutės veiksmų juosta';
 
   @override
-  String get advancedSettingMessageActionBarDescription => 'Tinkinti veiksmų juostą, kuri rodoma užvedus pelę ant žinučių';
+  String get advancedSettingMessageActionBarDescription =>
+      'Tinkinti veiksmų juostą, kuri rodoma užvedus pelę ant žinučių';
 
   @override
-  String get advancedSettingExpressionAutocompleteLabel => 'Išraiškų automatinis pildymas';
+  String get advancedSettingExpressionAutocompleteLabel =>
+      'Išraiškų automatinis pildymas';
 
   @override
-  String get advancedSettingExpressionAutocompleteDescription => 'Pasirinkite, kas rodoma įvedant dvitaškį žinutės įvesties lauke';
+  String get advancedSettingExpressionAutocompleteDescription =>
+      'Pasirinkite, kas rodoma įvedant dvitaškį žinutės įvesties lauke';
 
   @override
   String get advancedSettingInputButtonsLabel => 'Žinutės įvesties mygtukai';
 
   @override
-  String get advancedSettingInputButtonsDescription => 'Pasirinkite, kurie mygtukai rodomi žinutės įvesties lauke';
+  String get advancedSettingInputButtonsDescription =>
+      'Pasirinkite, kurie mygtukai rodomi žinutės įvesties lauke';
 
   @override
-  String get advancedSettingScrollToBottomOnSendLabel => 'Slinkti į apačią išsiunčiant žinutę';
+  String get advancedSettingScrollToBottomOnSendLabel =>
+      'Slinkti į apačią išsiunčiant žinutę';
 
   @override
-  String get advancedSettingScrollToBottomOnSendDescription => 'Pasirinkite, kaip pokalbis slenka išsiuntus žinutę';
+  String get advancedSettingScrollToBottomOnSendDescription =>
+      'Pasirinkite, kaip pokalbis slenka išsiuntus žinutę';
 
   @override
-  String get advancedSettingSkipMarkAllAsReadLabel => 'Praleisti patvirtinimą „Pažymėti visus kaip perskaitytus“';
+  String get advancedSettingSkipMarkAllAsReadLabel =>
+      'Praleisti patvirtinimą „Pažymėti visus kaip perskaitytus“';
 
   @override
-  String get advancedSettingSkipMarkAllAsReadDescription => 'Pažymėti visus neskaitytus gautųjų kanalus kaip perskaitytus iškart, neklausiant patvirtinimo';
+  String get advancedSettingSkipMarkAllAsReadDescription =>
+      'Pažymėti visus neskaitytus gautųjų kanalus kaip perskaitytus iškart, neklausiant patvirtinimo';
 
   @override
-  String get advancedSettingHideMutedChannelsLabel => 'Slėpti nutildytus kanalus pagal numatytuosius nustatymus';
+  String get advancedSettingHideMutedChannelsLabel =>
+      'Slėpti nutildytus kanalus pagal numatytuosius nustatymus';
 
   @override
-  String get advancedSettingHideMutedChannelsDescription => 'Slėpti nutildytus kanalus bendruomenių šoninėse juostose';
+  String get advancedSettingHideMutedChannelsDescription =>
+      'Slėpti nutildytus kanalus bendruomenių šoninėse juostose';
 
   @override
   String get advancedSettingShowGifIndicatorLabel => 'Rodyti GIF indikatorių';
 
   @override
-  String get advancedSettingShowAttachmentExpiryLabel => 'Rodyti priedo galiojimo pabaigos indikatorių';
+  String get advancedSettingShowAttachmentExpiryLabel =>
+      'Rodyti priedo galiojimo pabaigos indikatorių';
 
   @override
   String get advancedSettingShowMediaDeleteLabel => 'Rodyti ištrynimo mygtuką';
 
   @override
-  String get advancedSettingShowMediaDownloadLabel => 'Rodyti atsisiuntimo mygtuką';
+  String get advancedSettingShowMediaDownloadLabel =>
+      'Rodyti atsisiuntimo mygtuką';
 
   @override
-  String get advancedSettingShowMediaFavoriteLabel => 'Rodyti mėgstamiausių mygtuką';
+  String get advancedSettingShowMediaFavoriteLabel =>
+      'Rodyti mėgstamiausių mygtuką';
 
   @override
-  String get advancedSettingShowSuppressEmbedsLabel => 'Rodyti mygtuką „Slėpti įterptąjį turinį“';
+  String get advancedSettingShowSuppressEmbedsLabel =>
+      'Rodyti mygtuką „Slėpti įterptąjį turinį“';
 
   @override
-  String get advancedSettingShowMessageActionBarLabel => 'Rodyti pranešimo veiksmų juostą';
+  String get advancedSettingShowMessageActionBarLabel =>
+      'Rodyti pranešimo veiksmų juostą';
 
   @override
-  String get advancedSettingShowOnlyMoreButtonLabel => 'Rodyti tik mygtuką \"Daugiau\"';
+  String get advancedSettingShowOnlyMoreButtonLabel =>
+      'Rodyti tik mygtuką \"Daugiau\"';
 
   @override
-  String get advancedSettingShowQuickReactionsLabel => 'Rodyti greitas reakcijas';
+  String get advancedSettingShowQuickReactionsLabel =>
+      'Rodyti greitas reakcijas';
 
   @override
-  String get advancedSettingEnableShiftToExpandLabel => 'Įjungti išplėtimą laikant „Shift“';
+  String get advancedSettingEnableShiftToExpandLabel =>
+      'Įjungti išplėtimą laikant „Shift“';
 
   @override
-  String get advancedSettingShowDefaultEmojisAutocompleteLabel => 'Rodyti numatytuosius jaustukus išraiškų automatiniame pildyme';
+  String get advancedSettingShowDefaultEmojisAutocompleteLabel =>
+      'Rodyti numatytuosius jaustukus išraiškų automatiniame pildyme';
 
   @override
-  String get advancedSettingShowCustomEmojisAutocompleteLabel => 'Rodyti pasirinktinius jaustukus išraiškų automatiniame pildyme';
+  String get advancedSettingShowCustomEmojisAutocompleteLabel =>
+      'Rodyti pasirinktinius jaustukus išraiškų automatiniame pildyme';
 
   @override
-  String get advancedSettingShowStickersAutocompleteLabel => 'Rodyti lipdukus išraiškų automatiniame pildyme';
+  String get advancedSettingShowStickersAutocompleteLabel =>
+      'Rodyti lipdukus išraiškų automatiniame pildyme';
 
   @override
-  String get advancedSettingShowSavedMediaAutocompleteLabel => 'Rodyti išsaugotą mediją išraiškų automatiniame pildyme';
+  String get advancedSettingShowSavedMediaAutocompleteLabel =>
+      'Rodyti išsaugotą mediją išraiškų automatiniame pildyme';
 
   @override
   String get advancedSettingShowGifsButtonLabel => 'Rodyti GIF mygtuką';
@@ -11732,31 +12826,40 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingShowSendButtonLabel => 'Rodyti siuntimo mygtuką';
 
   @override
-  String get advancedSettingNewDeviceAlertsLabel => 'Rodyti naujų įrenginių įspėjimus';
+  String get advancedSettingNewDeviceAlertsLabel =>
+      'Rodyti naujų įrenginių įspėjimus';
 
   @override
-  String get advancedSettingNewDeviceAlertsDescription => 'Klausti prijungus naują garso įrenginį';
+  String get advancedSettingNewDeviceAlertsDescription =>
+      'Klausti prijungus naują garso įrenginį';
 
   @override
-  String get advancedSettingConnectionVolumeControlsLabel => 'Ryšio garsumo valdikliai';
+  String get advancedSettingConnectionVolumeControlsLabel =>
+      'Ryšio garsumo valdikliai';
 
   @override
-  String get advancedSettingConnectionVolumeControlsDescription => 'Rodyti atskirų įrenginių dalyvių garsumo slankiklius balso meniu';
+  String get advancedSettingConnectionVolumeControlsDescription =>
+      'Rodyti atskirų įrenginių dalyvių garsumo slankiklius balso meniu';
 
   @override
-  String get advancedSettingScreenSharePreviewBehaviorLabel => 'Ekrano bendrinimo peržiūros elgsena';
+  String get advancedSettingScreenSharePreviewBehaviorLabel =>
+      'Ekrano bendrinimo peržiūros elgsena';
 
   @override
-  String get advancedSettingScreenSharePreviewBehaviorDescription => 'Peržiūros, iššokančio lango ir srauto miniatiūrų veikimas';
+  String get advancedSettingScreenSharePreviewBehaviorDescription =>
+      'Peržiūros, iššokančio lango ir srauto miniatiūrų veikimas';
 
   @override
-  String get advancedSettingScreenShareCodecLabel => 'Ekrano bendrinimo kodekas';
+  String get advancedSettingScreenShareCodecLabel =>
+      'Ekrano bendrinimo kodekas';
 
   @override
-  String get advancedSettingScreenShareCodecDescription => 'Vaizdo kodekas ekrano bendrinimui';
+  String get advancedSettingScreenShareCodecDescription =>
+      'Vaizdo kodekas ekrano bendrinimui';
 
   @override
-  String get advancedSettingScreenShareCodecAuto => 'Automatinis (rekomenduojama)';
+  String get advancedSettingScreenShareCodecAuto =>
+      'Automatinis (rekomenduojama)';
 
   @override
   String get advancedSettingScreenShareCodecAv1 => 'AV1';
@@ -11774,10 +12877,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingScreenShareCodecVp8 => 'VP8';
 
   @override
-  String get advancedSettingPauseScreenSharePreviewLabel => 'Pristabdyti ekrano bendrinimo peržiūrą fone';
+  String get advancedSettingPauseScreenSharePreviewLabel =>
+      'Pristabdyti ekrano bendrinimo peržiūrą fone';
 
   @override
-  String get advancedSettingHideStreamPreviewLabel => 'Slėpti mano srauto peržiūros miniatiūrą';
+  String get advancedSettingHideStreamPreviewLabel =>
+      'Slėpti mano srauto peržiūros miniatiūrą';
 
   @override
   String get advancedSettingDeveloperModeLabel => 'Įjungti kūrėjo režimą';
@@ -11786,19 +12891,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingDeveloperModeDescription => 'Įjungti kūrėjo režimą';
 
   @override
-  String get advancedSettingDefaultSearchEngineLabel => 'Numatytoji paieškos sistema';
+  String get advancedSettingDefaultSearchEngineLabel =>
+      'Numatytoji paieškos sistema';
 
   @override
-  String get advancedSettingDefaultSearchEngineDescription => 'Pasirinkite, kuri paieškos sistema bus naudojama pagal numatytuosius nustatymus ieškant pasirinkto teksto.';
+  String get advancedSettingDefaultSearchEngineDescription =>
+      'Pasirinkite, kuri paieškos sistema bus naudojama pagal numatytuosius nustatymus ieškant pasirinkto teksto.';
 
   @override
-  String get advancedSettingBuiltInSearchEnginesLabel => 'Integruotos paieškos sistemos';
+  String get advancedSettingBuiltInSearchEnginesLabel =>
+      'Integruotos paieškos sistemos';
 
   @override
-  String get advancedSettingBuiltInSearchEnginesDescription => 'Įjunkite arba išjunkite integruotas paieškos sistemas. Įjungtos sistemos rodomos žinutės kontekstiniame meniu, kai pažymimas tekstas.';
+  String get advancedSettingBuiltInSearchEnginesDescription =>
+      'Įjunkite arba išjunkite integruotas paieškos sistemas. Įjungtos sistemos rodomos žinutės kontekstiniame meniu, kai pažymimas tekstas.';
 
   @override
-  String get advancedSettingCustomSearchEnginesLabel => 'Pasirinktinės paieškos sistemos';
+  String get advancedSettingCustomSearchEnginesLabel =>
+      'Pasirinktinės paieškos sistemos';
 
   @override
   String advancedSettingCustomSearchEnginesDescription(Object query) {
@@ -11809,22 +12919,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingAddSearchEngineLabel => 'Pridėti paieškos variklį';
 
   @override
-  String get advancedSettingEnableAtLeastOneSearchEngineLabel => 'Įjunkite bent vieną toliau nurodytą paieškos variklį.';
+  String get advancedSettingEnableAtLeastOneSearchEngineLabel =>
+      'Įjunkite bent vieną toliau nurodytą paieškos variklį.';
 
   @override
-  String get advancedSettingRemoveSearchEngineLabel => 'Pašalinti paieškos sistemą';
+  String get advancedSettingRemoveSearchEngineLabel =>
+      'Pašalinti paieškos sistemą';
 
   @override
   String get advancedSettingDefaultTranslatorLabel => 'Numatytasis vertėjas';
 
   @override
-  String get advancedSettingDefaultTranslatorDescription => 'Pasirinkite, kuris vertėjas bus naudojamas pagal numatytuosius nustatymus verčiant pasirinktą tekstą.';
+  String get advancedSettingDefaultTranslatorDescription =>
+      'Pasirinkite, kuris vertėjas bus naudojamas pagal numatytuosius nustatymus verčiant pasirinktą tekstą.';
 
   @override
   String get advancedSettingBuiltInTranslatorsLabel => 'Integruoti vertėjai';
 
   @override
-  String get advancedSettingBuiltInTranslatorsDescription => 'Įjunkite arba išjunkite integruotus vertėjus. Įjungti vertėjai rodomi žinutės kontekstiniame meniu, kai pažymimas tekstas.';
+  String get advancedSettingBuiltInTranslatorsDescription =>
+      'Įjunkite arba išjunkite integruotus vertėjus. Įjungti vertėjai rodomi žinutės kontekstiniame meniu, kai pažymimas tekstas.';
 
   @override
   String get advancedSettingCustomTranslatorsLabel => 'Pasirinktiniai vertėjai';
@@ -11838,25 +12952,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingAddTranslatorLabel => 'Pridėti vertėją';
 
   @override
-  String get advancedSettingEnableAtLeastOneTranslatorLabel => 'Įjunkite bent vieną toliau nurodytą vertėją.';
+  String get advancedSettingEnableAtLeastOneTranslatorLabel =>
+      'Įjunkite bent vieną toliau nurodytą vertėją.';
 
   @override
   String get advancedSettingRemoveTranslatorLabel => 'Pašalinti vertėją';
 
   @override
-  String get advancedSettingDefaultReverseImageSearchLabel => 'Numatytoji atvirkštinė vaizdų paieška';
+  String get advancedSettingDefaultReverseImageSearchLabel =>
+      'Numatytoji atvirkštinė vaizdų paieška';
 
   @override
-  String get advancedSettingDefaultReverseImageSearchDescription => 'Pasirinkite, kuri atvirkštinės vaizdų paieškos paslauga bus naudojama pagal numatytuosius nustatymus ieškant vaizdo.';
+  String get advancedSettingDefaultReverseImageSearchDescription =>
+      'Pasirinkite, kuri atvirkštinės vaizdų paieškos paslauga bus naudojama pagal numatytuosius nustatymus ieškant vaizdo.';
 
   @override
-  String get advancedSettingBuiltInReverseImageSearchLabel => 'Integruota atvirkštinė vaizdų paieška';
+  String get advancedSettingBuiltInReverseImageSearchLabel =>
+      'Integruota atvirkštinė vaizdų paieška';
 
   @override
-  String get advancedSettingBuiltInReverseImageSearchDescription => 'Įjunkite arba išjunkite integruotus atvirkštinės vaizdų paieškos teikėjus. Įjungti teikėjai rodomi vaizdų parinktyse.';
+  String get advancedSettingBuiltInReverseImageSearchDescription =>
+      'Įjunkite arba išjunkite integruotus atvirkštinės vaizdų paieškos teikėjus. Įjungti teikėjai rodomi vaizdų parinktyse.';
 
   @override
-  String get advancedSettingCustomReverseImageSearchLabel => 'Pasirinktinė atvirkštinė vaizdų paieška';
+  String get advancedSettingCustomReverseImageSearchLabel =>
+      'Pasirinktinė atvirkštinė vaizdų paieška';
 
   @override
   String advancedSettingCustomReverseImageSearchDescription(Object url) {
@@ -11864,7 +12984,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get advancedSettingAddReverseImageSearchLabel => 'Pridėti atvirkštinę vaizdų paiešką';
+  String get advancedSettingAddReverseImageSearchLabel =>
+      'Pridėti atvirkštinę vaizdų paiešką';
 
   @override
   String searchProviderSearchWith(String engine) {
@@ -11877,16 +12998,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get advancedSettingEnableAtLeastOneReverseImageSearchLabel => 'Įjunkite bent vieną toliau nurodytą atvirkštinės vaizdų paieškos teikėją.';
+  String get advancedSettingEnableAtLeastOneReverseImageSearchLabel =>
+      'Įjunkite bent vieną toliau nurodytą atvirkštinės vaizdų paieškos teikėją.';
 
   @override
-  String get advancedSettingRemoveReverseImageSearchLabel => 'Pašalinti atvirkštinę vaizdų paiešką';
+  String get advancedSettingRemoveReverseImageSearchLabel =>
+      'Pašalinti atvirkštinę vaizdų paiešką';
 
   @override
   String get advancedSettingAddSearchEngineTitle => 'Pridėti paieškos variklį';
 
   @override
-  String get advancedSettingEditSearchEngineTitle => 'Redaguoti paieškos variklį';
+  String get advancedSettingEditSearchEngineTitle =>
+      'Redaguoti paieškos variklį';
 
   @override
   String get advancedSettingAddTranslatorTitle => 'Pridėti vertimo teikėją';
@@ -11895,10 +13019,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingEditTranslatorTitle => 'Redaguoti vertimo teikėją';
 
   @override
-  String get advancedSettingAddReverseImageSearchTitle => 'Pridėti atvirkštinės vaizdų paieškos variklį';
+  String get advancedSettingAddReverseImageSearchTitle =>
+      'Pridėti atvirkštinės vaizdų paieškos variklį';
 
   @override
-  String get advancedSettingEditReverseImageSearchTitle => 'Redaguoti atvirkštinės vaizdų paieškos variklį';
+  String get advancedSettingEditReverseImageSearchTitle =>
+      'Redaguoti atvirkštinės vaizdų paieškos variklį';
 
   @override
   String get advancedSettingSearchProviderNameLabel => 'Pavadinimas';
@@ -11907,13 +13033,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingSearchProviderUrlLabel => 'URL šablonas';
 
   @override
-  String get advancedSettingSearchProviderNameTextPlaceholder => 'Mano paieškos sistema';
+  String get advancedSettingSearchProviderNameTextPlaceholder =>
+      'Mano paieškos sistema';
 
   @override
-  String get advancedSettingSearchProviderNameTranslatePlaceholder => 'Mano vertėjas';
+  String get advancedSettingSearchProviderNameTranslatePlaceholder =>
+      'Mano vertėjas';
 
   @override
-  String get advancedSettingSearchProviderNameImagePlaceholder => 'Mano atvirkštinė vaizdų paieška';
+  String get advancedSettingSearchProviderNameImagePlaceholder =>
+      'Mano atvirkštinė vaizdų paieška';
 
   @override
   String advancedSettingSearchProviderUrlTextHint(Object query) {
@@ -11931,10 +13060,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get advancedSettingSearchProviderNameRequired => 'Būtina nurodyti pavadinimą.';
+  String get advancedSettingSearchProviderNameRequired =>
+      'Būtina nurodyti pavadinimą.';
 
   @override
-  String get advancedSettingSearchProviderUrlRequired => 'Reikalingas URL šablonas.';
+  String get advancedSettingSearchProviderUrlRequired =>
+      'Reikalingas URL šablonas.';
 
   @override
   String advancedSettingSearchProviderUrlMustContainQuery(Object query) {
@@ -11947,7 +13078,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get advancedSettingSearchProviderUrlMustBeValid => 'URL šablonas turi būti galiojantis URL.';
+  String get advancedSettingSearchProviderUrlMustBeValid =>
+      'URL šablonas turi būti galiojantis URL.';
 
   @override
   String get advancedSettingAddSearchProviderAction => 'Pridėti';
@@ -11959,7 +13091,9 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get advancedSettingRemoveSearchProviderConfirmAction => 'Pašalinti';
 
   @override
-  String advancedSettingRemoveSearchProviderConfirmDescription(String engineName) {
+  String advancedSettingRemoveSearchProviderConfirmDescription(
+    String engineName,
+  ) {
     return 'Ar tikrai norite pašalinti $engineName?';
   }
 
@@ -11970,7 +13104,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userSettingsNavAppLogs => 'Programos žurnalai';
 
   @override
-  String get userSettingsNavFluxerAppPrivacyPolicy => 'Larixy programėlės privatumo politika';
+  String get userSettingsNavFluxerAppPrivacyPolicy =>
+      'Larixy programėlės privatumo politika';
 
   @override
   String get userSettingsTitle => 'Nustatymai';
@@ -12003,10 +13138,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userSettingsNavAppLicenses => 'Programos licencijos';
 
   @override
-  String get userSettingsAppLicensesDescription => 'Atidaromas atvirasis kodas, naudojamas šioje programoje. Ši programa sukurta naudojant Flutter.';
+  String get userSettingsAppLicensesDescription =>
+      'Atidaromas atvirasis kodas, naudojamas šioje programoje. Ši programa sukurta naudojant Flutter.';
 
   @override
-  String get userSettingsAppLicensesLoadError => 'Nepavyko įkelti programos licencijų.';
+  String get userSettingsAppLicensesLoadError =>
+      'Nepavyko įkelti programos licencijų.';
 
   @override
   String userSettingsAppLicensesPackageCount(int count) {
@@ -12026,7 +13163,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userSettingsLogOutConfirmTitle => 'Atsijungti?';
 
   @override
-  String get userSettingsLogOutConfirmDescription => 'Prisijungti galėsite bet kada.';
+  String get userSettingsLogOutConfirmDescription =>
+      'Prisijungti galėsite bet kada.';
 
   @override
   String get quickSwitcherTabSearch => 'Ieškoti';
@@ -12035,7 +13173,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get quickSwitcherTabFriends => 'Draugai';
 
   @override
-  String get quickSwitcherSearchPlaceholder => 'Ieškoti kanalų, žmonių ar bendruomenių';
+  String get quickSwitcherSearchPlaceholder =>
+      'Ieškoti kanalų, žmonių ar bendruomenių';
 
   @override
   String get quickSwitcherSearchFriends => 'Ieškoti draugų';
@@ -12044,13 +13183,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get quickSwitcherNoMatchesFound => 'Nieko nerasta';
 
   @override
-  String get quickSwitcherEmptyHint => 'Pabandykite kitą pavadinimą arba naudokite @ / # / ! / * priešdėlius rezultatams filtruoti.';
+  String get quickSwitcherEmptyHint =>
+      'Pabandykite kitą pavadinimą arba naudokite @ / # / ! / * priešdėlius rezultatams filtruoti.';
 
   @override
   String get quickSwitcherTitle => 'Quick switcher';
 
   @override
-  String quickSwitcherFooterPrefixHint(String peoplePrefix, String textChannelPrefix, String voiceChannelPrefix, String communityPrefix) {
+  String quickSwitcherFooterPrefixHint(
+    String peoplePrefix,
+    String textChannelPrefix,
+    String voiceChannelPrefix,
+    String communityPrefix,
+  ) {
     return 'Start searches with $peoplePrefix $textChannelPrefix $voiceChannelPrefix $communityPrefix to narrow down results.';
   }
 
@@ -12102,7 +13247,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get savedMessagesEmptyTitle => 'Nėra žymių';
 
   @override
-  String get savedMessagesEmptyBody => 'Pažymėkite žinutes, kad išsaugotumėte jas vėlesniam laikui.';
+  String get savedMessagesEmptyBody =>
+      'Pažymėkite žinutes, kad išsaugotumėte jas vėlesniam laikui.';
 
   @override
   String get savedMessagesEndBody => 'Čia daugiau nieko nėra.';
@@ -12123,10 +13269,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get quickSwitcherFriendsEmptyTitle => 'Dar nėra draugų';
 
   @override
-  String get quickSwitcherFriendsEmptyHint => 'Pridėkite draugą, kad pradėtumėte.';
+  String get quickSwitcherFriendsEmptyHint =>
+      'Pridėkite draugą, kad pradėtumėte.';
 
   @override
-  String get quickSwitcherFriendsNoMatchTitle => 'Nėra draugų, atitinkančių paiešką';
+  String get quickSwitcherFriendsNoMatchTitle =>
+      'Nėra draugų, atitinkančių paiešką';
 
   @override
   String get quickSwitcherFriendsNoMatchHint => 'Pabandykite kitą vardą.';
@@ -12222,16 +13370,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get mentionConfirmButton => 'Paminėti';
 
   @override
-  String get composerEmojiUnavailable => 'Jūs negalite naudoti šio jaustuko čia.';
+  String get composerEmojiUnavailable =>
+      'Jūs negalite naudoti šio jaustuko čia.';
 
   @override
   String get instanceUrlLabel => 'Instancijos URL';
 
   @override
-  String get instanceUrlPlaceholder => 'Įveskite instance URL (pvz., larixy.xyz)';
+  String get instanceUrlPlaceholder =>
+      'Įveskite instance URL (pvz., larixy.xyz)';
 
   @override
-  String get instanceUrlHelper => 'Naudokite larixy.xyz oficialiam egzemplioriui arba tikslų savarankiškai priglobto egzemplioriaus URL.';
+  String get instanceUrlHelper =>
+      'Naudokite larixy.xyz oficialiam egzemplioriui arba tikslų savarankiškai priglobto egzemplioriaus URL.';
 
   @override
   String get resetToDefaultInstance => 'Atstatyti į Larixy';
@@ -12251,7 +13402,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get instanceInvalidDiscoveryResponse => 'Nepavyko nuskaityti šio egzemplioriaus konfigūracijos. Patikrinkite adresą ir bandykite dar kartą.';
+  String get instanceInvalidDiscoveryResponse =>
+      'Nepavyko nuskaityti šio egzemplioriaus konfigūracijos. Patikrinkite adresą ir bandykite dar kartą.';
 
   @override
   String instanceOutdatedForClient(String domain) {
@@ -12269,7 +13421,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get instanceCompatibilityTitle => 'Šio egzemplioriaus naudoti negalima';
+  String get instanceCompatibilityTitle =>
+      'Šio egzemplioriaus naudoti negalima';
 
   @override
   String get instanceCompatibilityRetry => 'Bandyti dar kartą';
@@ -12278,7 +13431,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get instanceCompatibilityUpdateApp => 'Atnaujinti programėlę';
 
   @override
-  String get instanceCompatibilityStatusPagePrompt => 'Naujienų ieškokite būsenos puslapyje.';
+  String get instanceCompatibilityStatusPagePrompt =>
+      'Naujienų ieškokite būsenos puslapyje.';
 
   @override
   String get instanceCompatibilityStatusPageLink => 'būsenos puslapis';
@@ -12298,13 +13452,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get changeInstance => 'Keisti';
 
   @override
-  String get instanceConnectionRequired => 'Norint prisijungti, reikia prisijungti prie serverio';
+  String get instanceConnectionRequired =>
+      'Norint prisijungti, reikia prisijungti prie serverio';
 
   @override
   String get guildNavbarDirectMessages => 'Tiesioginės žinutės';
 
   @override
-  String get guildNavbarExploreDiscoverableCommunities => 'Naršyti bendruomenes';
+  String get guildNavbarExploreDiscoverableCommunities =>
+      'Naršyti bendruomenes';
 
   @override
   String get discoveryExplore => 'Naršyti';
@@ -12313,7 +13469,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get discoveryExplorePublicCommunities => 'Naršyti viešas bendruomenes';
 
   @override
-  String get discoveryListingSubheading => 'Norite, kad jūsų bendruomenė būtų čia? Pateikite paraišką, jei atitinkate reikalavimus jūsų bendruomenės nustatymuose > Naršyti.';
+  String get discoveryListingSubheading =>
+      'Norite, kad jūsų bendruomenė būtų čia? Pateikite paraišką, jei atitinkate reikalavimus jūsų bendruomenės nustatymuose > Naršyti.';
 
   @override
   String get discoverySearchCommunities => 'Ieškoti bendruomenių';
@@ -12350,7 +13507,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get discoveryCategoryEducation => 'Švietimas';
 
   @override
-  String get discoveryCategoryScienceAndTechnology => 'Mokslas ir technologijos';
+  String get discoveryCategoryScienceAndTechnology =>
+      'Mokslas ir technologijos';
 
   @override
   String get discoveryCategoryContentCreator => 'Turinio kūrėjas';
@@ -12391,7 +13549,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String discoveryMemberCount(num count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -12410,40 +13569,50 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get discoveryCommunities => 'Bendruomenės';
 
   @override
-  String get discoveryJoinErrorGenericTitle => 'Nepavyko prisijungti prie šios bendruomenės';
+  String get discoveryJoinErrorGenericTitle =>
+      'Nepavyko prisijungti prie šios bendruomenės';
 
   @override
-  String get discoveryJoinErrorGenericMessage => 'Kažkas nepavyko. Bandykite dar kartą po akimirkos.';
+  String get discoveryJoinErrorGenericMessage =>
+      'Kažkas nepavyko. Bandykite dar kartą po akimirkos.';
 
   @override
   String get discoveryJoinErrorFullTitle => 'Ši bendruomenė pilna';
 
   @override
-  String get discoveryJoinErrorFullMessage => 'Ši bendruomenė pasiekė narių limitą, todėl dabar negalite prisijungti.';
+  String get discoveryJoinErrorFullMessage =>
+      'Ši bendruomenė pasiekė narių limitą, todėl dabar negalite prisijungti.';
 
   @override
-  String get discoveryJoinErrorMaxGuildsTitle => 'Pasiekėte bendruomenių limitą';
+  String get discoveryJoinErrorMaxGuildsTitle =>
+      'Pasiekėte bendruomenių limitą';
 
   @override
-  String get discoveryJoinErrorMaxGuildsMessage => 'Pasiekėte didžiausią bendruomenių skaičių. Išeikite iš vienos ir bandykite dar kartą.';
+  String get discoveryJoinErrorMaxGuildsMessage =>
+      'Pasiekėte didžiausią bendruomenių skaičių. Išeikite iš vienos ir bandykite dar kartą.';
 
   @override
-  String get discoveryJoinErrorBannedTitle => 'Negalite prisijungti prie šios bendruomenės';
+  String get discoveryJoinErrorBannedTitle =>
+      'Negalite prisijungti prie šios bendruomenės';
 
   @override
-  String get discoveryJoinErrorBannedMessage => 'Esate užblokuotas šioje bendruomenėje.';
+  String get discoveryJoinErrorBannedMessage =>
+      'Esate užblokuotas šioje bendruomenėje.';
 
   @override
-  String get discoveryJoinErrorNotAvailableTitle => 'Ši bendruomenė nebepasiekiama';
+  String get discoveryJoinErrorNotAvailableTitle =>
+      'Ši bendruomenė nebepasiekiama';
 
   @override
-  String get discoveryJoinErrorNotAvailableMessage => 'Gali būti, kad ji pasitraukė iš skilties „Naršyti“ arba išjungė naujų narių prisijungimą. Atnaujinkite puslapį ir jos daugiau nebematysite.';
+  String get discoveryJoinErrorNotAvailableMessage =>
+      'Gali būti, kad ji pasitraukė iš skilties „Naršyti“ arba išjungė naujų narių prisijungimą. Atnaujinkite puslapį ir jos daugiau nebematysite.';
 
   @override
   String get discoveryJoinErrorRateLimitTitle => 'Per greitai';
 
   @override
-  String get discoveryJoinErrorRateLimitMessage => 'Palaukite ir bandykite dar kartą.';
+  String get discoveryJoinErrorRateLimitMessage =>
+      'Palaukite ir bandykite dar kartą.';
 
   @override
   String get guildNavbarAddCommunity => 'Pridėti bendruomenę';
@@ -12492,7 +13661,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get authCheckStillWorking => 'Vis dar dirbama…';
 
   @override
-  String get authVerificationFailed => 'Nepavyko užbaigti patvirtinimo. Bandykite dar kartą.';
+  String get authVerificationFailed =>
+      'Nepavyko užbaigti patvirtinimo. Bandykite dar kartą.';
 
   @override
   String get chatLoadingMessages => 'Įkeliamos žinutės';
@@ -12525,7 +13695,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get friendsActiveNowEmptyTitle => 'Kol kas ramu...';
 
   @override
-  String get friendsActiveNowEmptyBody => 'Kai draugai bus aktyvūs balso kanaluose, jų veikla bus rodoma čia.';
+  String get friendsActiveNowEmptyBody =>
+      'Kai draugai bus aktyvūs balso kanaluose, jų veikla bus rodoma čia.';
 
   @override
   String get friendsTabOnline => 'Prisijungęs';
@@ -12555,7 +13726,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get friendsEmptySearchTitle => 'Nėra draugų, atitinkančių paiešką';
 
   @override
-  String get friendsEmptySearchBody => 'Pabandykite kitą vardą arba patikrinkite rašybą.';
+  String get friendsEmptySearchBody =>
+      'Pabandykite kitą vardą arba patikrinkite rašybą.';
 
   @override
   String get friendsEmptyOnlineTitle => 'Nėra prisijungusių draugų';
@@ -12573,7 +13745,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get friendsEmptyPendingTitle => 'Nėra laukiančių užklausų';
 
   @override
-  String get friendsEmptyPendingBody => 'Čia rodomos laukiančios draugystės užklausos.';
+  String get friendsEmptyPendingBody =>
+      'Čia rodomos laukiančios draugystės užklausos.';
 
   @override
   String get friendsEmptyBlockedBody => 'Nieko neužblokavote.';
@@ -12660,10 +13833,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildBulkUnmuteCommunities => 'Įjungti bendruomenių garsą';
 
   @override
-  String get guildBulkCommunityNotificationSettings => 'Bendruomenės pranešimų nustatymai';
+  String get guildBulkCommunityNotificationSettings =>
+      'Bendruomenės pranešimų nustatymai';
 
   @override
-  String get guildBulkCommunityPrivacySettings => 'Bendruomenės privatumo nustatymai';
+  String get guildBulkCommunityPrivacySettings =>
+      'Bendruomenės privatumo nustatymai';
 
   @override
   String get guildBulkAllowEveryoneAndHere => 'Leisti @everyone ir @here';
@@ -12672,10 +13847,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildBulkAllowRoleMentions => 'Leisti paminėti vaidmenį';
 
   @override
-  String get guildBulkEnableMobilePush => 'Įjungti tiesioginius pranešimus mobiliajame įrenginyje';
+  String get guildBulkEnableMobilePush =>
+      'Įjungti tiesioginius pranešimus mobiliajame įrenginyje';
 
   @override
-  String get guildBulkDisableMobilePush => 'Išjungti mobiliųjų įrenginių pranešimus';
+  String get guildBulkDisableMobilePush =>
+      'Išjungti mobiliųjų įrenginių pranešimus';
 
   @override
   String get guildBulkAllowDirectMessages => 'Leisti tiesiogines žinutes';
@@ -12684,10 +13861,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildBulkBlockDirectMessages => 'Blokuoti tiesiogines žinutes';
 
   @override
-  String get guildBulkAllowBotDirectMessages => 'Leisti botų tiesiogines žinutes';
+  String get guildBulkAllowBotDirectMessages =>
+      'Leisti botų tiesiogines žinutes';
 
   @override
-  String get guildBulkBlockBotDirectMessages => 'Blokuoti botų tiesiogines žinutes';
+  String get guildBulkBlockBotDirectMessages =>
+      'Blokuoti botų tiesiogines žinutes';
 
   @override
   String get guildNavbarGroupDm => 'Grupės DM';
@@ -12702,19 +13881,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarTextChannel => 'Teksto kanalas';
 
   @override
-  String get guildNavbarTextChannelDescription => 'Siųskite žinutes, vaizdus, GIF ir jaustukus';
+  String get guildNavbarTextChannelDescription =>
+      'Siųskite žinutes, vaizdus, GIF ir jaustukus';
 
   @override
   String get guildNavbarVoiceChannel => 'Balso kanalas';
 
   @override
-  String get guildNavbarVoiceChannelDescription => 'Bendraukite balsu, vaizdo įrašais ir bendrinkite ekraną';
+  String get guildNavbarVoiceChannelDescription =>
+      'Bendraukite balsu, vaizdo įrašais ir bendrinkite ekraną';
 
   @override
   String get guildNavbarLinkChannel => 'Nuorodos kanalas';
 
   @override
-  String get guildNavbarLinkChannelDescription => 'Greita prieiga prie išorinės svetainės ar išteklių';
+  String get guildNavbarLinkChannelDescription =>
+      'Greita prieiga prie išorinės svetainės ar išteklių';
 
   @override
   String get guildNavbarNameLabel => 'Pavadinimas';
@@ -12735,7 +13917,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarPrivateChannel => 'Privatus kanalas';
 
   @override
-  String get guildNavbarPrivateChannelDescription => 'Šį kanalą matys tik pasirinkti nariai ir vaidmenys.';
+  String get guildNavbarPrivateChannelDescription =>
+      'Šį kanalą matys tik pasirinkti nariai ir vaidmenys.';
 
   @override
   String get guildNavbarAddMembersOrRoles => 'Pridėti narius arba vaidmenis';
@@ -12760,7 +13943,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildNavbarInvitesPausedWarning => 'Invites are paused in this community by an admin. While this invite can be created, it cannot be accepted until invites are re-enabled.';
+  String get guildNavbarInvitesPausedWarning =>
+      'Invites are paused in this community by an admin. While this invite can be created, it cannot be accepted until invites are re-enabled.';
 
   @override
   String get guildNavbarSearchFriends => 'Ieškoti draugų';
@@ -12772,7 +13956,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarNoResults => 'Nėra rezultatų';
 
   @override
-  String get guildNavbarInviteLinkPrompt => 'Arba nusiųskite kvietimo nuorodą draugui:';
+  String get guildNavbarInviteLinkPrompt =>
+      'Arba nusiųskite kvietimo nuorodą draugui:';
 
   @override
   String get guildNavbarInviteLink => 'Kvietimo nuoroda';
@@ -12784,10 +13969,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarCopied => 'Nukopijuota!';
 
   @override
-  String get guildNavbarInviteExpiresSevenDays => 'Jūsų kvietimo nuoroda baigiasi po 7 dienų.';
+  String get guildNavbarInviteExpiresSevenDays =>
+      'Jūsų kvietimo nuoroda baigiasi po 7 dienų.';
 
   @override
-  String get guildNavbarInviteNeverExpires => 'Ši kvietimo nuoroda niekada nenustos galioti.';
+  String get guildNavbarInviteNeverExpires =>
+      'Ši kvietimo nuoroda niekada nenustos galioti.';
 
   @override
   String guildNavbarInviteExpiresIn(String duration) {
@@ -12810,7 +13997,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarGrantTemporaryMembership => 'Suteikti laikino narystės';
 
   @override
-  String get guildNavbarTemporaryMembershipDescription => 'Nariai bus pašalinti, kai išeis iš prisijungimo, nebent bus priskirtas vaidmuo';
+  String get guildNavbarTemporaryMembershipDescription =>
+      'Nariai bus pašalinti, kai išeis iš prisijungimo, nebent bus priskirtas vaidmuo';
 
   @override
   String get guildNavbarCreateNewLink => 'Kurti naują nuorodą';
@@ -12825,16 +14013,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarLeaveCommunityTitle => 'Palikti bendruomenę';
 
   @override
-  String get guildNavbarLeaveCommunityDescription => 'Ar tikrai norite palikti šią bendruomenę? Jūs nebegalėsite matyti jokių žinučių.';
+  String get guildNavbarLeaveCommunityDescription =>
+      'Ar tikrai norite palikti šią bendruomenę? Jūs nebegalėsite matyti jokių žinučių.';
 
   @override
   String get guildNavbarLeaveCommunityConfirm => 'Palikti bendruomenę';
 
   @override
-  String get guildNavbarDeleteMyMessagesTitle => 'Ištrinti savo žinutes šioje bendruomenėje?';
+  String get guildNavbarDeleteMyMessagesTitle =>
+      'Ištrinti savo žinutes šioje bendruomenėje?';
 
   @override
-  String get guildNavbarDeleteMyMessagesDescription => 'Visam laikui ištrinkite kiekvieną jūsų čia išsiųstą žinutę, visuose kanaluose. Negalima atšaukti.';
+  String get guildNavbarDeleteMyMessagesDescription =>
+      'Visam laikui ištrinkite kiekvieną jūsų čia išsiųstą žinutę, visuose kanaluose. Negalima atšaukti.';
 
   @override
   String get guildNavbarDeleteMyMessagesConfirm => 'Ištrinti mano žinutes';
@@ -12843,7 +14034,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarDeletedYourMessages => 'Ištrynėte jūsų žinutes';
 
   @override
-  String get guildNavbarCouldNotDeleteYourMessages => 'Nepavyko ištrinti jūsų žinučių';
+  String get guildNavbarCouldNotDeleteYourMessages =>
+      'Nepavyko ištrinti jūsų žinučių';
 
   @override
   String get guildNavbarRemoveOverride => 'Pašalinti perrašymą';
@@ -12862,10 +14054,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildNavbarInvitesPaused => 'Kvietimai šioje bendruomenėje šiuo metu pristabdyti';
+  String get guildNavbarInvitesPaused =>
+      'Kvietimai šioje bendruomenėje šiuo metu pristabdyti';
 
   @override
-  String get guildNavbarInvitesPausedRaid => 'Kvietimai pristabdyti po įtariamo reido';
+  String get guildNavbarInvitesPausedRaid =>
+      'Kvietimai pristabdyti po įtariamo reido';
 
   @override
   String get guildNavbarDurationNever => 'niekada';
@@ -12979,7 +14173,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildMenuSettingsChannels => 'Kanalai';
 
   @override
-  String get guildSettingsNoPermission => 'Neturite leidimo peržiūrėti šio nustatymų skirtuko.';
+  String get guildSettingsNoPermission =>
+      'Neturite leidimo peržiūrėti šio nustatymų skirtuko.';
 
   @override
   String get guildSettingsOverviewIconTitle => 'Piktograma';
@@ -13017,7 +14212,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsRolesEditSubtitle => 'Konfigūruoti vaidmens nustatymus ir leidimus';
+  String get guildSettingsRolesEditSubtitle =>
+      'Konfigūruoti vaidmens nustatymus ir leidimus';
 
   @override
   String get guildSettingsRolesDisplaySection => 'Rodymas';
@@ -13029,13 +14225,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsRolesRoleColor => 'Vaidmens spalva';
 
   @override
-  String get guildSettingsRolesRoleColorHelper => 'Įveskite spalvą (šešioliktainis, rgb(), hsl() arba pavadinimas) arba naudokite parinkiklį.';
+  String get guildSettingsRolesRoleColorHelper =>
+      'Įveskite spalvą (šešioliktainis, rgb(), hsl() arba pavadinimas) arba naudokite parinkiklį.';
 
   @override
   String get guildSettingsRolesShowSeparately => 'Rodyti šį vaidmenį atskirai';
 
   @override
-  String get guildSettingsRolesShowSeparatelyHelper => 'Narių sąraše rodo narius, turinčius šį vaidmenį, atskirame skyriuje.';
+  String get guildSettingsRolesShowSeparatelyHelper =>
+      'Narių sąraše rodo narius, turinčius šį vaidmenį, atskirame skyriuje.';
 
   @override
   String get guildSettingsRolesAllowMentions => 'Leisti paminėti šį vaidmenį';
@@ -13049,15 +14247,21 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsRolesRoleIcon => 'Vaidmens piktograma';
 
   @override
-  String get guildSettingsRolesRoleIconHelper => 'Įkelkite paveikslėlį arba pasirinkite jaustuką. Prie nario vardo rodoma aukščiausio jo vaidmens, turinčio piktogramą, piktograma.';
+  String get guildSettingsRolesRoleIconHelper =>
+      'Įkelkite paveikslėlį arba pasirinkite jaustuką. Prie nario vardo rodoma aukščiausio jo vaidmens, turinčio piktogramą, piktograma.';
 
   @override
-  String guildSettingsRolesRoleIconUploadHint(String formats, String minimumSize, String maxSize) {
+  String guildSettingsRolesRoleIconUploadHint(
+    String formats,
+    String minimumSize,
+    String maxSize,
+  ) {
     return '$formats. Ne mažiau kaip $minimumSize, iki $maxSize.';
   }
 
   @override
-  String get guildSettingsRolesRoleIconUploadAccessibility => 'Įkelti vaidmens piktogramą';
+  String get guildSettingsRolesRoleIconUploadAccessibility =>
+      'Įkelti vaidmens piktogramą';
 
   @override
   String guildSettingsRolesRoleIconCurrentEmojiAccessibility(String emojiName) {
@@ -13065,7 +14269,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsRolesRoleIconCurrentImageAccessibility => 'Dabartinė vaidmens piktograma, įkeltas paveikslėlis';
+  String get guildSettingsRolesRoleIconCurrentImageAccessibility =>
+      'Dabartinė vaidmens piktograma, įkeltas paveikslėlis';
 
   @override
   String get guildSettingsRolesRoleIconChooseEmoji => 'Pasirinkti jaustuką';
@@ -13077,7 +14282,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsRolesRoleIconRemove => 'Pašalinti piktogramą';
 
   @override
-  String get guildSettingsRolesRoleIconAnimatedError => 'Animuotos piktogramos nepalaikomos. Naudokite statinį paveikslėlį.';
+  String get guildSettingsRolesRoleIconAnimatedError =>
+      'Animuotos piktogramos nepalaikomos. Naudokite statinį paveikslėlį.';
 
   @override
   String guildSettingsRolesRoleIconUnsupportedTypeError(String formats) {
@@ -13085,10 +14291,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsRolesRoleIconLoadError => 'Nepavyko įkelti šio paveikslėlio. Pabandykite kitą.';
+  String get guildSettingsRolesRoleIconLoadError =>
+      'Nepavyko įkelti šio paveikslėlio. Pabandykite kitą.';
 
   @override
-  String get guildSettingsRolesRoleIconUsagePreviewMessage => 'Štai kaip atrodo žinutės';
+  String get guildSettingsRolesRoleIconUsagePreviewMessage =>
+      'Štai kaip atrodo žinutės';
 
   @override
   String roleIconAccessibilityLabel(String roleName) {
@@ -13105,7 +14313,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get roleIconCropSkip => 'Praleisti apkarpymą';
 
   @override
-  String get roleIconCropFailed => 'Nepavyko apkarpyti piktogramos. Bandykite dar kartą.';
+  String get roleIconCropFailed =>
+      'Nepavyko apkarpyti piktogramos. Bandykite dar kartą.';
 
   @override
   String roleIconCropDescription(int minimumWidth, int minimumHeight) {
@@ -13113,7 +14322,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsRolesClearPermissionsHelp => 'Naudokite šį mygtuką, kad greitai išvalytumėte visus leidimus.';
+  String get guildSettingsRolesClearPermissionsHelp =>
+      'Naudokite šį mygtuką, kad greitai išvalytumėte visus leidimus.';
 
   @override
   String get guildSettingsRolesClearPermissions => 'Išvalyti leidimus';
@@ -13146,10 +14356,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsRolesResetHoistOrder => 'Atkurti numatytuosius';
 
   @override
-  String get guildSettingsRolesHoistOrderHelp => 'Vilkite vaidmenis, kad pakeistumėte jų rodymo tvarką narių sąraše.';
+  String get guildSettingsRolesHoistOrderHelp =>
+      'Vilkite vaidmenis, kad pakeistumėte jų rodymo tvarką narių sąraše.';
 
   @override
-  String get guildSettingsRolesNoHoistedRoles => 'Nėra iškeltų vaidmenų. Vaidmens nustatymuose įjunkite „Rodyti šį vaidmenį atskirai“, kad jis būtų rodomas čia.';
+  String get guildSettingsRolesNoHoistedRoles =>
+      'Nėra iškeltų vaidmenų. Vaidmens nustatymuose įjunkite „Rodyti šį vaidmenį atskirai“, kad jis būtų rodomas čia.';
 
   @override
   String guildSettingsRolesNeedManageRolesPermission(String permission) {
@@ -13157,16 +14369,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsRolesCannotEditHigherRole => 'Negalite redaguoti vaidmens, kuris yra tokio pat lygio arba aukštesnis už jūsų aukščiausią vaidmenį';
+  String get guildSettingsRolesCannotEditHigherRole =>
+      'Negalite redaguoti vaidmens, kuris yra tokio pat lygio arba aukštesnis už jūsų aukščiausią vaidmenį';
 
   @override
-  String get guildSettingsRolesCannotGrantPermission => 'Negalite suteikti leidimo, kurio neturite';
+  String get guildSettingsRolesCannotGrantPermission =>
+      'Negalite suteikti leidimo, kurio neturite';
 
   @override
-  String get guildSettingsRolesCannotRemoveOwnPermission => 'Negalite pašalinti šio leidimo, nes jis būtų pašalintas iš jūsų paties';
+  String get guildSettingsRolesCannotRemoveOwnPermission =>
+      'Negalite pašalinti šio leidimo, nes jis būtų pašalintas iš jūsų paties';
 
   @override
-  String get guildSettingsRolesUpdatedSuccess => 'Vaidmenys sėkmingai atnaujinti';
+  String get guildSettingsRolesUpdatedSuccess =>
+      'Vaidmenys sėkmingai atnaujinti';
 
   @override
   String get guildSettingsRolesCreatedSuccess => 'Vaidmuo sėkmingai sukurtas';
@@ -13175,22 +14391,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsRolesDeletedSuccess => 'Vaidmuo sėkmingai ištrintas';
 
   @override
-  String get guildSettingsRolesHoistResetSuccess => 'Iškėlimo tvarka atkurta į numatytąją';
+  String get guildSettingsRolesHoistResetSuccess =>
+      'Iškėlimo tvarka atkurta į numatytąją';
 
   @override
-  String get guildSettingsRolesNameRequiredTitle => 'Reikalingas vaidmens pavadinimas';
+  String get guildSettingsRolesNameRequiredTitle =>
+      'Reikalingas vaidmens pavadinimas';
 
   @override
-  String get guildSettingsRolesNameRequiredBody => 'Prieš išsaugodami suteikite vaidmeniui pavadinimą.';
+  String get guildSettingsRolesNameRequiredBody =>
+      'Prieš išsaugodami suteikite vaidmeniui pavadinimą.';
 
   @override
   String get guildSettingsRolesCreateFailedTitle => 'Nepavyko sukurti vaidmens';
 
   @override
-  String get guildSettingsRolesUpdateFailedTitle => 'Nepavyko atnaujinti vaidmenų';
+  String get guildSettingsRolesUpdateFailedTitle =>
+      'Nepavyko atnaujinti vaidmenų';
 
   @override
-  String get guildSettingsRolesDeleteFailedTitle => 'Nepavyko ištrinti vaidmens';
+  String get guildSettingsRolesDeleteFailedTitle =>
+      'Nepavyko ištrinti vaidmens';
 
   @override
   String guildSettingsRolesDeleteFailedBody(String name) {
@@ -13198,10 +14419,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsRolesResetHoistFailedTitle => 'Nepavyko atkurti iškėlimo tvarkos';
+  String get guildSettingsRolesResetHoistFailedTitle =>
+      'Nepavyko atkurti iškėlimo tvarkos';
 
   @override
-  String get guildSettingsRolesTryAgainInAMoment => 'Bandyti dar kartą po akimirkos.';
+  String get guildSettingsRolesTryAgainInAMoment =>
+      'Bandyti dar kartą po akimirkos.';
 
   @override
   String guildSettingsRolesDeleteConfirm(String name) {
@@ -13230,25 +14453,29 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionAdministrator => 'Administratorius';
 
   @override
-  String get permissionAdministratorDescription => 'Suteikia visus leidimus ir apeina kanalo apribojimus. Labai jautrus leidimas.';
+  String get permissionAdministratorDescription =>
+      'Suteikia visus leidimus ir apeina kanalo apribojimus. Labai jautrus leidimas.';
 
   @override
   String get permissionViewActivityLog => 'Peržiūrėti veiklos žurnalą';
 
   @override
-  String get permissionViewActivityLogDescription => 'Skaityti bendruomenės veiklos žurnalą apie pakeitimus ir moderavimo veiksmus.';
+  String get permissionViewActivityLogDescription =>
+      'Skaityti bendruomenės veiklos žurnalą apie pakeitimus ir moderavimo veiksmus.';
 
   @override
   String get permissionManageCommunity => 'Tvarkyti bendruomenę';
 
   @override
-  String get permissionManageCommunityDescription => 'Redaguoti bendruosius nustatymus, pvz., pavadinimą, aprašą ir piktogramą.';
+  String get permissionManageCommunityDescription =>
+      'Redaguoti bendruosius nustatymus, pvz., pavadinimą, aprašą ir piktogramą.';
 
   @override
   String get permissionManageRoles => 'Tvarkyti vaidmenis';
 
   @override
-  String get permissionManageRolesDescription => 'Kurti, redaguoti arba ištrinti vaidmenis, esančius žemiau jūsų aukščiausio vaidmens. Taip pat leidžia redaguoti kanalo leidimų perrašymus.';
+  String get permissionManageRolesDescription =>
+      'Kurti, redaguoti arba ištrinti vaidmenis, esančius žemiau jūsų aukščiausio vaidmens. Taip pat leidžia redaguoti kanalo leidimų perrašymus.';
 
   @override
   String get permissionManageChannels => 'Tvarkyti kanalus';
@@ -13257,22 +14484,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionManageChannel => 'Tvarkyti kanalą';
 
   @override
-  String get permissionManageChannelDescription => 'Pervadinti ir redaguoti šio kanalo nustatymus.';
+  String get permissionManageChannelDescription =>
+      'Pervadinti ir redaguoti šio kanalo nustatymus.';
 
   @override
   String get permissionManagePermissions => 'Tvarkyti leidimus';
 
   @override
-  String get permissionManagePermissionsDescription => 'Redaguoti šio kanalo vaidmenų ir narių perrašymus.';
+  String get permissionManagePermissionsDescription =>
+      'Redaguoti šio kanalo vaidmenų ir narių perrašymus.';
 
   @override
-  String get permissionManageWebhooksChannelDescription => 'Kurti, redaguoti arba ištrinti šio kanalo webhookus.';
+  String get permissionManageWebhooksChannelDescription =>
+      'Kurti, redaguoti arba ištrinti šio kanalo webhookus.';
 
   @override
-  String get permissionViewChannelMembersChannelDescription => 'Peržiūrėti šio kanalo narių sąrašą.';
+  String get permissionViewChannelMembersChannelDescription =>
+      'Peržiūrėti šio kanalo narių sąrašą.';
 
   @override
-  String get permissionCreateInviteLinksChannelDescription => 'Tvarkykite šio kanalo kvietimo nuorodas.';
+  String get permissionCreateInviteLinksChannelDescription =>
+      'Tvarkykite šio kanalo kvietimo nuorodas.';
 
   @override
   String get permissionOverwriteDeny => 'Neleisti';
@@ -13284,10 +14516,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionOverwriteAllow => 'Leisti';
 
   @override
-  String get permissionOverwriteSetAllHelp => 'Šiais mygtukais galite greitai nustatyti visus leidimus.';
+  String get permissionOverwriteSetAllHelp =>
+      'Šiais mygtukais galite greitai nustatyti visus leidimus.';
 
   @override
-  String get permissionManageChannelsDescription => 'Kurti, redaguoti arba ištrinti kanalus ir kategorijas.';
+  String get permissionManageChannelsDescription =>
+      'Kurti, redaguoti arba ištrinti kanalus ir kategorijas.';
 
   @override
   String get permissionKickMembers => 'Išmesti narius';
@@ -13302,31 +14536,36 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionChangeOwnNickname => 'Keisti savo slapyvardį';
 
   @override
-  String get permissionChangeOwnNicknameDescription => 'Atnaujinkite savo slapyvardį.';
+  String get permissionChangeOwnNicknameDescription =>
+      'Atnaujinkite savo slapyvardį.';
 
   @override
   String get permissionManageNicknames => 'Tvarkyti slapyvardžius';
 
   @override
-  String get permissionManageNicknamesDescription => 'Keisti kitų narių slapyvardžius.';
+  String get permissionManageNicknamesDescription =>
+      'Keisti kitų narių slapyvardžius.';
 
   @override
   String get permissionCreateEmojiStickers => 'Kurti jaustukus ir lipdukus';
 
   @override
-  String get permissionCreateEmojiStickersDescription => 'Įkelkite naujų jaustukų ir lipdukų bei tvarkykite savo kūrinius.';
+  String get permissionCreateEmojiStickersDescription =>
+      'Įkelkite naujų jaustukų ir lipdukų bei tvarkykite savo kūrinius.';
 
   @override
   String get permissionManageEmojiStickers => 'Tvarkyti jaustukus ir lipdukus';
 
   @override
-  String get permissionManageEmojiStickersDescription => 'Redaguoti arba ištrinti kitų narių sukurtus jaustukus ir lipdukus.';
+  String get permissionManageEmojiStickersDescription =>
+      'Redaguoti arba ištrinti kitų narių sukurtus jaustukus ir lipdukus.';
 
   @override
   String get permissionManageWebhooks => 'Tvarkyti webhookus';
 
   @override
-  String get permissionManageWebhooksDescription => 'Kurti, redaguoti arba ištrinti webhookus.';
+  String get permissionManageWebhooksDescription =>
+      'Kurti, redaguoti arba ištrinti webhookus.';
 
   @override
   String get permissionSendMessages => 'Siųsti žinutes';
@@ -13335,13 +14574,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionSendTtsMessages => 'Siųsti TTS žinutes';
 
   @override
-  String get permissionSendTtsMessagesDescription => 'Siųsti tekstinius pranešimus balsu.';
+  String get permissionSendTtsMessagesDescription =>
+      'Siųsti tekstinius pranešimus balsu.';
 
   @override
   String get permissionManageMessages => 'Tvarkyti žinutes';
 
   @override
-  String get permissionManageMessagesDescription => 'Ištrinti kitų narių žinutes. Prisegimas valdomas atskirai.';
+  String get permissionManageMessagesDescription =>
+      'Ištrinti kitų narių žinutes. Prisegimas valdomas atskirai.';
 
   @override
   String get permissionPinMessages => 'Prisegti žinutes';
@@ -13356,13 +14597,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionMentionEveryone => 'Naudokite @everyone/@here ir @role';
 
   @override
-  String get permissionMentionEveryoneDescription => 'Paminėti visus arba bet kurį vaidmenį (net jei vaidmens nustatymai neleidžia jo minėti).';
+  String get permissionMentionEveryoneDescription =>
+      'Paminėti visus arba bet kurį vaidmenį (net jei vaidmens nustatymai neleidžia jo minėti).';
 
   @override
   String get permissionUseExternalEmoji => 'Naudoti išorinius jaustukus';
 
   @override
-  String get permissionUseExternalEmojiDescription => 'Naudoti jaustukus iš kitų bendruomenių.';
+  String get permissionUseExternalEmojiDescription =>
+      'Naudoti jaustukus iš kitų bendruomenių.';
 
   @override
   String get permissionUseExternalStickers => 'Naudoti išorinius lipdukus';
@@ -13371,19 +14614,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionAddReactions => 'Pridėti reakcijas';
 
   @override
-  String get permissionAddReactionsDescription => 'Pridėti naujų reakcijų į žinutes.';
+  String get permissionAddReactionsDescription =>
+      'Pridėti naujų reakcijų į žinutes.';
 
   @override
   String get permissionBypassSlowmode => 'Nepaisyti lėtojo režimo';
 
   @override
-  String get permissionBypassSlowmodeDescription => 'Nepaisyti žinučių siuntimo dažnio apribojimų kanale.';
+  String get permissionBypassSlowmodeDescription =>
+      'Nepaisyti žinučių siuntimo dažnio apribojimų kanale.';
 
   @override
   String get permissionTimeOutMembers => 'Laikinai apriboti narius';
 
   @override
-  String get permissionTimeOutMembersDescription => 'Neleisti nariams siųsti žinučių, reaguoti ir prisijungti prie balso pokalbių tam tikrą laiką.';
+  String get permissionTimeOutMembersDescription =>
+      'Neleisti nariams siųsti žinučių, reaguoti ir prisijungti prie balso pokalbių tam tikrą laiką.';
 
   @override
   String get permissionViewChannel => 'Peržiūrėti kanalą';
@@ -13392,7 +14638,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionViewChannelMembers => 'Peržiūrėti kanalo narius';
 
   @override
-  String get permissionViewChannelMembersDescription => 'Peržiūrėti šios bendruomenės kanalų narių sąrašą.';
+  String get permissionViewChannelMembersDescription =>
+      'Peržiūrėti šios bendruomenės kanalų narių sąrašą.';
 
   @override
   String get permissionConnect => 'Prijungti';
@@ -13407,7 +14654,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionUseVoiceActivity => 'Naudoti balso aktyvavimą';
 
   @override
-  String get permissionUseVoiceActivityDescription => 'Be šio leidimo privaloma naudoti kalbėjimą paspaudus.';
+  String get permissionUseVoiceActivityDescription =>
+      'Be šio leidimo privaloma naudoti kalbėjimą paspaudus.';
 
   @override
   String get permissionPrioritySpeaker => 'Prioritetinis kalbėtojas';
@@ -13422,7 +14670,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionMoveMembers => 'Perkelti narius';
 
   @override
-  String get permissionMoveMembersDescription => 'Vilkite narius tarp kanalų, į kuriuos jie gali patekti.';
+  String get permissionMoveMembersDescription =>
+      'Vilkite narius tarp kanalų, į kuriuos jie gali patekti.';
 
   @override
   String get permissionSetVoiceRegion => 'Nustatyti balso regioną';
@@ -13431,85 +14680,102 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionManageThreads => 'Tvarkyti gijas';
 
   @override
-  String get permissionManageThreadsDescription => 'Pervadinti, archyvuoti, užrakinti ir trinti gijas, nustatyti jų lėtąjį režimą ir matyti privačias gijas.';
+  String get permissionManageThreadsDescription =>
+      'Pervadinti, archyvuoti, užrakinti ir trinti gijas, nustatyti jų lėtąjį režimą ir matyti privačias gijas.';
 
   @override
   String get permissionCreatePublicThreads => 'Kurti viešas gijas';
 
   @override
-  String get permissionCreatePublicThreadsDescription => 'Pradėti gijas, kurias mato visi, galintys matyti kanalą.';
+  String get permissionCreatePublicThreadsDescription =>
+      'Pradėti gijas, kurias mato visi, galintys matyti kanalą.';
 
   @override
   String get permissionCreatePrivateThreads => 'Kurti privačias gijas';
 
   @override
-  String get permissionCreatePrivateThreadsDescription => 'Pradėti gijas tik su kvietimu.';
+  String get permissionCreatePrivateThreadsDescription =>
+      'Pradėti gijas tik su kvietimu.';
 
   @override
   String get permissionSendMessagesInThreads => 'Siųsti žinutes gijose';
 
   @override
-  String get permissionSendMessagesInThreadsDescription => 'Siųsti žinutes gijose ir forumo įrašuose.';
+  String get permissionSendMessagesInThreadsDescription =>
+      'Siųsti žinutes gijose ir forumo įrašuose.';
 
   @override
   String get permissionCreatePosts => 'Create posts';
 
   @override
-  String get permissionCreatePostsDescription => 'Allows members to create posts in this channel.';
+  String get permissionCreatePostsDescription =>
+      'Allows members to create posts in this channel.';
 
   @override
   String get permissionSendMessagesInPosts => 'Send messages in posts';
 
   @override
-  String get permissionSendMessagesInPostsDescription => 'Allows members to send messages in posts.';
+  String get permissionSendMessagesInPostsDescription =>
+      'Allows members to send messages in posts.';
 
   @override
   String get permissionManagePosts => 'Manage posts';
 
   @override
-  String get permissionManagePostsDescription => 'Allows members to rename, close, lock, pin and delete posts, and to edit their tags.';
+  String get permissionManagePostsDescription =>
+      'Allows members to rename, close, lock, pin and delete posts, and to edit their tags.';
 
   @override
   String get threadErrorArchived => 'Ši gija archyvuota.';
 
   @override
-  String get threadErrorLocked => 'Ši gija užrakinta. Rašyti joje arba ją atidaryti iš naujo gali tik moderatoriai.';
+  String get threadErrorLocked =>
+      'Ši gija užrakinta. Rašyti joje arba ją atidaryti iš naujo gali tik moderatoriai.';
 
   @override
   String get threadErrorAlreadyCreated => 'Šiai žinutei gija jau sukurta.';
 
   @override
-  String get threadErrorMaxActiveThreads => 'Ši bendruomenė pasiekė aktyvių gijų limitą.';
+  String get threadErrorMaxActiveThreads =>
+      'Ši bendruomenė pasiekė aktyvių gijų limitą.';
 
   @override
   String get threadErrorMaxMembers => 'Ši gija pasiekė narių limitą.';
 
   @override
-  String get threadErrorMaxPinnedPosts => 'Šiame forume galima prisegti tik vieną įrašą.';
+  String get threadErrorMaxPinnedPosts =>
+      'Šiame forume galima prisegti tik vieną įrašą.';
 
   @override
-  String get threadErrorMaxForumTags => 'Forumas gali turėti ne daugiau kaip 20 žymų.';
+  String get threadErrorMaxForumTags =>
+      'Forumas gali turėti ne daugiau kaip 20 žymų.';
 
   @override
-  String get threadErrorTagNamesUnique => 'Žymų pavadinimai turi būti unikalūs.';
+  String get threadErrorTagNamesUnique =>
+      'Žymų pavadinimai turi būti unikalūs.';
 
   @override
-  String get threadErrorNoTagsForEveryone => 'Prieš reikalaudami žymų, pridėkite žymą, kurią gali naudoti visi.';
+  String get threadErrorNoTagsForEveryone =>
+      'Prieš reikalaudami žymų, pridėkite žymą, kurią gali naudoti visi.';
 
   @override
-  String get threadErrorTagRequired => 'Pasirinkite bent vieną žymą šiam įrašui.';
+  String get threadErrorTagRequired =>
+      'Pasirinkite bent vieną žymą šiam įrašui.';
 
   @override
   String get threadErrorUnknownTag => 'Vienos iš pasirinktų žymų nebėra.';
 
   @override
-  String get threadErrorInvalidNotificationSettings => 'Šie pranešimų nustatymai netinka gijai.';
+  String get threadErrorInvalidNotificationSettings =>
+      'Šie pranešimų nustatymai netinka gijai.';
 
   @override
-  String get threadErrorSearchIndexNotReady => 'Įrašai dar indeksuojami. Netrukus pabandykite dar kartą.';
+  String get threadErrorSearchIndexNotReady =>
+      'Įrašai dar indeksuojami. Netrukus pabandykite dar kartą.';
 
   @override
-  String get threadErrorInvalidChannelType => 'Šis veiksmas šiame kanale negalimas.';
+  String get threadErrorInvalidChannelType =>
+      'Šis veiksmas šiame kanale negalimas.';
 
   @override
   String get threadCreate => 'Sukurti giją';
@@ -13527,13 +14793,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadPrivate => 'Privati gija';
 
   @override
-  String get threadPrivateDescription => 'Šią giją matys tik jūsų pakviesti žmonės ir moderatoriai.';
+  String get threadPrivateDescription =>
+      'Šią giją matys tik jūsų pakviesti žmonės ir moderatoriai.';
 
   @override
   String get threadStarterMessage => 'Žinutė';
 
   @override
-  String get threadStarterMessagePlaceholder => 'Rašykite žinutę, kad pradėtumėte pokalbį!';
+  String get threadStarterMessagePlaceholder =>
+      'Rašykite žinutę, kad pradėtumėte pokalbį!';
 
   @override
   String threadCreateCooldown(int seconds) {
@@ -13575,7 +14843,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadBrowserPrivate => 'Privačios gijos';
 
   @override
-  String get threadBrowserEmpty => 'Gijų nėra. Gija yra laikinas tekstinis kanalas, padedantis susitelkti į vieną pokalbį.';
+  String get threadBrowserEmpty =>
+      'Gijų nėra. Gija yra laikinas tekstinis kanalas, padedantis susitelkti į vieną pokalbį.';
 
   @override
   String get threadBrowserArchivedEmpty => 'Uždarytų gijų nėra.';
@@ -13590,13 +14859,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadBrowserSearchEmpty => 'Paiešką atitinkančių gijų nėra';
 
   @override
-  String get threadBrowserSearchEmptyHint => 'Pabandykite kitą pavadinimą arba patikrinkite kitą skirtuką.';
+  String get threadBrowserSearchEmptyHint =>
+      'Pabandykite kitą pavadinimą arba patikrinkite kitą skirtuką.';
 
   @override
-  String get threadBrowserSearchFailed => 'Nepavyko ieškoti gijų. Bandykite dar kartą vėliau.';
+  String get threadBrowserSearchFailed =>
+      'Nepavyko ieškoti gijų. Bandykite dar kartą vėliau.';
 
   @override
-  String get threadBrowserSearchIndexing => 'Šios bendruomenės paieška dar ruošiama. Netrukus bandysime dar kartą...';
+  String get threadBrowserSearchIndexing =>
+      'Šios bendruomenės paieška dar ruošiama. Netrukus bandysime dar kartą...';
 
   @override
   String threadMessageCount(int count) {
@@ -13612,7 +14884,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get threadFailedToMentionSomeRoles => 'Kai kurie paminėti vaidmenys nebuvo pridėti prie šios gijos.';
+  String get threadFailedToMentionSomeRoles =>
+      'Kai kurie paminėti vaidmenys nebuvo pridėti prie šios gijos.';
 
   @override
   String get threadMembers => 'Gijos nariai';
@@ -13645,13 +14918,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadLeave => 'Palikti giją';
 
   @override
-  String get threadJoinNotice => 'Prisijunkite prie šios gijos, kad galėtumėte ją sekti kanalų sąraše ir gauti pranešimus.';
+  String get threadJoinNotice =>
+      'Prisijunkite prie šios gijos, kad galėtumėte ją sekti kanalų sąraše ir gauti pranešimus.';
 
   @override
-  String get threadArchivedNotice => 'Ši gija uždaryta. Išsiuntus žinutę, ji vėl bus atidaryta.';
+  String get threadArchivedNotice =>
+      'Ši gija uždaryta. Išsiuntus žinutę, ji vėl bus atidaryta.';
 
   @override
-  String get threadLockedNotice => 'Ši gija užrakinta. Žinutes siųsti gali tik moderatoriai.';
+  String get threadLockedNotice =>
+      'Ši gija užrakinta. Žinutes siųsti gali tik moderatoriai.';
 
   @override
   String get threadArchive => 'Uždaryti giją';
@@ -13695,7 +14971,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadNotificationSettings => 'Pranešimų nustatymai';
 
   @override
-  String get threadNotificationParentDefault => 'Naudoti kanalo numatytuosius nustatymus';
+  String get threadNotificationParentDefault =>
+      'Naudoti kanalo numatytuosius nustatymus';
 
   @override
   String get threadCopyLink => 'Kopijuoti nuorodą';
@@ -13716,13 +14993,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadAutoArchive => 'Slėpti po neaktyvumo';
 
   @override
-  String get threadAutoArchiveDescription => 'Po tiek laiko be veiklos gija nebebus rodoma kanalų sąraše.';
+  String get threadAutoArchiveDescription =>
+      'Po tiek laiko be veiklos gija nebebus rodoma kanalų sąraše.';
 
   @override
   String get threadDefaultAutoArchive => 'Numatytasis slėpimas po neaktyvumo';
 
   @override
-  String get threadDefaultAutoArchiveDescription => 'Po tiek laiko be veiklos naujos gijos nebebus rodomos kanalų sąraše.';
+  String get threadDefaultAutoArchiveDescription =>
+      'Po tiek laiko be veiklos naujos gijos nebebus rodomos kanalų sąraše.';
 
   @override
   String get threadDefaultSlowmode => 'Numatytasis gijų lėtasis režimas';
@@ -13743,7 +15022,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadInvitable => 'Leisti bet kam pakviesti';
 
   @override
-  String get threadInvitableDescription => 'Šios privačios gijos nariai gali pridėti kitų žmonių.';
+  String get threadInvitableDescription =>
+      'Šios privačios gijos nariai gali pridėti kitų žmonių.';
 
   @override
   String threadStartedBy(String name) {
@@ -13754,7 +15034,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get threadStarterDeleted => 'Pradinė žinutė buvo ištrinta.';
 
   @override
-  String systemThreadCreated(String username, String threadLink, String allThreadsLink) {
+  String systemThreadCreated(
+    String username,
+    String threadLink,
+    String allThreadsLink,
+  ) {
     return '$username pradėjo giją: $threadLink. Žr. $allThreadsLink.';
   }
 
@@ -13779,58 +15063,70 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsModerationVerificationTitle => 'Narių patvirtinimas';
 
   @override
-  String get guildSettingsModerationVerificationDescription => 'Pasirinkite, ką nariai turi turėti, kad galėtų rašyti žinutes ar siųsti tiesiogines žinutes bendruomenės nariams.';
+  String get guildSettingsModerationVerificationDescription =>
+      'Pasirinkite, ką nariai turi turėti, kad galėtų rašyti žinutes ar siųsti tiesiogines žinutes bendruomenės nariams.';
 
   @override
-  String get guildSettingsModerationVerificationRolesBypass => 'Nariai, turintys vaidmenis, gali apeiti šiuos patikrinimus. Viešosioms erdvėms rekomenduojame įjungti patvirtinimą.';
+  String get guildSettingsModerationVerificationRolesBypass =>
+      'Nariai, turintys vaidmenis, gali apeiti šiuos patikrinimus. Viešosioms erdvėms rekomenduojame įjungti patvirtinimą.';
 
   @override
-  String get guildSettingsModerationVerificationDiscoveryNote => 'Į skiltį „Naršyti“ įtrauktoms bendruomenėms būtinas bent el. pašto patvirtinimas. Kol jūsų bendruomenė įtraukta į skiltį „Naršyti“, negalite pasirinkti „Nėra“.';
+  String get guildSettingsModerationVerificationDiscoveryNote =>
+      'Į skiltį „Naršyti“ įtrauktoms bendruomenėms būtinas bent el. pašto patvirtinimas. Kol jūsų bendruomenė įtraukta į skiltį „Naršyti“, negalite pasirinkti „Nėra“.';
 
   @override
-  String get guildSettingsModerationMatureTitle => 'Brandus turinys ir įspėjimai apie turinį';
+  String get guildSettingsModerationMatureTitle =>
+      'Brandus turinys ir įspėjimai apie turinį';
 
   @override
-  String get guildSettingsModerationMatureSectionDescription => 'Konfigūruokite brandaus turinio žymėjimą ir pasirenkamus turinio įspėjimus nariams.';
+  String get guildSettingsModerationMatureSectionDescription =>
+      'Konfigūruokite brandaus turinio žymėjimą ir pasirenkamus turinio įspėjimus nariams.';
 
   @override
   String get guildSettingsModerationMatureToggle => 'Brandus turinys';
 
   @override
-  String get guildSettingsModerationMatureToggleDescription => 'Pažymėkite šią bendruomenę kaip turinčią brandaus turinio.';
+  String get guildSettingsModerationMatureToggleDescription =>
+      'Pažymėkite šią bendruomenę kaip turinčią brandaus turinio.';
 
   @override
   String get guildSettingsVerificationNone => 'Nėra';
 
   @override
-  String get guildSettingsVerificationNoneDescription => 'Patvirtinimas nereikalingas.';
+  String get guildSettingsVerificationNoneDescription =>
+      'Patvirtinimas nereikalingas.';
 
   @override
   String get guildSettingsVerificationLow => 'Žemas';
 
   @override
-  String get guildSettingsVerificationLowDescription => 'Reikalingas patvirtintas el. pašto adresas.';
+  String get guildSettingsVerificationLowDescription =>
+      'Reikalingas patvirtintas el. pašto adresas.';
 
   @override
   String get guildSettingsVerificationMedium => 'Vidutinis';
 
   @override
-  String get guildSettingsVerificationMediumDescription => 'Reikalingas patvirtintas el. pašto adresas ir paskyra, kuri yra bent 5 minučių senumo.';
+  String get guildSettingsVerificationMediumDescription =>
+      'Reikalingas patvirtintas el. pašto adresas ir paskyra, kuri yra bent 5 minučių senumo.';
 
   @override
   String get guildSettingsVerificationHigh => 'Aukštas';
 
   @override
-  String get guildSettingsVerificationHighDescription => 'Reikalingi visi vidutinio lygio reikalavimai ir narystė bendruomenėje bent 10 minučių.';
+  String get guildSettingsVerificationHighDescription =>
+      'Reikalingi visi vidutinio lygio reikalavimai ir narystė bendruomenėje bent 10 minučių.';
 
   @override
-  String get guildSettingsAuditLogDescription => 'Stebėkite moderatorių veiksmus visoje bendruomenėje.';
+  String get guildSettingsAuditLogDescription =>
+      'Stebėkite moderatorių veiksmus visoje bendruomenėje.';
 
   @override
   String get guildSettingsAuditLogEmpty => 'Kol kas nėra žurnalų';
 
   @override
-  String get guildSettingsAuditLogEmptyDescription => 'Čia bus rodomi moderavimo veiksmai ir bendruomenės pakeitimai.';
+  String get guildSettingsAuditLogEmptyDescription =>
+      'Čia bus rodomi moderavimo veiksmai ir bendruomenės pakeitimai.';
 
   @override
   String get guildSettingsAuditLogFilterAllUsers => 'Visi naudotojai';
@@ -13884,13 +15180,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get auditLogActionThreadDelete => 'Gija ištrinta';
 
   @override
-  String get auditLogActionChannelOverwriteCreate => 'Kanalo perrašymas pridėtas';
+  String get auditLogActionChannelOverwriteCreate =>
+      'Kanalo perrašymas pridėtas';
 
   @override
-  String get auditLogActionChannelOverwriteUpdate => 'Kanalo perrašymas atnaujintas';
+  String get auditLogActionChannelOverwriteUpdate =>
+      'Kanalo perrašymas atnaujintas';
 
   @override
-  String get auditLogActionChannelOverwriteDelete => 'Kanalo perrašymas pašalintas';
+  String get auditLogActionChannelOverwriteDelete =>
+      'Kanalo perrašymas pašalintas';
 
   @override
   String get auditLogActionMemberKick => 'Narys išmestas';
@@ -14017,7 +15316,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryChannelOverwriteCreateInChannel(String actor, String target, String channel) {
+  String auditLogSummaryChannelOverwriteCreateInChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor pridėjo kanalo leidimus $target kanale $channel.';
   }
 
@@ -14027,7 +15330,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryChannelOverwriteUpdateInChannel(String actor, String target, String channel) {
+  String auditLogSummaryChannelOverwriteUpdateInChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor atnaujino kanalo leidimus $target kanale $channel.';
   }
 
@@ -14037,7 +15344,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryChannelOverwriteDeleteInChannel(String actor, String target, String channel) {
+  String auditLogSummaryChannelOverwriteDeleteInChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor pašalino kanalo leidimus $target kanale $channel.';
   }
 
@@ -14082,7 +15393,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryMemberMoveToChannel(String actor, String target, String channel) {
+  String auditLogSummaryMemberMoveToChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor perkėlė $target į $channel.';
   }
 
@@ -14117,7 +15432,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryInviteCreateForChannel(String actor, String target, String channel) {
+  String auditLogSummaryInviteCreateForChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor sukūrė kvietimą $target kanalui $channel.';
   }
 
@@ -14127,7 +15446,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryInviteUpdateForChannel(String actor, String target, String channel) {
+  String auditLogSummaryInviteUpdateForChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor atnaujino kvietimą $target kanalui $channel.';
   }
 
@@ -14137,7 +15460,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryInviteDeleteForChannel(String actor, String target, String channel) {
+  String auditLogSummaryInviteDeleteForChannel(
+    String actor,
+    String target,
+    String channel,
+  ) {
     return '$actor ištrynė kvietimą $target kanalui $channel.';
   }
 
@@ -14207,12 +15534,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogSummaryMessageBulkDeleteInChannel(String actor, String channel) {
+  String auditLogSummaryMessageBulkDeleteInChannel(
+    String actor,
+    String channel,
+  ) {
     return '$actor ištrynė kelias žinutes kanale $channel.';
   }
 
   @override
-  String auditLogSummaryMessageBulkDeleteCountInChannel(String actor, int count, String channel) {
+  String auditLogSummaryMessageBulkDeleteCountInChannel(
+    String actor,
+    int count,
+    String channel,
+  ) {
     return '$actor ištrynė $count žinutes kanale $channel.';
   }
 
@@ -14242,7 +15576,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String auditLogChangeUpdatedFromTo(String field, String oldValue, String newValue) {
+  String auditLogChangeUpdatedFromTo(
+    String field,
+    String oldValue,
+    String newValue,
+  ) {
     return 'Atnaujinta $field iš $oldValue į $newValue.';
   }
 
@@ -14267,7 +15605,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get auditLogChangeUpdatedCommunityIcon => 'Bendruomenės piktograma atnaujinta.';
+  String get auditLogChangeUpdatedCommunityIcon =>
+      'Bendruomenės piktograma atnaujinta.';
 
   @override
   String get auditLogChangePausedInvites => 'Kvietimai pristabdyti.';
@@ -14276,34 +15615,44 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get auditLogChangeResumedInvites => 'Kvietimai vėl įjungti.';
 
   @override
-  String get auditLogChangeTurnedOnDetachedBanner => 'Įjungta atskirta reklamjuostė.';
+  String get auditLogChangeTurnedOnDetachedBanner =>
+      'Įjungta atskirta reklamjuostė.';
 
   @override
-  String get auditLogChangeTurnedOffDetachedBanner => 'Išjungta atskirta reklamjuostė.';
+  String get auditLogChangeTurnedOffDetachedBanner =>
+      'Išjungta atskirta reklamjuostė.';
 
   @override
-  String get auditLogChangeAllowedFlexibleChannelNames => 'Leidžiami lankstūs tekstinių kanalų pavadinimai.';
+  String get auditLogChangeAllowedFlexibleChannelNames =>
+      'Leidžiami lankstūs tekstinių kanalų pavadinimai.';
 
   @override
-  String get auditLogChangeDisallowedFlexibleChannelNames => 'Nebeleidžiami lankstūs tekstinių kanalų pavadinimai.';
+  String get auditLogChangeDisallowedFlexibleChannelNames =>
+      'Nebeleidžiami lankstūs tekstinių kanalų pavadinimai.';
 
   @override
-  String get auditLogChangeHidOwnerCrown => 'Paslėpta bendruomenės savininko karūna.';
+  String get auditLogChangeHidOwnerCrown =>
+      'Paslėpta bendruomenės savininko karūna.';
 
   @override
-  String get auditLogChangeShowedOwnerCrown => 'Bendruomenės savininko karūna vėl rodoma.';
+  String get auditLogChangeShowedOwnerCrown =>
+      'Bendruomenės savininko karūna vėl rodoma.';
 
   @override
-  String get auditLogChangeAllowedEmojiCloning => 'Leista kitiems klonuoti šios bendruomenės jaustukus.';
+  String get auditLogChangeAllowedEmojiCloning =>
+      'Leista kitiems klonuoti šios bendruomenės jaustukus.';
 
   @override
-  String get auditLogChangeStoppedEmojiCloning => 'Nebeleidžiama kitiems klonuoti šios bendruomenės jaustukų.';
+  String get auditLogChangeStoppedEmojiCloning =>
+      'Nebeleidžiama kitiems klonuoti šios bendruomenės jaustukų.';
 
   @override
-  String get auditLogChangeAllowedStickerCloning => 'Leista kitiems klonuoti šios bendruomenės lipdukus.';
+  String get auditLogChangeAllowedStickerCloning =>
+      'Leista kitiems klonuoti šios bendruomenės lipdukus.';
 
   @override
-  String get auditLogChangeStoppedStickerCloning => 'Nebeleidžiama kitiems klonuoti šios bendruomenės lipdukų.';
+  String get auditLogChangeStoppedStickerCloning =>
+      'Nebeleidžiama kitiems klonuoti šios bendruomenės lipdukų.';
 
   @override
   String auditLogChangeRenamedChannel(String name) {
@@ -14319,10 +15668,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get auditLogChangeEnabledMatureContent => 'Suaugusiųjų turinys įjungtas.';
+  String get auditLogChangeEnabledMatureContent =>
+      'Suaugusiųjų turinys įjungtas.';
 
   @override
-  String get auditLogChangeDisabledMatureContent => 'Suaugusiųjų turinys išjungtas.';
+  String get auditLogChangeDisabledMatureContent =>
+      'Suaugusiųjų turinys išjungtas.';
 
   @override
   String auditLogChangeSetNickname(String nickname) {
@@ -14370,13 +15721,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get auditLogChangeRoleEmojiRemoved => 'Pašalinta vaidmens piktograma';
 
   @override
-  String get auditLogChangeRoleIconSet => 'Nustatyta pasirinktinė vaidmens piktograma';
+  String get auditLogChangeRoleIconSet =>
+      'Nustatyta pasirinktinė vaidmens piktograma';
 
   @override
-  String get auditLogChangeRoleIconChanged => 'Pakeista pasirinktinė vaidmens piktograma';
+  String get auditLogChangeRoleIconChanged =>
+      'Pakeista pasirinktinė vaidmens piktograma';
 
   @override
-  String get auditLogChangeRoleIconRemoved => 'Pašalinta pasirinktinė vaidmens piktograma';
+  String get auditLogChangeRoleIconRemoved =>
+      'Pašalinta pasirinktinė vaidmens piktograma';
 
   @override
   String auditLogOptionChannel(String value) {
@@ -14416,16 +15770,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get auditLogOptionInviteNeverExpires => 'Šis kvietimas niekada nepasibaigs.';
+  String get auditLogOptionInviteNeverExpires =>
+      'Šis kvietimas niekada nepasibaigs.';
 
   @override
-  String get auditLogOptionTemporaryMembership => 'Suteikia laikinus narystės teises.';
+  String get auditLogOptionTemporaryMembership =>
+      'Suteikia laikinus narystės teises.';
 
   @override
-  String get auditLogOptionPermanentMembership => 'Suteikia nuolatinius narystės teises.';
+  String get auditLogOptionPermanentMembership =>
+      'Suteikia nuolatinius narystės teises.';
 
   @override
-  String get guildSettingsWebhooksDescription => 'Peržiūrėkite ir tvarkykite visus savo bendruomenėje sukonfigūruotus webhookus.';
+  String get guildSettingsWebhooksDescription =>
+      'Peržiūrėkite ir tvarkykite visus savo bendruomenėje sukonfigūruotus webhookus.';
 
   @override
   String get guildSettingsWebhooksEmpty => 'Nėra webhookų';
@@ -14444,13 +15802,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsWebhooksLoadFailedTitle => 'Nepavyko įkelti webhookų';
 
   @override
-  String get guildSettingsWebhooksLoadFailedDescription => 'Įkeliant webhookus įvyko klaida. Bandykite dar kartą.';
+  String get guildSettingsWebhooksLoadFailedDescription =>
+      'Įkeliant webhookus įvyko klaida. Bandykite dar kartą.';
 
   @override
   String get guildSettingsWebhooksUpdated => 'Webhookai atnaujinti';
 
   @override
-  String get guildSettingsWebhooksUpdateFailed => 'Nepavyko atnaujinti webhookų';
+  String get guildSettingsWebhooksUpdateFailed =>
+      'Nepavyko atnaujinti webhookų';
 
   @override
   String get guildSettingsUnknownChannel => 'Nežinomas kanalas';
@@ -14459,7 +15819,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsCopiedUrl => 'URL nukopijuotas į iškarpinę';
 
   @override
-  String get guildSettingsDiscoveryDescription => 'Įtraukite savo bendruomenę į skiltį „Naršyti“, kad kiti galėtų ją rasti ir prie jos prisijungti.';
+  String get guildSettingsDiscoveryDescription =>
+      'Įtraukite savo bendruomenę į skiltį „Naršyti“, kad kiti galėtų ją rasti ir prie jos prisijungti.';
 
   @override
   String get guildSettingsDiscoveryNotEnoughMembersTitle => 'Nepakanka narių';
@@ -14497,31 +15858,37 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsDiscoveryApprovedInfo => 'Jūsų bendruomenė įtraukta į skiltį „Naršyti“. Galite atnaujinti savo įrašo informaciją žemiau arba atšaukti, kad jį pašalintumėte.';
+  String get guildSettingsDiscoveryApprovedInfo =>
+      'Jūsų bendruomenė įtraukta į skiltį „Naršyti“. Galite atnaujinti savo įrašo informaciją žemiau arba atšaukti, kad jį pašalintumėte.';
 
   @override
-  String get guildSettingsDiscoveryPendingInfo => 'Jūsų paraiška laukia peržiūros. Vis dar galite atnaujinti savo įrašo informaciją arba atšaukti paraišką.';
+  String get guildSettingsDiscoveryPendingInfo =>
+      'Jūsų paraiška laukia peržiūros. Vis dar galite atnaujinti savo įrašo informaciją arba atšaukti paraišką.';
 
   @override
   String get guildSettingsDiscoveryCategory => 'Kategorija';
 
   @override
-  String get guildSettingsDiscoveryCategoryHelp => 'Pasirinkite kategoriją, kuri geriausiai apibūdina jūsų bendruomenę. Ją galite pakeisti bet kada.';
+  String get guildSettingsDiscoveryCategoryHelp =>
+      'Pasirinkite kategoriją, kuri geriausiai apibūdina jūsų bendruomenę. Ją galite pakeisti bet kada.';
 
   @override
   String get guildSettingsDiscoveryPrimaryLanguage => 'Pagrindinė kalba';
 
   @override
-  String get guildSettingsDiscoveryPrimaryLanguageHelp => 'Kalba, kuria kalba didžioji jūsų bendruomenės dalis. Ji naudojama rezultatams skiltyje „Naršyti“ filtruoti.';
+  String get guildSettingsDiscoveryPrimaryLanguageHelp =>
+      'Kalba, kuria kalba didžioji jūsų bendruomenės dalis. Ji naudojama rezultatams skiltyje „Naršyti“ filtruoti.';
 
   @override
   String get guildSettingsDiscoveryDescriptionField => 'Aprašymas';
 
   @override
-  String get guildSettingsDiscoveryDescriptionPlaceholder => 'Apibūdinkite, kam skirta jūsų bendruomenė';
+  String get guildSettingsDiscoveryDescriptionPlaceholder =>
+      'Apibūdinkite, kam skirta jūsų bendruomenė';
 
   @override
-  String get guildSettingsDiscoveryDescriptionRequired => 'Aprašymas yra privalomas.';
+  String get guildSettingsDiscoveryDescriptionRequired =>
+      'Aprašymas yra privalomas.';
 
   @override
   String guildSettingsDiscoveryDescriptionMinLength(int minLength) {
@@ -14542,7 +15909,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsDiscoveryTagsHint => 'Pridėkite žymą ir paspauskite Enter';
+  String get guildSettingsDiscoveryTagsHint =>
+      'Pridėkite žymą ir paspauskite Enter';
 
   @override
   String get guildSettingsDiscoveryAddTag => 'Pridėti';
@@ -14575,22 +15943,28 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsDiscoveryWithdraw => 'Atsiimti';
 
   @override
-  String get guildSettingsDiscoveryApplicationSent => 'Paraiška į skiltį „Naršyti“ išsiųsta';
+  String get guildSettingsDiscoveryApplicationSent =>
+      'Paraiška į skiltį „Naršyti“ išsiųsta';
 
   @override
-  String get guildSettingsDiscoveryListingUpdated => 'Įrašas skiltyje „Naršyti“ atnaujintas';
+  String get guildSettingsDiscoveryListingUpdated =>
+      'Įrašas skiltyje „Naršyti“ atnaujintas';
 
   @override
-  String get guildSettingsDiscoveryApplicationWithdrawn => 'Paraiška į skiltį „Naršyti“ atšaukta';
+  String get guildSettingsDiscoveryApplicationWithdrawn =>
+      'Paraiška į skiltį „Naršyti“ atšaukta';
 
   @override
-  String get guildSettingsDiscoveryWithdrawErrorTitle => 'Nepavyko atšaukti paraiškos';
+  String get guildSettingsDiscoveryWithdrawErrorTitle =>
+      'Nepavyko atšaukti paraiškos';
 
   @override
-  String get guildSettingsDiscoveryWithdrawErrorDescription => 'Bandyti dar kartą po akimirkos.';
+  String get guildSettingsDiscoveryWithdrawErrorDescription =>
+      'Bandyti dar kartą po akimirkos.';
 
   @override
-  String get guildSettingsMembersSearchHint => 'Ieškoti pagal naudotojo vardą arba ID';
+  String get guildSettingsMembersSearchHint =>
+      'Ieškoti pagal naudotojo vardą arba ID';
 
   @override
   String guildSettingsMembersResultsTitle(int count) {
@@ -14635,10 +16009,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildMembersFilterMemberSince => 'Filtruoti pagal narystės datą';
 
   @override
-  String get guildMembersFilterJoinedProduct => 'Filtruoti pagal paskyros sukūrimo datą';
+  String get guildMembersFilterJoinedProduct =>
+      'Filtruoti pagal paskyros sukūrimo datą';
 
   @override
-  String get guildMembersFilterJoinMethod => 'Filtruoti pagal prisijungimo būdą';
+  String get guildMembersFilterJoinMethod =>
+      'Filtruoti pagal prisijungimo būdą';
 
   @override
   String get guildMembersFilterRoles => 'Filtruoti pagal vaidmenis';
@@ -14689,7 +16065,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildMembersEmptySearch => 'Niekas neatitinka paieškos.';
 
   @override
-  String get guildMembersLoadError => 'Įkeliant narius įvyko klaida. Bandykite dar kartą vėliau.';
+  String get guildMembersLoadError =>
+      'Įkeliant narius įvyko klaida. Bandykite dar kartą vėliau.';
 
   @override
   String get guildMembersIndexing => 'Narių indeksavimas…';
@@ -14717,7 +16094,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildMembersJoinSourceBotInvite => 'Boto kvietimas';
 
   @override
-  String get guildMembersJoinSourcePlatformAdmin => 'Platformos administratorius';
+  String get guildMembersJoinSourcePlatformAdmin =>
+      'Platformos administratorius';
 
   @override
   String get guildMembersJoinSourceDiscovery => 'Naršyti';
@@ -14763,25 +16141,29 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsInvitesTitle => 'Kvietimai';
 
   @override
-  String get guildSettingsInvitesDescription => 'Peržiūrėkite visus šios bendruomenės kvietimus. Norėdami sukurti naują kvietimą, eikite į kanalą ir naudokite kvietimo mygtuką.';
+  String get guildSettingsInvitesDescription =>
+      'Peržiūrėkite visus šios bendruomenės kvietimus. Norėdami sukurti naują kvietimą, eikite į kanalą ir naudokite kvietimo mygtuką.';
 
   @override
   String get guildSettingsInvitesEmpty => 'Nėra kvietimo nuorodų';
 
   @override
-  String get guildSettingsInvitesEmptyDescription => 'Ši bendruomenė dar neturi jokių kvietimo nuorodų. Eikite į kanalą ir sukurkite kvietimą, kad pakviestumėte žmones.';
+  String get guildSettingsInvitesEmptyDescription =>
+      'Ši bendruomenė dar neturi jokių kvietimo nuorodų. Eikite į kanalą ir sukurkite kvietimą, kad pakviestumėte žmones.';
 
   @override
   String get guildSettingsInvitesLoadFailedTitle => 'Nepavyko įkelti kvietimų';
 
   @override
-  String get guildSettingsInvitesLoadFailedDescription => 'Įkeliant kvietimus įvyko klaida. Bandykite dar kartą.';
+  String get guildSettingsInvitesLoadFailedDescription =>
+      'Įkeliant kvietimus įvyko klaida. Bandykite dar kartą.';
 
   @override
   String get guildSettingsInvitesTryAgain => 'Bandyti dar kartą';
 
   @override
-  String get guildSettingsInvitesShowCreatedDate => 'Rodyti sukūrimo, o ne galiojimo datą';
+  String get guildSettingsInvitesShowCreatedDate =>
+      'Rodyti sukūrimo, o ne galiojimo datą';
 
   @override
   String get guildSettingsInvitesPauseInvites => 'Pristabdyti kvietimus';
@@ -14790,22 +16172,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsInvitesEnableInvites => 'Įjungti kvietimus';
 
   @override
-  String get guildSettingsInvitesPauseForCommunityTitle => 'Pristabdyti kvietimus į šią bendruomenę';
+  String get guildSettingsInvitesPauseForCommunityTitle =>
+      'Pristabdyti kvietimus į šią bendruomenę';
 
   @override
-  String get guildSettingsInvitesEnableForCommunityTitle => 'Įjungti kvietimus šiai bendruomenei';
+  String get guildSettingsInvitesEnableForCommunityTitle =>
+      'Įjungti kvietimus šiai bendruomenei';
 
   @override
-  String get guildSettingsInvitesPauseConfirmDescription => 'Pristabdyti kvietimus? Nauji naudotojai negalės prisijungti per kvietimo nuorodas, kol vėl jų neįjungsite. Esamiems nariams tai neturės įtakos.';
+  String get guildSettingsInvitesPauseConfirmDescription =>
+      'Pristabdyti kvietimus? Nauji naudotojai negalės prisijungti per kvietimo nuorodas, kol vėl jų neįjungsite. Esamiems nariams tai neturės įtakos.';
 
   @override
-  String get guildSettingsInvitesEnableConfirmDescription => 'Įjungti kvietimus? Naudotojai vėl galės prisijungti prie šios bendruomenės naudodami kvietimo nuorodas.';
+  String get guildSettingsInvitesEnableConfirmDescription =>
+      'Įjungti kvietimus? Naudotojai vėl galės prisijungti prie šios bendruomenės naudodami kvietimo nuorodas.';
 
   @override
   String get guildSettingsInvitesPause => 'Pristabdyti';
 
   @override
-  String get guildSettingsInvitesPausedForCommunity => 'Kvietimai šiai bendruomenei pristabdyti.';
+  String get guildSettingsInvitesPausedForCommunity =>
+      'Kvietimai šiai bendruomenei pristabdyti.';
 
   @override
   String guildSettingsInvitesPausedBecauseRaid(String productName) {
@@ -14849,13 +16236,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsInvitesRevoke => 'Atšaukti kvietimą';
 
   @override
-  String get guildSettingsInvitesRevokeFailedTitle => 'Nepavyko atšaukti kvietimo';
+  String get guildSettingsInvitesRevokeFailedTitle =>
+      'Nepavyko atšaukti kvietimo';
 
   @override
-  String get guildSettingsInvitesRevokeFailedDescription => 'Nuoroda gali vis dar veikti. Bandykite dar kartą po kurio laiko.';
+  String get guildSettingsInvitesRevokeFailedDescription =>
+      'Nuoroda gali vis dar veikti. Bandykite dar kartą po kurio laiko.';
 
   @override
-  String get guildSettingsBansDescription => 'Peržiūrėkite ir tvarkykite užblokuotus narius.';
+  String get guildSettingsBansDescription =>
+      'Peržiūrėkite ir tvarkykite užblokuotus narius.';
 
   @override
   String get guildSettingsBansSearchHint => 'Ieškoti užblokuotų narių';
@@ -14867,7 +16257,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsBanExpiresLabel => 'Baigiasi';
 
   @override
-  String get guildSettingsBansNoSearchResults => 'Nerasta užblokuotų narių, atitinkančių jūsų paiešką.';
+  String get guildSettingsBansNoSearchResults =>
+      'Nerasta užblokuotų narių, atitinkančių jūsų paiešką.';
 
   @override
   String get guildSettingsBanDetailsTitle => 'Užblokavimo informacija';
@@ -14901,13 +16292,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsDeleteCommunity => 'Ištrinti bendruomenę';
 
   @override
-  String get guildSettingsDeleteCommunityConfirm => 'Ar tikrai norite ištrinti šią bendruomenę? Šio veiksmo anuliuoti negalima. Visi kanalai, žinutės ir nustatymai bus visam laikui ištrinti.';
+  String get guildSettingsDeleteCommunityConfirm =>
+      'Ar tikrai norite ištrinti šią bendruomenę? Šio veiksmo anuliuoti negalima. Visi kanalai, žinutės ir nustatymai bus visam laikui ištrinti.';
 
   @override
   String get guildSettingsCommunityDeleted => 'Bendruomenė ištrinta';
 
   @override
-  String get guildSettingsDeleteCommunityFailed => 'Nepavyko ištrinti šios bendruomenės';
+  String get guildSettingsDeleteCommunityFailed =>
+      'Nepavyko ištrinti šios bendruomenės';
 
   @override
   String get guildSettingsCategoryExpressions => 'Išraiškos';
@@ -14925,7 +16318,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsOverviewBrandingTitle => 'Prekės ženklas';
 
   @override
-  String get guildSettingsOverviewBrandingDescription => 'Atnaujinkite savo piktogramą, pavadinimą, reklamjuostę ir kvietimo foną';
+  String get guildSettingsOverviewBrandingDescription =>
+      'Atnaujinkite savo piktogramą, pavadinimą, reklamjuostę ir kvietimo foną';
 
   @override
   String get guildSettingsOverviewBannerUpload => 'Įkelti reklamjuostę';
@@ -14934,31 +16328,38 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsOverviewIdleTitle => 'Neaktyvumo nustatymai';
 
   @override
-  String get guildSettingsOverviewIdleDescription => 'Konfigūruokite AFK kanalą ir laiko intervalą';
+  String get guildSettingsOverviewIdleDescription =>
+      'Konfigūruokite AFK kanalą ir laiko intervalą';
 
   @override
   String get guildSettingsOverviewSystemTitle => 'Sistema ir pasveikinimas';
 
   @override
-  String get guildSettingsOverviewSystemDescription => 'Pasirinkite sistemos ir sveikinimo pranešimų paskirties vietą';
+  String get guildSettingsOverviewSystemDescription =>
+      'Pasirinkite sistemos ir sveikinimo pranešimų paskirties vietą';
 
   @override
-  String get guildSettingsOverviewNotificationsTitle => 'Numatytieji pranešimai';
+  String get guildSettingsOverviewNotificationsTitle =>
+      'Numatytieji pranešimai';
 
   @override
-  String get guildSettingsOverviewNotificationsLargeGuild => 'Bendruomenėms, turinčioms daugiau nei 250 narių, priverstinai nustatomas „tik paminėjimai“ režimas. Jūsų originalus nustatymas išsaugomas ir bus atkurtas, jei bendruomenės narių skaičius nukris žemiau 250.';
+  String get guildSettingsOverviewNotificationsLargeGuild =>
+      'Bendruomenėms, turinčioms daugiau nei 250 narių, priverstinai nustatomas „tik paminėjimai“ režimas. Jūsų originalus nustatymas išsaugomas ir bus atkurtas, jei bendruomenės narių skaičius nukris žemiau 250.';
 
   @override
-  String get guildSettingsOverviewFlexibleNames => 'Leisti lanksčius teksto kanalo pavadinimus';
+  String get guildSettingsOverviewFlexibleNames =>
+      'Leisti lanksčius teksto kanalo pavadinimus';
 
   @override
-  String get guildSettingsOverviewHideOwnerCrown => 'Slėpti bendruomenės savininko karūną';
+  String get guildSettingsOverviewHideOwnerCrown =>
+      'Slėpti bendruomenės savininko karūną';
 
   @override
   String get guildSettingsOverviewDetachedBanner => 'Atskirta reklamjuostė';
 
   @override
-  String get guildSettingsOverviewDetachedBannerHint => 'Reklamjuostė rodoma atskiroje skiltyje po bendruomenės antrašte.';
+  String get guildSettingsOverviewDetachedBannerHint =>
+      'Reklamjuostė rodoma atskiroje skiltyje po bendruomenės antrašte.';
 
   @override
   String get guildSettingsOverviewUploadIcon => 'Įkelti piktogramą';
@@ -14970,13 +16371,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsOverviewSplashTitle => 'Kvietimo fonas';
 
   @override
-  String get guildSettingsOverviewEmbedSplashTitle => 'Pokalbio įterpties fonas';
+  String get guildSettingsOverviewEmbedSplashTitle =>
+      'Pokalbio įterpties fonas';
 
   @override
   String get guildSettingsOverviewUploadBackground => 'Įkelti foną';
 
   @override
-  String get guildSettingsOverviewNoCommunityBanner => 'Nėra bendruomenės reklamjuostės';
+  String get guildSettingsOverviewNoCommunityBanner =>
+      'Nėra bendruomenės reklamjuostės';
 
   @override
   String get guildSettingsOverviewNoInviteBackground => 'Nėra kvietimo fono';
@@ -14985,16 +16388,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsOverviewInvitePreviewTitle => 'Peržiūra';
 
   @override
-  String get guildSettingsOverviewInvitePreviewHint => 'Peržiūrėkite, kaip jūsų kvietimas atrodo lankytojams.';
+  String get guildSettingsOverviewInvitePreviewHint =>
+      'Peržiūrėkite, kaip jūsų kvietimas atrodo lankytojams.';
 
   @override
-  String get guildSettingsOverviewTextChannelNamesTitle => 'Teksto kanalų pavadinimai';
+  String get guildSettingsOverviewTextChannelNamesTitle =>
+      'Teksto kanalų pavadinimai';
 
   @override
-  String get guildSettingsOverviewOwnerCrownTitle => 'Bendruomenės savininko karūna';
+  String get guildSettingsOverviewOwnerCrownTitle =>
+      'Bendruomenės savininko karūna';
 
   @override
-  String get guildSettingsOverviewOwnerCrownDescription => 'Nustatykite, ar šalia bendruomenės savininko bus rodoma karūnos piktograma';
+  String get guildSettingsOverviewOwnerCrownDescription =>
+      'Nustatykite, ar šalia bendruomenės savininko bus rodoma karūnos piktograma';
 
   @override
   String get guildSettingsSplashCardAlignment => 'Kortelės lygiavimas';
@@ -15009,7 +16416,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsSplashAlignmentRight => 'Dešinė';
 
   @override
-  String get guildSettingsSplashAlignmentHint => 'Taikoma tik plačiuose ekranuose.';
+  String get guildSettingsSplashAlignmentHint =>
+      'Taikoma tik plačiuose ekranuose.';
 
   @override
   String get permissionReadMessageHistory => 'Skaityti žinučių istoriją';
@@ -15025,40 +16433,50 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsOverviewMessageHistoryOpen => 'Atidaryti žinučių istorijos slenkstį';
+  String get guildSettingsOverviewMessageHistoryOpen =>
+      'Atidaryti žinučių istorijos slenkstį';
 
   @override
-  String get guildSettingsMessageHistoryThresholdTitle => 'Žinučių istorijos slenkstis';
+  String get guildSettingsMessageHistoryThresholdTitle =>
+      'Žinučių istorijos slenkstis';
 
   @override
-  String get guildSettingsMessageHistoryThresholdEnable => 'Įjungti žinučių istorijos ribą';
+  String get guildSettingsMessageHistoryThresholdEnable =>
+      'Įjungti žinučių istorijos ribą';
 
   @override
   String get guildSettingsMessageHistoryThresholdDate => 'Ribinė data';
 
   @override
-  String get guildSettingsMessageHistoryThresholdDateHint => 'Nariai be leidimo Skaityti žinučių istoriją gali matyti po šios datos siųstas žinutes.';
+  String get guildSettingsMessageHistoryThresholdDateHint =>
+      'Nariai be leidimo Skaityti žinučių istoriją gali matyti po šios datos siųstas žinutes.';
 
   @override
-  String get guildSettingsMessageHistoryThresholdUpdated => 'Žinučių istorijos slenkstis atnaujintas';
+  String get guildSettingsMessageHistoryThresholdUpdated =>
+      'Žinučių istorijos slenkstis atnaujintas';
 
   @override
-  String get guildSettingsOverviewFlexibleNamesHint => 'Teksto kanalų pavadinimuose leisti didžiąsias raides ir tarpus. Išjungus pavadinimai bus tik mažosiomis raidėmis su brūkšneliais ir apatiniais brūkšniais.';
+  String get guildSettingsOverviewFlexibleNamesHint =>
+      'Teksto kanalų pavadinimuose leisti didžiąsias raides ir tarpus. Išjungus pavadinimai bus tik mažosiomis raidėmis su brūkšneliais ir apatiniais brūkšniais.';
 
   @override
-  String get guildSettingsOverviewHideOwnerCrownHint => 'Savininko karūnos piktograma bus paslėpta visose vietose.';
+  String get guildSettingsOverviewHideOwnerCrownHint =>
+      'Savininko karūnos piktograma bus paslėpta visose vietose.';
 
   @override
-  String get guildSettingsAnimatedIconRequiresFeature => 'Animuotoms piktogramoms reikia „Animated Icon“ bendruomenės funkcijos.';
+  String get guildSettingsAnimatedIconRequiresFeature =>
+      'Animuotoms piktogramoms reikia „Animated Icon“ bendruomenės funkcijos.';
 
   @override
-  String get guildSettingsAnimatedBannerRequiresFeature => 'Animuotiems reklaminiams skydeliams reikia „Animated Banner“ bendruomenės funkcijos.';
+  String get guildSettingsAnimatedBannerRequiresFeature =>
+      'Animuotiems reklaminiams skydeliams reikia „Animated Banner“ bendruomenės funkcijos.';
 
   @override
   String get guildSettingsAfkChannel => 'AFK / neaktyvus kanalas';
 
   @override
-  String get guildSettingsAfkChannelHint => 'Perkelti narius į šį kanalą, kai jie yra AFK.';
+  String get guildSettingsAfkChannelHint =>
+      'Perkelti narius į šį kanalą, kai jie yra AFK.';
 
   @override
   String get guildSettingsNoAfkChannel => 'Nėra AFK kanalo';
@@ -15090,7 +16508,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsSystemChannel => 'Paskirties kanalas';
 
   @override
-  String get guildSettingsSystemChannelHint => 'Sveikinimo ir sistemos žinutės bus rodomos čia.';
+  String get guildSettingsSystemChannelHint =>
+      'Sveikinimo ir sistemos žinutės bus rodomos čia.';
 
   @override
   String get guildSettingsNoSystemChannel => 'Nėra sistemos kanalo';
@@ -15099,79 +16518,96 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsHideJoinMessages => 'Slėpti prisijungimo pranešimus';
 
   @override
-  String get guildSettingsHideJoinMessagesHint => 'Sutrikdo prisijungimo žinutes tiksliniame kanale.';
+  String get guildSettingsHideJoinMessagesHint =>
+      'Sutrikdo prisijungimo žinutes tiksliniame kanale.';
 
   @override
-  String get guildSettingsDefaultNotifications => 'Numatytieji pranešimų nustatymai';
+  String get guildSettingsDefaultNotifications =>
+      'Numatytieji pranešimų nustatymai';
 
   @override
   String get guildSettingsNotificationsAll => 'Visos žinutės';
 
   @override
-  String get guildSettingsNotificationsAllDescription => 'Gauti pranešimus apie visas žinutes';
+  String get guildSettingsNotificationsAllDescription =>
+      'Gauti pranešimus apie visas žinutes';
 
   @override
   String get guildSettingsNotificationsMentions => 'Tik paminėjimai';
 
   @override
-  String get guildSettingsNotificationsMentionsDescription => 'Gauti pranešimus tik apie paminėjimus';
+  String get guildSettingsNotificationsMentionsDescription =>
+      'Gauti pranešimus tik apie paminėjimus';
 
   @override
-  String get guildSettingsOverviewSplashUploadHint => 'JPEG, PNG, WebP, AVIF. Maks. 10 MB. Minimalus: 960×540px (16:9)';
+  String get guildSettingsOverviewSplashUploadHint =>
+      'JPEG, PNG, WebP, AVIF. Maks. 10 MB. Minimalus: 960×540px (16:9)';
 
   @override
-  String get guildSettingsOverviewEmbedSplashUploadHint => 'JPEG, PNG, WebP, AVIF. Maks. 10 MB. Minimalus: 960×540px (16:9). Rodyti kvietimų įterpimuose pokalbiuose.';
+  String get guildSettingsOverviewEmbedSplashUploadHint =>
+      'JPEG, PNG, WebP, AVIF. Maks. 10 MB. Minimalus: 960×540px (16:9). Rodyti kvietimų įterpimuose pokalbiuose.';
 
   @override
   String get guildSettingsModerationContentFilterTitle => 'Turinio filtravimas';
 
   @override
-  String get guildSettingsModerationContentFilterDescription => 'Automatiškai tikrinti žinutes dėl nepadoraus turinio kanaluose, kurie nepažymėti kaip skirti brandžiam turiniui.';
+  String get guildSettingsModerationContentFilterDescription =>
+      'Automatiškai tikrinti žinutes dėl nepadoraus turinio kanaluose, kurie nepažymėti kaip skirti brandžiam turiniui.';
 
   @override
-  String get guildSettingsModerationContentFilterDiscoveryNote => 'Į skiltį „Naršyti“ įtrauktos bendruomenės privalo tikrinti visų narių žinutes. Kol jūsų bendruomenė įtraukta į skiltį „Naršyti“, šio nustatymo pakeisti negalite.';
+  String get guildSettingsModerationContentFilterDiscoveryNote =>
+      'Į skiltį „Naršyti“ įtrauktos bendruomenės privalo tikrinti visų narių žinutes. Kol jūsų bendruomenė įtraukta į skiltį „Naršyti“, šio nustatymo pakeisti negalite.';
 
   @override
   String get guildSettingsContentFilterOff => 'Išjungta';
 
   @override
-  String get guildSettingsContentFilterOffDescription => 'Leisti bendruomenei moderuoti save';
+  String get guildSettingsContentFilterOffDescription =>
+      'Leisti bendruomenei moderuoti save';
 
   @override
   String get guildSettingsContentFilterNoRole => 'Filtruoti narius be vaidmenų';
 
   @override
-  String get guildSettingsContentFilterNoRoleDescription => 'Rekomenduojama daugumai bendruomenių';
+  String get guildSettingsContentFilterNoRoleDescription =>
+      'Rekomenduojama daugumai bendruomenių';
 
   @override
   String get guildSettingsContentFilterAll => 'Filtruoti visus';
 
   @override
-  String get guildSettingsContentFilterAllDescription => 'Didžiausia apsauga šeimai tinkamoms erdvėms';
+  String get guildSettingsContentFilterAllDescription =>
+      'Didžiausia apsauga šeimai tinkamoms erdvėms';
 
   @override
   String get guildSettingsContentWarningToggle => 'Rodyti įspėjimą apie turinį';
 
   @override
-  String get guildSettingsContentWarningToggleDescription => 'Įjungia sutikimo raginimą prieš įeinant į bet kurį kanalą.';
+  String get guildSettingsContentWarningToggleDescription =>
+      'Įjungia sutikimo raginimą prieš įeinant į bet kurį kanalą.';
 
   @override
-  String get guildSettingsContentWarningText => 'Pasirinktinis įspėjimo tekstas';
+  String get guildSettingsContentWarningText =>
+      'Pasirinktinis įspėjimo tekstas';
 
   @override
-  String get guildSettingsContentWarningTextPlaceholder => 'Čia yra jautraus turinio.';
+  String get guildSettingsContentWarningTextPlaceholder =>
+      'Čia yra jautraus turinio.';
 
   @override
   String get guildSettingsModeration2faTitle => '2FA reikalavimas';
 
   @override
-  String get guildSettingsModeration2faDescription => 'Reikalauti dviejų veiksnių autentifikavimo iš moderatorių prieš jiems leidžiant blokuoti, šalinti, laikinai stabdyti ar naikinti žinutes.';
+  String get guildSettingsModeration2faDescription =>
+      'Reikalauti dviejų veiksnių autentifikavimo iš moderatorių prieš jiems leidžiant blokuoti, šalinti, laikinai stabdyti ar naikinti žinutes.';
 
   @override
-  String get guildSettingsModeration2faSwitchLabel => 'Reikalauti 2FA moderavimo veiksmams';
+  String get guildSettingsModeration2faSwitchLabel =>
+      'Reikalauti 2FA moderavimo veiksmams';
 
   @override
-  String get guildSettingsModeration2faEnableFirstTooltip => 'Norėdami pakeisti šį nustatymą, įjunkite dviejų veiksnių autentifikavimą savo paskyroje';
+  String get guildSettingsModeration2faEnableFirstTooltip =>
+      'Norėdami pakeisti šį nustatymą, įjunkite dviejų veiksnių autentifikavimą savo paskyroje';
 
   @override
   String get guildSettingsEmojiSearchHint => 'Ieškoti jaustukų';
@@ -15186,13 +16622,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsEmojiDropZone => 'Nuvilkite jaustukų failus čia';
 
   @override
-  String get guildSettingsEmojiLoadFailed => 'Nepavyko įkelti jaustukų. Bandykite dar kartą vėliau.';
+  String get guildSettingsEmojiLoadFailed =>
+      'Nepavyko įkelti jaustukų. Bandykite dar kartą vėliau.';
 
   @override
-  String get guildSettingsEmojiSearchEmpty => 'Nerasta jaustukų, atitinkančių jūsų paiešką.';
+  String get guildSettingsEmojiSearchEmpty =>
+      'Nerasta jaustukų, atitinkančių jūsų paiešką.';
 
   @override
-  String get guildSettingsEmojiSlotsFull => 'Pasiekėte didžiausią jaustukų skaičių. Ištrinkite kai kuriuos esamus jaustukus, kad atlaisvintumėte vietos.';
+  String get guildSettingsEmojiSlotsFull =>
+      'Pasiekėte didžiausią jaustukų skaičių. Ištrinkite kai kuriuos esamus jaustukus, kad atlaisvintumėte vietos.';
 
   @override
   String guildSettingsEmojiUploadRequirements(String maxSize) {
@@ -15200,13 +16639,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsEmojiSomeFailedTitle => 'Kai kurių jaustukų nepavyko pridėti';
+  String get guildSettingsEmojiSomeFailedTitle =>
+      'Kai kurių jaustukų nepavyko pridėti';
 
   @override
   String get guildSettingsEmojiRenameTitle => 'Pervadinti jaustuką';
 
   @override
-  String get guildSettingsEmojiRenameHint => '2–32 simboliai, raidės, skaičiai, pabraukimai.';
+  String get guildSettingsEmojiRenameHint =>
+      '2–32 simboliai, raidės, skaičiai, pabraukimai.';
 
   @override
   String get guildSettingsEmojiColumnName => 'Pavadinimas';
@@ -15223,34 +16664,44 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsEmojiPurgeLabel => 'Išvalyti šį jaustuką iš saugyklos ir CDN';
+  String get guildSettingsEmojiPurgeLabel =>
+      'Išvalyti šį jaustuką iš saugyklos ir CDN';
 
   @override
-  String get guildSettingsEmojiNameTooShort => 'Jaustuko pavadinimas turi būti bent 2 simbolių ilgio';
+  String get guildSettingsEmojiNameTooShort =>
+      'Jaustuko pavadinimas turi būti bent 2 simbolių ilgio';
 
   @override
-  String get guildSettingsEmojiNameTooLong => 'Jaustuko pavadinimas turi būti ne ilgesnis nei 32 simboliai';
+  String get guildSettingsEmojiNameTooLong =>
+      'Jaustuko pavadinimas turi būti ne ilgesnis nei 32 simboliai';
 
   @override
-  String get guildSettingsEmojiInvalidNameTitle => 'Neteisingas jaustuko pavadinimas';
+  String get guildSettingsEmojiInvalidNameTitle =>
+      'Neteisingas jaustuko pavadinimas';
 
   @override
-  String get guildSettingsEmojiRenameFailedTitle => 'Nepavyko pervadinti šio jaustuko';
+  String get guildSettingsEmojiRenameFailedTitle =>
+      'Nepavyko pervadinti šio jaustuko';
 
   @override
-  String get guildSettingsEmojiDeleteFailedTitle => 'Nepavyko ištrinti šio jaustuko';
+  String get guildSettingsEmojiDeleteFailedTitle =>
+      'Nepavyko ištrinti šio jaustuko';
 
   @override
-  String get guildSettingsCloneEmojiTitle => 'Leisti kitiems klonuoti jūsų jaustukus';
+  String get guildSettingsCloneEmojiTitle =>
+      'Leisti kitiems klonuoti jūsų jaustukus';
 
   @override
-  String get guildSettingsCloneEmojiDescription => 'Kai įjungta, kitų bendruomenių nariai gali naudoti programėlės \"Klonuoti\" nuorodą vienu spustelėjimu jūsų pasirinktiniams jaustukams. Tai netrukdo jiems išsaugoti paveikslėlio ir įkelti jį patiems.';
+  String get guildSettingsCloneEmojiDescription =>
+      'Kai įjungta, kitų bendruomenių nariai gali naudoti programėlės \"Klonuoti\" nuorodą vienu spustelėjimu jūsų pasirinktiniams jaustukams. Tai netrukdo jiems išsaugoti paveikslėlio ir įkelti jį patiems.';
 
   @override
-  String get guildSettingsCloneStickerTitle => 'Leisti kitiems klonuoti jūsų lipdukus';
+  String get guildSettingsCloneStickerTitle =>
+      'Leisti kitiems klonuoti jūsų lipdukus';
 
   @override
-  String get guildSettingsCloneStickerDescription => 'Kai įjungta, kitų bendruomenių nariai gali naudoti programėlės \"Klonuoti\" nuorodą vienu paspaudimu jūsų pasirinktiniams lipdukams. Tai netrukdo jiems išsaugoti paveikslėlio ir įkelti jį patiems.';
+  String get guildSettingsCloneStickerDescription =>
+      'Kai įjungta, kitų bendruomenių nariai gali naudoti programėlės \"Klonuoti\" nuorodą vienu paspaudimu jūsų pasirinktiniams lipdukams. Tai netrukdo jiems išsaugoti paveikslėlio ir įkelti jį patiems.';
 
   @override
   String guildSettingsClonePermissionHint(String permission) {
@@ -15258,10 +16709,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsCloneEmojiUpdateFailed => 'Nepavyko atnaujinti jaustukų klonavimo';
+  String get guildSettingsCloneEmojiUpdateFailed =>
+      'Nepavyko atnaujinti jaustukų klonavimo';
 
   @override
-  String get guildSettingsCloneStickerUpdateFailed => 'Nepavyko atnaujinti lipdukų klonavimo';
+  String get guildSettingsCloneStickerUpdateFailed =>
+      'Nepavyko atnaujinti lipdukų klonavimo';
 
   @override
   String guildSettingsNonAnimatedEmoji(int count) {
@@ -15283,7 +16736,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsStickerUploadTitle => 'Įkelti lipduką';
 
   @override
-  String get guildSettingsStickerDropZone => 'Nuvilkite lipduko failą čia (po vieną)';
+  String get guildSettingsStickerDropZone =>
+      'Nuvilkite lipduko failą čia (po vieną)';
 
   @override
   String get guildSettingsStickerDensity => 'Lipdukų tankis';
@@ -15298,13 +16752,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsStickersLoadFailedTitle => 'Nepavyko įkelti lipdukų';
 
   @override
-  String get guildSettingsStickersLoadFailedBody => 'Įkeliant lipdukus įvyko klaida. Bandykite dar kartą.';
+  String get guildSettingsStickersLoadFailedBody =>
+      'Įkeliant lipdukus įvyko klaida. Bandykite dar kartą.';
 
   @override
-  String get guildSettingsStickersSearchEmpty => 'Nerasta lipdukų, atitinkančių jūsų paiešką.';
+  String get guildSettingsStickersSearchEmpty =>
+      'Nerasta lipdukų, atitinkančių jūsų paiešką.';
 
   @override
-  String get guildSettingsStickerSlotsFull => 'Pasiekėte didžiausią lipdukų skaičių. Ištrinkite esamus lipdukus, kad atlaisvintumėte vietos.';
+  String get guildSettingsStickerSlotsFull =>
+      'Pasiekėte didžiausią lipdukų skaičių. Ištrinkite esamus lipdukus, kad atlaisvintumėte vietos.';
 
   @override
   String guildSettingsStickerUploadRequirements(String maxSize) {
@@ -15344,16 +16801,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildSettingsStickerNameRequired => 'Būtina nurodyti pavadinimą';
 
   @override
-  String get guildSettingsStickerNameTooShort => 'Pavadinimas turi būti bent 2 simbolių ilgio';
+  String get guildSettingsStickerNameTooShort =>
+      'Pavadinimas turi būti bent 2 simbolių ilgio';
 
   @override
-  String get guildSettingsStickerNameTooLong => 'Pavadinimas turi būti ne ilgesnis nei 30 simbolių';
+  String get guildSettingsStickerNameTooLong =>
+      'Pavadinimas turi būti ne ilgesnis nei 30 simbolių';
 
   @override
-  String get guildSettingsStickerDescriptionTooLong => 'Aprašymas turi būti ne ilgesnis nei 500 simbolių';
+  String get guildSettingsStickerDescriptionTooLong =>
+      'Aprašymas turi būti ne ilgesnis nei 500 simbolių';
 
   @override
-  String get guildSettingsStickerCreateFailedTitle => 'Nepavyko sukurti šio lipduko';
+  String get guildSettingsStickerCreateFailedTitle =>
+      'Nepavyko sukurti šio lipduko';
 
   @override
   String get guildSettingsStickerDeleteTitle => 'Ištrinti lipduką';
@@ -15364,10 +16825,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get guildSettingsStickerPurgeLabel => 'Išvalyti šį lipduką iš saugyklos ir CDN';
+  String get guildSettingsStickerPurgeLabel =>
+      'Išvalyti šį lipduką iš saugyklos ir CDN';
 
   @override
-  String get guildSettingsStickerDeleteFailedTitle => 'Nepavyko ištrinti šios etiketės';
+  String get guildSettingsStickerDeleteFailedTitle =>
+      'Nepavyko ištrinti šios etiketės';
 
   @override
   String guildSettingsWebhooksInfo(String channelSettingsPath) {
@@ -15414,7 +16877,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get createDmSelectFriends => 'Pasirinkite draugus';
 
   @override
-  String get createDmChooseFriendsSubtitle => 'Pasirinkite draugus, kuriems norite parašyti.';
+  String get createDmChooseFriendsSubtitle =>
+      'Pasirinkite draugus, kuriems norite parašyti.';
 
   @override
   String get createDmSearchFriends => 'Ieškoti draugų';
@@ -15426,10 +16890,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get createDmNoFriendsYet => 'Dar neturite draugų';
 
   @override
-  String get createDmClaimToStartDms => 'Norėdami rašyti tiesiogines žinutes, užregistruokite paskyrą.';
+  String get createDmClaimToStartDms =>
+      'Norėdami rašyti tiesiogines žinutes, užregistruokite paskyrą.';
 
   @override
-  String get createDmVerifyToStartDms => 'Patvirtinkite el. paštą, kad galėtumėte pradėti tiesioginius pokalbius.';
+  String get createDmVerifyToStartDms =>
+      'Patvirtinkite el. paštą, kad galėtumėte pradėti tiesioginius pokalbius.';
 
   @override
   String get createDmVerifyYourEmail => 'Patvirtinkite savo el. paštą';
@@ -15454,19 +16920,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get createDmDuplicateGroupDescription => 'Jau turite grupę su šiais naudotojais. Ar tikrai norite sukurti naują? Tai irgi gerai!';
+  String get createDmDuplicateGroupDescription =>
+      'Jau turite grupę su šiais naudotojais. Ar tikrai norite sukurti naują? Tai irgi gerai!';
 
   @override
   String get createDmNoActivityYet => 'Dar nėra veiklos';
 
   @override
-  String get createDmSomeUsersCantBeAdded => 'Kai kurių naudotojų negalima pridėti';
+  String get createDmSomeUsersCantBeAdded =>
+      'Kai kurių naudotojų negalima pridėti';
 
   @override
   String get createDmCreateWithoutThem => 'Kurti be jų';
 
   @override
-  String get createDmUnaddableIntro => 'Šių žmonių negalima pridėti prie šios grupės DM:';
+  String get createDmUnaddableIntro =>
+      'Šių žmonių negalima pridėti prie šios grupės DM:';
 
   @override
   String createDmUnaddableProceed(int count) {
@@ -15474,19 +16943,22 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get createDmUnaddableNoneRemaining => 'Nebėra gavėjų, su kuriais būtų galima sukurti grupės DM.';
+  String get createDmUnaddableNoneRemaining =>
+      'Nebėra gavėjų, su kuriais būtų galima sukurti grupės DM.';
 
   @override
   String get createDmUnaddableUserNotFound => 'Naudotojas nerastas';
 
   @override
-  String get createDmUnaddableBlocked => 'Negalite siųsti žinučių šiam naudotojui';
+  String get createDmUnaddableBlocked =>
+      'Negalite siųsti žinučių šiam naudotojui';
 
   @override
   String get createDmUnaddableNotFriends => 'Nėra jūsų draugų sąraše';
 
   @override
-  String get createDmUnaddableGroupDisabled => 'Neleidžia pridėti prie grupės DM';
+  String get createDmUnaddableGroupDisabled =>
+      'Neleidžia pridėti prie grupės DM';
 
   @override
   String get dmListMessagesTitle => 'Žinutės';
@@ -15522,7 +16994,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindSectionMisc => 'Įvairūs';
 
   @override
-  String get keybindActionShowShortcutsList => 'Rodyti sparčiųjų klavišų sąrašą';
+  String get keybindActionShowShortcutsList =>
+      'Rodyti sparčiųjų klavišų sąrašą';
 
   @override
   String get keybindActionCopyText => 'Kopijuoti tekstą';
@@ -15540,28 +17013,36 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionSwitchChannels => 'Perjungti kanalus';
 
   @override
-  String get keybindActionHistoryBack => 'Grįžti atgal peržiūrėtų kanalų istorijoje';
+  String get keybindActionHistoryBack =>
+      'Grįžti atgal peržiūrėtų kanalų istorijoje';
 
   @override
-  String get keybindActionHistoryForward => 'Eiti pirmyn peržiūrėtų kanalų istorijoje';
+  String get keybindActionHistoryForward =>
+      'Eiti pirmyn peržiūrėtų kanalų istorijoje';
 
   @override
-  String get keybindActionJumpUnreadChannels => 'Pereiti tarp neskaitytų kanalų';
+  String get keybindActionJumpUnreadChannels =>
+      'Pereiti tarp neskaitytų kanalų';
 
   @override
-  String get keybindActionJumpMentionChannels => 'Pereiti tarp neskaitytų kanalų su paminėjimais';
+  String get keybindActionJumpMentionChannels =>
+      'Pereiti tarp neskaitytų kanalų su paminėjimais';
 
   @override
-  String get keybindActionJumpCurrentCall => 'Pereiti prie dabartinio skambučio';
+  String get keybindActionJumpCurrentCall =>
+      'Pereiti prie dabartinio skambučio';
 
   @override
-  String get keybindActionToggleLastGuildDms => 'Perjungti tarp paskutinės bendruomenės ir tiesioginių žinučių';
+  String get keybindActionToggleLastGuildDms =>
+      'Perjungti tarp paskutinės bendruomenės ir tiesioginių žinučių';
 
   @override
-  String get keybindActionPreviousCommunityOrDms => 'Perjungti į ankstesnę bendruomenę arba tiesiogines žinutes';
+  String get keybindActionPreviousCommunityOrDms =>
+      'Perjungti į ankstesnę bendruomenę arba tiesiogines žinutes';
 
   @override
-  String get keybindActionNextCommunityOrDms => 'Perjungti į kitą bendruomenę arba tiesiogines žinutes';
+  String get keybindActionNextCommunityOrDms =>
+      'Perjungti į kitą bendruomenę arba tiesiogines žinutes';
 
   @override
   String get keybindActionGoToDms => 'Eiti į tiesiogines žinutes';
@@ -15591,10 +17072,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionGoToEighthCommunity => 'Eiti į aštuntą bendruomenę';
 
   @override
-  String get keybindActionToggleQuickSwitcher => 'Perjungti greitąjį perjungiklį';
+  String get keybindActionToggleQuickSwitcher =>
+      'Perjungti greitąjį perjungiklį';
 
   @override
-  String get keybindActionCreateOrJoinCommunity => 'Sukurti bendruomenę arba prie jos prisijungti';
+  String get keybindActionCreateOrJoinCommunity =>
+      'Sukurti bendruomenę arba prie jos prisijungti';
 
   @override
   String get keybindActionStartDragAndDrop => 'Pradėti vilkti ir mesti';
@@ -15609,7 +17092,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionCancel => 'Atšaukti';
 
   @override
-  String get keybindActionMarkCommunityRead => 'Pažymėti bendruomenę kaip perskaitytą';
+  String get keybindActionMarkCommunityRead =>
+      'Pažymėti bendruomenę kaip perskaitytą';
 
   @override
   String get keybindActionMarkChannelRead => 'Pažymėti kanalą kaip perskaitytą';
@@ -15624,16 +17108,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionToggleInbox => 'Perjungti gautuosius';
 
   @override
-  String get keybindActionMarkTopInboxRead => 'Pažymėti viršutinį gautųjų kanalą kaip perskaitytą';
+  String get keybindActionMarkTopInboxRead =>
+      'Pažymėti viršutinį gautųjų kanalą kaip perskaitytą';
 
   @override
-  String get keybindActionMarkAllInboxRead => 'Pažymėti visus gautųjų kanalus kaip perskaitytus';
+  String get keybindActionMarkAllInboxRead =>
+      'Pažymėti visus gautųjų kanalus kaip perskaitytus';
 
   @override
-  String get keybindActionToggleMemberList => 'Perjungti narių sąrašą arba balso pokalbį';
+  String get keybindActionToggleMemberList =>
+      'Perjungti narių sąrašą arba balso pokalbį';
 
   @override
-  String get keybindActionToggleEmojiPicker => 'Įjungti / išjungti jaustukų parinkiklį';
+  String get keybindActionToggleEmojiPicker =>
+      'Įjungti / išjungti jaustukų parinkiklį';
 
   @override
   String get keybindActionToggleGifPicker => 'Perjungti GIF parinkiklį';
@@ -15648,7 +17136,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionScrollChatDown => 'Slinkti pokalbį žemyn';
 
   @override
-  String get keybindActionJumpOldestUnread => 'Pereiti prie seniausios neperskaitytos žinutės';
+  String get keybindActionJumpOldestUnread =>
+      'Pereiti prie seniausios neperskaitytos žinutės';
 
   @override
   String get keybindActionFocusComposer => 'Fokusuoti teksto lauką';
@@ -15672,16 +17161,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionDeclineCall => 'Atmesti gaunamą skambutį';
 
   @override
-  String get keybindActionStartDmCall => 'Pradėti skambutį tiesioginiame pokalbyje arba grupėje';
+  String get keybindActionStartDmCall =>
+      'Pradėti skambutį tiesioginiame pokalbyje arba grupėje';
 
   @override
-  String get keybindActionToggleSoundboard => 'Įjungti / išjungti garsų skydelį';
+  String get keybindActionToggleSoundboard =>
+      'Įjungti / išjungti garsų skydelį';
 
   @override
-  String get keybindActionToggleCompactCallView => 'Išskleisti arba sutraukti kompaktišką skambučio rodinį';
+  String get keybindActionToggleCompactCallView =>
+      'Išskleisti arba sutraukti kompaktišką skambučio rodinį';
 
   @override
-  String get keybindActionPushToTalkPriority => 'Kalbėti paspaudus (prioritetinis)';
+  String get keybindActionPushToTalkPriority =>
+      'Kalbėti paspaudus (prioritetinis)';
 
   @override
   String get keybindActionVoiceActivityPriority => 'Balso aktyvumo prioritetas';
@@ -15699,7 +17192,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionOpenSettings => 'Atidaryti savo nustatymus';
 
   @override
-  String get keybindActionOpenThemeStudio => 'Atidaryti temų studijos iššokantįjį langą';
+  String get keybindActionOpenThemeStudio =>
+      'Atidaryti temų studijos iššokantįjį langą';
 
   @override
   String get keybindActionZoomIn => 'Didinti';
@@ -15711,13 +17205,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionZoomReset => 'Atkurti mastelį';
 
   @override
-  String get clipboardPasteFailed => 'Nepavyko įklijuoti. Iš leistukės nieko neišėjo nukopijuoti arba ji buvo užblokuota šiai programai.';
+  String get clipboardPasteFailed =>
+      'Nepavyko įklijuoti. Iš leistukės nieko neišėjo nukopijuoti arba ji buvo užblokuota šiai programai.';
 
   @override
   String get homeQuickActionDms => 'Tiesioginiai pranešimai';
 
   @override
-  String get assistantNeedsLogin => 'Pirmiausia atidarykite Larixy ir prisijunkite.';
+  String get assistantNeedsLogin =>
+      'Pirmiausia atidarykite Larixy ir prisijunkite.';
 
   @override
   String get assistantNotInVoice => 'Jūs nedalyvaujate skambutyje.';
@@ -15726,7 +17222,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get assistantNotFound => 'Larixy to nerado.';
 
   @override
-  String get assistantDmsDisabled => 'Tiesioginės žinutės šiame egzemplioriuje išjungtos.';
+  String get assistantDmsDisabled =>
+      'Tiesioginės žinutės šiame egzemplioriuje išjungtos.';
 
   @override
   String get assistantFailed => 'Larixy negalėjo to atlikti.';
@@ -15767,7 +17264,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildNavbarAnnouncementChannel => 'Skelbimų kanalas';
 
   @override
-  String get guildNavbarAnnouncementChannelDescription => 'Skelbkite naujienas, kurias kitos bendruomenės gali sekti savo kanaluose';
+  String get guildNavbarAnnouncementChannelDescription =>
+      'Skelbkite naujienas, kurias kitos bendruomenės gali sekti savo kanaluose';
 
   @override
   String get channelDetailsAnnouncementChannel => 'Skelbimų kanalas';
@@ -15776,32 +17274,41 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsAnnouncementChannel => 'Skelbimų kanalas';
 
   @override
-  String get channelSettingsAnnouncementChannelDescription => 'Leidžia kitoms bendruomenėms sekti šį kanalą ir gauti jūsų skelbiamų įrašų kopijas.';
+  String get channelSettingsAnnouncementChannelDescription =>
+      'Leidžia kitoms bendruomenėms sekti šį kanalą ir gauti jūsų skelbiamų įrašų kopijas.';
 
   @override
-  String get channelSettingsModeratorsSeeAnonymousVotes => 'Moderators can see anonymous votes';
+  String get channelSettingsModeratorsSeeAnonymousVotes =>
+      'Moderators can see anonymous votes';
 
   @override
-  String get channelSettingsModeratorsSeeAnonymousVotesDescription => 'Members with the See votes on anonymous polls permission can see who voted on anonymous polls in this channel. Polls keep the setting they had when they were posted.';
+  String get channelSettingsModeratorsSeeAnonymousVotesDescription =>
+      'Members with the See votes on anonymous polls permission can see who voted on anonymous polls in this channel. Polls keep the setting they had when they were posted.';
 
   @override
-  String get channelSettingsStopAnnouncementTitle => 'Nebebūti skelbimų kanalu?';
+  String get channelSettingsStopAnnouncementTitle =>
+      'Nebebūti skelbimų kanalu?';
 
   @override
   String channelSettingsStopAnnouncementBody(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: '$count kanalų seka šį kanalą. Pavertus jį teksto kanalu, šie sekimai bus pašalinti.',
-      many: '$count kanalo seka šį kanalą. Pavertus jį teksto kanalu, šie sekimai bus pašalinti.',
-      few: '$count kanalai seka šį kanalą. Pavertus jį teksto kanalu, šie sekimai bus pašalinti.',
-      one: '$count kanalas seka šį kanalą. Pavertus jį teksto kanalu, šis sekimas bus pašalintas.',
+      other:
+          '$count kanalų seka šį kanalą. Pavertus jį teksto kanalu, šie sekimai bus pašalinti.',
+      many:
+          '$count kanalo seka šį kanalą. Pavertus jį teksto kanalu, šie sekimai bus pašalinti.',
+      few:
+          '$count kanalai seka šį kanalą. Pavertus jį teksto kanalu, šie sekimai bus pašalinti.',
+      one:
+          '$count kanalas seka šį kanalą. Pavertus jį teksto kanalu, šis sekimas bus pašalintas.',
     );
     return '$_temp0';
   }
 
   @override
-  String get channelSettingsStopAnnouncementUnknown => 'Pavertus šį kanalą teksto kanalu, visi jį sekantys kanalai nustos jį sekti.';
+  String get channelSettingsStopAnnouncementUnknown =>
+      'Pavertus šį kanalą teksto kanalu, visi jį sekantys kanalai nustos jį sekti.';
 
   @override
   String get channelSettingsConvertChannel => 'Konvertuoti';
@@ -15810,7 +17317,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsConvertFailed => 'Nepavyko konvertuoti šio kanalo';
 
   @override
-  String get channelSettingsChannelHasFollowers => 'Šį kanalą vis dar seka kiti kanalai. Prieš konvertuodami pašalinkite šiuos sekimus.';
+  String get channelSettingsChannelHasFollowers =>
+      'Šį kanalą vis dar seka kiti kanalai. Prieš konvertuodami pašalinkite šiuos sekimus.';
 
   @override
   String get channelMenuFollow => 'Sekti kanalą';
@@ -15819,7 +17327,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelFollowTitle => 'Sekti šį kanalą';
 
   @override
-  String get channelFollowBody => 'Pasirinkite, kur bus siunčiamos jo paskelbtos žinutės. Bet kada galite nustoti sekti skiltyje Bendruomenės nustatymai → Webhookai.';
+  String get channelFollowBody =>
+      'Pasirinkite, kur bus siunčiamos jo paskelbtos žinutės. Bet kada galite nustoti sekti skiltyje Bendruomenės nustatymai → Webhookai.';
 
   @override
   String get channelFollowCommunity => 'Bendruomenė';
@@ -15828,16 +17337,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelFollowChannel => 'Kanalas';
 
   @override
-  String get channelFollowAgeWarning => 'Tai amžiaus apribojimų kanalas. Naujienos gali būti siunčiamos tik į amžiaus apribojimų kanalus.';
+  String get channelFollowAgeWarning =>
+      'Tai amžiaus apribojimų kanalas. Naujienos gali būti siunčiamos tik į amžiaus apribojimų kanalus.';
 
   @override
-  String get channelFollowContentWarning => 'Šiame kanale yra turinio įspėjimas. Naujienos gali būti siunčiamos tik į kanalus su turinio įspėjimu arba amžiaus apribojimu.';
+  String get channelFollowContentWarning =>
+      'Šiame kanale yra turinio įspėjimas. Naujienos gali būti siunčiamos tik į kanalus su turinio įspėjimu arba amžiaus apribojimu.';
 
   @override
-  String get channelFollowHiddenHint => 'Bendruomenės ir kanalai, kuriuose negalite tvarkyti webhookų, yra paslėpti.';
+  String get channelFollowHiddenHint =>
+      'Bendruomenės ir kanalai, kuriuose negalite tvarkyti webhookų, yra paslėpti.';
 
   @override
-  String get channelFollowEmpty => 'Jokioje bendruomenėje negalite tvarkyti webhookų. Paprašykite administratoriaus sekti šį kanalą.';
+  String get channelFollowEmpty =>
+      'Jokioje bendruomenėje negalite tvarkyti webhookų. Paprašykite administratoriaus sekti šį kanalą.';
 
   @override
   String get channelFollowSubmit => 'Sekti';
@@ -15857,7 +17370,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelFollowSuccessDismiss => 'Supratau!';
 
   @override
-  String get channelFollowBarrier => 'Sekite šį kanalą, kad gautumėte šiuos skelbimus pasirinktame kanale.';
+  String get channelFollowBarrier =>
+      'Sekite šį kanalą, kad gautumėte šiuos skelbimus pasirinktame kanale.';
 
   @override
   String get channelHeaderFollow => 'Sekti kanalą';
@@ -15872,7 +17386,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessagePublishConfirmTitle => 'Paskelbti žinutę?';
 
   @override
-  String get chatMessagePublishConfirmBody => 'Tai nusiųs kopiją į kiekvieną kanalą, kuris seka šį.';
+  String get chatMessagePublishConfirmBody =>
+      'Tai nusiųs kopiją į kiekvieną kanalą, kuris seka šį.';
 
   @override
   String get chatMessagePublishedToast => 'Žinutė paskelbta';
@@ -15884,7 +17399,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatMessagePublishFailedTitle => 'Nepavyko paskelbti šios žinutės';
 
   @override
-  String get chatMessagePublishFailedBody => 'Kažkas nepavyko. Bandykite dar kartą po akimirkos.';
+  String get chatMessagePublishFailedBody =>
+      'Kažkas nepavyko. Bandykite dar kartą po akimirkos.';
 
   @override
   String get chatMessagePublishLimitTitle => 'Neskubėkite';
@@ -15895,16 +17411,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatMessagePublishLimitUnknown => 'Per greitai skelbiate. Bandykite dar kartą po akimirkos.';
+  String get chatMessagePublishLimitUnknown =>
+      'Per greitai skelbiate. Bandykite dar kartą po akimirkos.';
 
   @override
-  String get chatMessageDeletePublished => 'Taip pat bus pašalintos kopijos, kurios buvo išsiųstos šį kanalą sekantiems kanalams.';
+  String get chatMessageDeletePublished =>
+      'Taip pat bus pašalintos kopijos, kurios buvo išsiųstos šį kanalą sekantiems kanalams.';
 
   @override
   String get chatMessageEditPublishedTitle => 'Redaguoti paskelbtą žinutę?';
 
   @override
-  String get chatMessageEditPublishedBody => 'Tai atnaujins kopijas, kurios buvo išsiųstos šį kanalą sekantiems kanalams.';
+  String get chatMessageEditPublishedBody =>
+      'Tai atnaujins kopijas, kurios buvo išsiųstos šį kanalą sekantiems kanalams.';
 
   @override
   String get chatMessageEditPublishedSave => 'Išsaugoti';
@@ -15918,7 +17437,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatMessageEditLimitUnknown => 'Per greitai redaguojate šią paskelbtą žinutę. Bandykite dar kartą po akimirkos.';
+  String get chatMessageEditLimitUnknown =>
+      'Per greitai redaguojate šią paskelbtą žinutę. Bandykite dar kartą po akimirkos.';
 
   @override
   String get chatMessageOriginalDeleted => '[Originali žinutė ištrinta]';
@@ -15949,10 +17469,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelSettingsFollowedChannels => 'Sekami kanalai';
 
   @override
-  String get channelSettingsFollowedChannelsDescription => 'Skelbimų kanalai, kuriuos seka šis kanalas. Nustokite sekti, kad nebegautumėte kopijų.';
+  String get channelSettingsFollowedChannelsDescription =>
+      'Skelbimų kanalai, kuriuos seka šis kanalas. Nustokite sekti, kad nebegautumėte kopijų.';
 
   @override
-  String get guildSettingsFollowedChannelsDescription => 'Skelbimų kanalai, kuriuos seka šios bendruomenės kanalai.';
+  String get guildSettingsFollowedChannelsDescription =>
+      'Skelbimų kanalai, kuriuos seka šios bendruomenės kanalai.';
 
   @override
   String channelSettingsFollowedFrom(String guildName, String channelName) {
@@ -15960,7 +17482,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelSettingsFollowedPaused => 'Naujinimai pristabdyti, nes šaltinio kanalas nebepasiekiamas.';
+  String get channelSettingsFollowedPaused =>
+      'Naujinimai pristabdyti, nes šaltinio kanalas nebepasiekiamas.';
 
   @override
   String channelSettingsUnfollowTitle(String name) {
@@ -15968,7 +17491,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get channelSettingsUnfollowBody => 'Šis kanalas nebegaus kopijų iš to skelbimų kanalo.';
+  String get channelSettingsUnfollowBody =>
+      'Šis kanalas nebegaus kopijų iš to skelbimų kanalo.';
 
   @override
   String get channelSettingsUnfollow => 'Nustoti sekti';
@@ -15983,7 +17507,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get crosspostJoinCommunity => 'Prisijungti prie bendruomenės';
 
   @override
-  String get crosspostSourceFailed => 'Nepavyko įkelti šios bendruomenės. Pabandykite dar kartą po akimirkos.';
+  String get crosspostSourceFailed =>
+      'Nepavyko įkelti šios bendruomenės. Pabandykite dar kartą po akimirkos.';
 
   @override
   String crosspostMembers(int count) {
@@ -16025,7 +17550,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelUnsupportedTitle => 'Nepalaikomas kanalo tipas';
 
   @override
-  String get channelUnsupportedBody => 'Ši programos versija nepalaiko šio kanalo tipo.';
+  String get channelUnsupportedBody =>
+      'Ši programos versija nepalaiko šio kanalo tipo.';
 
   @override
   String get channelDetailsUnsupportedChannel => 'Nepalaikomas kanalas';
@@ -16034,13 +17560,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumChannelTypeForum => 'Forumas';
 
   @override
-  String get forumChannelTypeForumDescription => 'Įrašai, organizuoti pagal temą ir žymas';
+  String get forumChannelTypeForumDescription =>
+      'Įrašai, organizuoti pagal temą ir žymas';
 
   @override
   String get forumChannelTypeMedia => 'Medija';
 
   @override
-  String get forumChannelTypeMediaDescription => 'Įrašai, kurių pagrindas – paveikslėliai ir vaizdo įrašai';
+  String get forumChannelTypeMediaDescription =>
+      'Įrašai, kurių pagrindas – paveikslėliai ir vaizdo įrašai';
 
   @override
   String get forumNewPost => 'Naujas įrašas';
@@ -16055,7 +17583,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumViewOptions => 'Rikiavimas ir rodinys';
 
   @override
-  String get forumSearchIndexing => 'Paieška šioje bendruomenėje dar ruošiama. Įrašai čia atsiras, kai tik ji bus paruošta.';
+  String get forumSearchIndexing =>
+      'Paieška šioje bendruomenėje dar ruošiama. Įrašai čia atsiras, kai tik ji bus paruošta.';
 
   @override
   String get forumNoPosts => 'Dar nėra įrašų';
@@ -16067,7 +17596,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumNoSearchResults => 'Nėra įrašų, atitinkančių jūsų paiešką';
 
   @override
-  String get forumNoSearchResultsHint => 'Pabandykite kitų žodžių arba išvalykite žymės filtrą.';
+  String get forumNoSearchResultsHint =>
+      'Pabandykite kitų žodžių arba išvalykite žymės filtrą.';
 
   @override
   String get forumCreateFirstPost => 'Sukurti pirmą įrašą';
@@ -16177,7 +17707,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumPostGuidelines => 'Įrašų gairės';
 
   @override
-  String get forumGuidelinesPlaceholder => 'Paaiškinkite, ką ir kaip čia skelbti.';
+  String get forumGuidelinesPlaceholder =>
+      'Paaiškinkite, ką ir kaip čia skelbti.';
 
   @override
   String get forumPostTitle => 'Pavadinimas';
@@ -16213,10 +17744,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumPostTitleRequired => 'Suteikite įrašui pavadinimą.';
 
   @override
-  String get forumPostMediaRequired => 'Kad galėtumėte čia skelbti, pridėkite bent vieną paveikslėlį ar vaizdo įrašą.';
+  String get forumPostMediaRequired =>
+      'Kad galėtumėte čia skelbti, pridėkite bent vieną paveikslėlį ar vaizdo įrašą.';
 
   @override
-  String get forumPostContentRequired => 'Parašykite žinutę arba pridėkite failą.';
+  String get forumPostContentRequired =>
+      'Parašykite žinutę arba pridėkite failą.';
 
   @override
   String get forumSortLatestActivity => 'Neseniai aktyvūs';
@@ -16234,7 +17767,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumNewPostsUnread => 'Rodyti naujus įrašus kaip neskaitytus';
 
   @override
-  String get forumNewPostsUnreadDescription => 'Pažymėti šį kanalą kaip neskaitytą, kai kas nors sukuria įrašą.';
+  String get forumNewPostsUnreadDescription =>
+      'Pažymėti šį kanalą kaip neskaitytą, kai kas nors sukuria įrašą.';
 
   @override
   String get forumPostSlowmode => 'Įrašų lėtasis režimas';
@@ -16248,13 +17782,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumMessageSlowmode => 'Žinučių lėtasis režimas įrašuose';
 
   @override
-  String get forumMessageSlowmodeDescription => 'Lėtasis režimas, taikomas žinutėms naujuose įrašuose.';
+  String get forumMessageSlowmodeDescription =>
+      'Lėtasis režimas, taikomas žinutėms naujuose įrašuose.';
 
   @override
   String get forumDefaultAutoArchive => 'Slėpti po neaktyvumo';
 
   @override
-  String get forumDefaultAutoArchiveDescription => 'Nauji įrašai archyvuojami po tiek laiko be veiklos.';
+  String get forumDefaultAutoArchiveDescription =>
+      'Nauji įrašai archyvuojami po tiek laiko be veiklos.';
 
   @override
   String get forumDefaultReaction => 'Numatytoji reakcija';
@@ -16287,13 +17823,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumRequireTag => 'Privalomos žymos';
 
   @override
-  String get forumRequireTagDescription => 'Kurdami įrašą žmonės turi pasirinkti bent vieną žymą.';
+  String get forumRequireTagDescription =>
+      'Kurdami įrašą žmonės turi pasirinkti bent vieną žymą.';
 
   @override
   String get forumHideMediaDownloads => 'Slėpti medijos atsisiuntimo parinktis';
 
   @override
-  String get forumHideMediaDownloadsDescription => 'Slėpti atsisiuntimo, atidarymo naršyklėje ir nuorodos kopijavimo parinktis įrašų paveikslėliams ir vaizdo įrašams.';
+  String get forumHideMediaDownloadsDescription =>
+      'Slėpti atsisiuntimo, atidarymo naršyklėje ir nuorodos kopijavimo parinktis įrašų paveikslėliams ir vaizdo įrašams.';
 
   @override
   String forumTagsTitle(int count, int max) {
@@ -16301,7 +17839,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get forumTagsDescription => 'Žymos padeda žmonėms rasti ir filtruoti įrašus. Moderuojamas žymas gali priskirti tik moderatoriai.';
+  String get forumTagsDescription =>
+      'Žymos padeda žmonėms rasti ir filtruoti įrašus. Moderuojamas žymas gali priskirti tik moderatoriai.';
 
   @override
   String get forumCreateTag => 'Sukurti žymą';
@@ -16328,7 +17867,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get forumTagModerated => 'Priskirti gali tik moderatoriai';
 
   @override
-  String get forumTagModeratedDescription => 'Šią žymą priskirti ar pašalinti gali tik nariai, galintys tvarkyti gijas.';
+  String get forumTagModeratedDescription =>
+      'Šią žymą priskirti ar pašalinti gali tik nariai, galintys tvarkyti gijas.';
 
   @override
   String get forumTagModeratedBadge => 'Moderuojama';
@@ -16378,37 +17918,45 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceP2pAlwaysAgreeLabel => 'Daugiau neklausti, visada sutikti';
 
   @override
-  String get voiceP2pAlwaysAgreeSettingLabel => 'Visada sutikti prisijungti prie P2P skambučių';
+  String get voiceP2pAlwaysAgreeSettingLabel =>
+      'Visada sutikti prisijungti prie P2P skambučių';
 
   @override
-  String get voiceP2pAlwaysAgreeSettingDescription => 'Prisijungti prie P2P skambučių neklausiant. Kiti dalyviai gali matyti jūsų IP adresą.';
+  String get voiceP2pAlwaysAgreeSettingDescription =>
+      'Prisijungti prie P2P skambučių neklausiant. Kiti dalyviai gali matyti jūsų IP adresą.';
 
   @override
   String get voiceP2pIndicatorLabel => 'P2P';
 
   @override
-  String get voiceP2pIndicatorDescription => 'Tiesioginis ryšys. Medija šifruojama tarp dalyvių.';
+  String get voiceP2pIndicatorDescription =>
+      'Tiesioginis ryšys. Medija šifruojama tarp dalyvių.';
 
   @override
   String get voiceP2pSwitchToStandard => 'Perjungti į įprastą skambutį';
 
   @override
-  String get voiceP2pSwitchToStandardDescription => 'Visi skambučio dalyviai pereina į įprastą skambutį per serverį.';
+  String get voiceP2pSwitchToStandardDescription =>
+      'Visi skambučio dalyviai pereina į įprastą skambutį per serverį.';
 
   @override
-  String get voiceP2pPeerFailedDescription => 'Nepavyko užmegzti tiesioginio ryšio. Išeikite iš skambučio arba perjunkite visus į įprastą skambutį.';
+  String get voiceP2pPeerFailedDescription =>
+      'Nepavyko užmegzti tiesioginio ryšio. Išeikite iš skambučio arba perjunkite visus į įprastą skambutį.';
 
   @override
-  String get voiceP2pUnavailableError => 'Šiuo metu P2P skambučiai nepasiekiami.';
+  String get voiceP2pUnavailableError =>
+      'Šiuo metu P2P skambučiai nepasiekiami.';
 
   @override
-  String get voiceP2pConsentRequiredError => 'Tai P2P skambutis, todėl prisijungti galima tik jums sutikus.';
+  String get voiceP2pConsentRequiredError =>
+      'Tai P2P skambutis, todėl prisijungti galima tik jums sutikus.';
 
   @override
   String get voiceChannelFullError => 'Šis skambutis pilnas.';
 
   @override
-  String get voiceP2pScreenShareUnavailable => 'P2P skambučiuose ekrano bendrinimas iš šio įrenginio negalimas.';
+  String get voiceP2pScreenShareUnavailable =>
+      'P2P skambučiuose ekrano bendrinimas iš šio įrenginio negalimas.';
 
   @override
   String get channelMenuJoinP2p => 'Pradėti P2P skambutį';
@@ -16433,28 +17981,35 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get friendAcceptFailedTitle => 'Nepavyko priimti draugystės užklausos';
 
   @override
-  String get friendAcceptUnavailable => 'Ši draugystės užklausa nebegalioja. Atnaujinkite ir bandykite dar kartą.';
+  String get friendAcceptUnavailable =>
+      'Ši draugystės užklausa nebegalioja. Atnaujinkite ir bandykite dar kartą.';
 
   @override
-  String get friendAcceptClaimToAccept => 'Užbaikite registraciją, kad galėtumėte priimti draugystės užklausas.';
+  String get friendAcceptClaimToAccept =>
+      'Užbaikite registraciją, kad galėtumėte priimti draugystės užklausas.';
 
   @override
-  String get friendAcceptFailedMessage => 'Nepavyko priimti draugystės užklausos. Bandykite dar kartą.';
+  String get friendAcceptFailedMessage =>
+      'Nepavyko priimti draugystės užklausos. Bandykite dar kartą.';
 
   @override
-  String get friendCancelFailedTitle => 'Nepavyko atšaukti draugystės užklausos';
+  String get friendCancelFailedTitle =>
+      'Nepavyko atšaukti draugystės užklausos';
 
   @override
-  String get friendIgnoreFailedTitle => 'Nepavyko ignoruoti draugystės užklausos';
+  String get friendIgnoreFailedTitle =>
+      'Nepavyko ignoruoti draugystės užklausos';
 
   @override
-  String get friendIgnoreFailedMessage => 'Nepavyko ignoruoti draugystės užklausos. Bandykite dar kartą.';
+  String get friendIgnoreFailedMessage =>
+      'Nepavyko ignoruoti draugystės užklausos. Bandykite dar kartą.';
 
   @override
   String get friendRemoveFailedTitle => 'Nepavyko pašalinti draugo';
 
   @override
-  String get friendRemoveFailedMessage => 'Nepavyko pašalinti šio draugo. Bandykite dar kartą.';
+  String get friendRemoveFailedMessage =>
+      'Nepavyko pašalinti šio draugo. Bandykite dar kartą.';
 
   @override
   String get userBlockFailedTitle => 'Nepavyko užblokuoti naudotojo';
@@ -16463,13 +18018,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userBlockSystemAccount => 'Šios paskyros negalima užblokuoti.';
 
   @override
-  String get userBlockFailedMessage => 'Nepavyko užblokuoti šio naudotojo. Bandykite dar kartą.';
+  String get userBlockFailedMessage =>
+      'Nepavyko užblokuoti šio naudotojo. Bandykite dar kartą.';
 
   @override
   String get userUnblockFailedTitle => 'Nepavyko atblokuoti naudotojo';
 
   @override
-  String get userUnblockFailedMessage => 'Nepavyko atblokuoti šio naudotojo. Bandykite dar kartą.';
+  String get userUnblockFailedMessage =>
+      'Nepavyko atblokuoti šio naudotojo. Bandykite dar kartą.';
 
   @override
   String friendCancelRequestConfirmDescription(String userName) {
@@ -16480,58 +18037,71 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get errorSomethingWentWrongTitle => 'Kažkas nepavyko';
 
   @override
-  String get errorUnexpectedTryAgain => 'Įvyko netikėta klaida. Bandykite dar kartą.';
+  String get errorUnexpectedTryAgain =>
+      'Įvyko netikėta klaida. Bandykite dar kartą.';
 
   @override
-  String get errorTwoFactorRequiredTitle => 'Two-factor authentication required';
+  String get errorTwoFactorRequiredTitle =>
+      'Two-factor authentication required';
 
   @override
-  String get errorTwoFactorRequiredMessage => 'This community requires two-factor authentication for moderation actions. Set up 2FA on your account to continue.';
+  String get errorTwoFactorRequiredMessage =>
+      'This community requires two-factor authentication for moderation actions. Set up 2FA on your account to continue.';
 
   @override
   String get errorTwoFactorRequiredSetUp => 'Set up 2FA';
 
   @override
-  String get memberRolesUpdateFailed => 'Couldn\'t update this member\'s roles. Try again.';
+  String get memberRolesUpdateFailed =>
+      'Couldn\'t update this member\'s roles. Try again.';
 
   @override
   String get errorMessagingPausedTitle => 'Žinučių siuntimas pristabdytas';
 
   @override
-  String get errorMessagingPausedMessage => 'Žinučių siuntimas jūsų paskyroje pristabdytas. Peržiūrėkite el. paštą: tęsti galėsite atlikę vieną greitą žingsnį.';
+  String get errorMessagingPausedMessage =>
+      'Žinučių siuntimas jūsų paskyroje pristabdytas. Peržiūrėkite el. paštą: tęsti galėsite atlikę vieną greitą žingsnį.';
 
   @override
   String get errorFeatureDisabledTitle => 'Funkcija laikinai išjungta';
 
   @override
-  String get errorFeatureDisabledMessage => 'Ši funkcija pristabdyta. Bandykite dar kartą vėliau.';
+  String get errorFeatureDisabledMessage =>
+      'Ši funkcija pristabdyta. Bandykite dar kartą vėliau.';
 
   @override
   String get dmErrorStartConversationTitle => 'Nepavyko pradėti šio pokalbio';
 
   @override
-  String get dmErrorCannotMessageMessage => 'Gali būti, kad šis žmogus nepriima jūsų žinučių arba jūs nebeturite bendros bendruomenės.';
+  String get dmErrorCannotMessageMessage =>
+      'Gali būti, kad šis žmogus nepriima jūsų žinučių arba jūs nebeturite bendros bendruomenės.';
 
   @override
-  String get dmErrorUnknownUserMessage => 'Šis naudotojas nebeegzistuoja. Atnaujinkite ir bandykite dar kartą.';
+  String get dmErrorUnknownUserMessage =>
+      'Šis naudotojas nebeegzistuoja. Atnaujinkite ir bandykite dar kartą.';
 
   @override
-  String get dmErrorClaimMessage => 'Prieš pradėdami tiesioginį pokalbį turite užregistruoti savo paskyrą.';
+  String get dmErrorClaimMessage =>
+      'Prieš pradėdami tiesioginį pokalbį turite užregistruoti savo paskyrą.';
 
   @override
-  String get dmErrorVerifyEmailMessage => 'Prieš pradėdami tiesioginį pokalbį turite patvirtinti savo el. pašto adresą.';
+  String get dmErrorVerifyEmailMessage =>
+      'Prieš pradėdami tiesioginį pokalbį turite patvirtinti savo el. pašto adresą.';
 
   @override
-  String get dmErrorTooManyRecipientsTitle => 'Šioje grupėje yra per daug žmonių';
+  String get dmErrorTooManyRecipientsTitle =>
+      'Šioje grupėje yra per daug žmonių';
 
   @override
-  String get dmErrorTooManyRecipientsMessage => 'Pridėjote daugiau žmonių, nei leidžia grupės DM. Pašalinkite kelis ir bandykite dar kartą.';
+  String get dmErrorTooManyRecipientsMessage =>
+      'Pridėjote daugiau žmonių, nei leidžia grupės DM. Pašalinkite kelis ir bandykite dar kartą.';
 
   @override
   String get dmErrorMaxGroupDmsTitle => 'Pasiekėte grupės DM limitą';
 
   @override
-  String get dmErrorMaxGroupDmsMessage => 'Jūs arba asmuo, kurį pridedate, jau turi didžiausią leidžiamą atidarytų grupės DM skaičių. Išeikite iš vieno ir bandykite dar kartą.';
+  String get dmErrorMaxGroupDmsMessage =>
+      'Jūs arba asmuo, kurį pridedate, jau turi didžiausią leidžiamą atidarytų grupės DM skaičių. Išeikite iš vieno ir bandykite dar kartą.';
 
   @override
   String get groupDmAddFailedTitle => 'Nepavyko pridėti prie grupės';
@@ -16549,43 +18119,51 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get inviteJoinFailedTitle => 'Nepavyko prisijungti prie bendruomenės';
 
   @override
-  String get inviteErrorPausedMessage => 'Administratoriai pristabdė kvietimus – šiuo metu negalite prisijungti.';
+  String get inviteErrorPausedMessage =>
+      'Administratoriai pristabdė kvietimus – šiuo metu negalite prisijungti.';
 
   @override
-  String get inviteErrorAtCapacityTitle => 'Bendruomenė pasiekė maksimalų narių skaičių';
+  String get inviteErrorAtCapacityTitle =>
+      'Bendruomenė pasiekė maksimalų narių skaičių';
 
   @override
-  String get inviteErrorAtCapacityMessage => 'Ši bendruomenė pasiekė didžiausią leistiną narių skaičių ir šiuo metu nepriima naujų narių.';
+  String get inviteErrorAtCapacityMessage =>
+      'Ši bendruomenė pasiekė didžiausią leistiną narių skaičių ir šiuo metu nepriima naujų narių.';
 
   @override
   String get inviteErrorPresenceTitle => 'Reikalingas ryšys su šliuzu';
 
   @override
-  String get inviteErrorPresenceMessage => 'Laikiniems kvietimams reikia aktyvaus ryšio. Patikrinkite savo ryšį ir bandykite dar kartą.';
+  String get inviteErrorPresenceMessage =>
+      'Laikiniems kvietimams reikia aktyvaus ryšio. Patikrinkite savo ryšį ir bandykite dar kartą.';
 
   @override
   String get inviteErrorBannedTitle => 'Esate užblokuoti';
 
   @override
-  String get inviteErrorBannedMessage => 'Šioje bendruomenėje esate užblokuoti, todėl negalite prisijungti.';
+  String get inviteErrorBannedMessage =>
+      'Šioje bendruomenėje esate užblokuoti, todėl negalite prisijungti.';
 
   @override
   String get inviteErrorIpBannedTitle => 'Jūsų IP užblokuotas';
 
   @override
-  String get inviteErrorIpBannedMessage => 'Jūsų IP adresas šioje bendruomenėje užblokuotas, todėl negalite prisijungti.';
+  String get inviteErrorIpBannedMessage =>
+      'Jūsų IP adresas šioje bendruomenėje užblokuotas, todėl negalite prisijungti.';
 
   @override
   String get inviteErrorClaimTitle => 'Reikalingas paskyros patvirtinimas';
 
   @override
-  String get inviteErrorClaimMessage => 'Pirmiausia pridėkite prie paskyros el. pašto adresą ir slaptažodį.';
+  String get inviteErrorClaimMessage =>
+      'Pirmiausia pridėkite prie paskyros el. pašto adresą ir slaptažodį.';
 
   @override
   String get leaveCommunityFailedTitle => 'Nepavyko palikti bendruomenės';
 
   @override
-  String get leaveCommunityFailedMessage => 'Šiuo metu nepavyko išeiti. Bandykite dar kartą po akimirkos.';
+  String get leaveCommunityFailedMessage =>
+      'Šiuo metu nepavyko išeiti. Bandykite dar kartą po akimirkos.';
 
   @override
   String get chatSendFailedTitle => 'Jūsų žinutės išsiųsti nepavyko';
@@ -16597,13 +18175,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatSendTooQuickTitle => 'Žinutes siunčiate per greitai';
 
   @override
-  String get chatRateLimitedMessage => 'Sulėtinkite tempą – prieš bandydami dar kartą palaukite.';
+  String get chatRateLimitedMessage =>
+      'Sulėtinkite tempą – prieš bandydami dar kartą palaukite.';
 
   @override
   String get chatMatureContentTitle => 'Brandus turinys neleidžiamas';
 
   @override
-  String get chatMatureContentGuildMessage => 'Šis kanalas nepažymėtas kaip skirtas brandžiam turiniui. Brandų turinį galima siųsti tik kanaluose, pažymėtuose kaip skirti brandžiam turiniui. Jei reikia, paprašykite moderatoriaus atnaujinti šį kanalą.';
+  String get chatMatureContentGuildMessage =>
+      'Šis kanalas nepažymėtas kaip skirtas brandžiam turiniui. Brandų turinį galima siųsti tik kanaluose, pažymėtuose kaip skirti brandžiam turiniui. Jei reikia, paprašykite moderatoriaus atnaujinti šį kanalą.';
 
   @override
   String chatMatureContentDmMessage(String settingsPath) {
@@ -16611,7 +18191,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get chatMatureContentGroupDmMessage => 'Ši grupė nepažymėta kaip skirta brandžiam turiniui. Grupės savininkas gali įjungti brandų turinį grupės nustatymuose, jei visiems grupės nariams yra 18 metų ar daugiau.';
+  String get chatMatureContentGroupDmMessage =>
+      'Ši grupė nepažymėta kaip skirta brandžiam turiniui. Grupės savininkas gali įjungti brandų turinį grupės nustatymuose, jei visiems grupės nariams yra 18 metų ar daugiau.';
 
   @override
   String get chatFileTooLargeTitle => 'Failo dydis per didelis';
@@ -16625,10 +18206,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatHeavyTitle => 'Oho, čia tai kiekis';
 
   @override
-  String get chatReactionsHeavyMessage => 'Ši žinutė sulaukė daug reakcijų. Kad galėtumėte pridėti daugiau, kai kurias reakcijas reikia pašalinti.';
+  String get chatReactionsHeavyMessage =>
+      'Ši žinutė sulaukė daug reakcijų. Kad galėtumėte pridėti daugiau, kai kurias reakcijas reikia pašalinti.';
 
   @override
-  String get chatReactionTimedOut => 'Negalite pridėti naujų reakcijų, kol jums taikomas laikinas apribojimas.';
+  String get chatReactionTimedOut =>
+      'Negalite pridėti naujų reakcijų, kol jums taikomas laikinas apribojimas.';
 
   @override
   String chatTooManyAttachmentsMessage(int count) {
@@ -16652,22 +18235,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatDeleteTooQuickTitle => 'Per greitai trinate žinutes';
 
   @override
-  String get chatDeleteTooQuickMessage => 'Palaukite akimirką, prieš trindami daugiau žinučių.';
+  String get chatDeleteTooQuickMessage =>
+      'Palaukite akimirką, prieš trindami daugiau žinučių.';
 
   @override
   String get chatDeleteFailedTitle => 'Nepavyko ištrinti žinutės';
 
   @override
-  String get chatDeleteFailedMessage => 'Pabandykite ištrinti žinutę dar kartą.';
+  String get chatDeleteFailedMessage =>
+      'Pabandykite ištrinti žinutę dar kartą.';
 
   @override
   String get chatAttachmentDeleteFailedTitle => 'Nepavyko ištrinti priedo';
 
   @override
-  String get chatAttachmentDeleteFailedMessage => 'Pabandykite ištrinti šį priedą dar kartą.';
+  String get chatAttachmentDeleteFailedMessage =>
+      'Pabandykite ištrinti šį priedą dar kartą.';
 
   @override
-  String get chatAltTextFailedTitle => 'Nepavyko atnaujinti alternatyviojo teksto';
+  String get chatAltTextFailedTitle =>
+      'Nepavyko atnaujinti alternatyviojo teksto';
 
   @override
   String get chatAltTextUnknownMessage => 'Šios žinutės nebėra.';
@@ -16676,10 +18263,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatAltTextNoPermission => 'Negalite redaguoti šios žinutės.';
 
   @override
-  String get chatAltTextUnavailable => 'Redagavimas laikinai nepasiekiamas. Bandykite dar kartą vėliau.';
+  String get chatAltTextUnavailable =>
+      'Redagavimas laikinai nepasiekiamas. Bandykite dar kartą vėliau.';
 
   @override
-  String get chatAltTextFailedMessage => 'Nepavyko atnaujinti alternatyviojo teksto. Bandykite dar kartą.';
+  String get chatAltTextFailedMessage =>
+      'Nepavyko atnaujinti alternatyviojo teksto. Bandykite dar kartą.';
 
   @override
   String get chatPinFailedTitle => 'Nepavyko prisegti žinutės';
@@ -16688,10 +18277,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get chatUnpinFailedTitle => 'Nepavyko atsegti žinutės';
 
   @override
-  String get chatPinFailedMessage => 'Kažkas nepavyko. Bandykite dar kartą vėliau.';
+  String get chatPinFailedMessage =>
+      'Kažkas nepavyko. Bandykite dar kartą vėliau.';
 
   @override
-  String get chatPinBlockedMessage => 'Šiuo metu negalite bendrauti su šiuo naudotoju.';
+  String get chatPinBlockedMessage =>
+      'Šiuo metu negalite bendrauti su šiuo naudotoju.';
 
   @override
   String get bookmarkLimitTitle => 'Pasiektas žymių limitas';
@@ -16727,10 +18318,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get errorContentBlockedTitle => 'Turinys užblokuotas';
 
   @override
-  String get errorContentBlockedMessage => 'Jūsų veiksmas negalėjo būti atliktas, nes jį pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su palaikymo komanda.';
+  String get errorContentBlockedMessage =>
+      'Jūsų veiksmas negalėjo būti atliktas, nes jį pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su palaikymo komanda.';
 
   @override
-  String get errorContentBlockedSelfHostedMessage => 'Jūsų veiksmas negalėjo būti atliktas, nes jį pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su šios instancijos administratoriais.';
+  String get errorContentBlockedSelfHostedMessage =>
+      'Jūsų veiksmas negalėjo būti atliktas, nes jį pažymėjo mūsų saugos sistemos. Jei manote, kad tai klaida, susisiekite su šios instancijos administratoriais.';
 
   @override
   String get channelDeletedToast => 'Kanalas ištrintas';
@@ -16742,31 +18335,38 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelDeleteNoPermissionTitle => 'Negalite to ištrinti';
 
   @override
-  String get channelDeleteNoPermissionChannel => 'Neturite leidimo ištrinti šio kanalo.';
+  String get channelDeleteNoPermissionChannel =>
+      'Neturite leidimo ištrinti šio kanalo.';
 
   @override
-  String get channelDeleteNoPermissionCategory => 'Neturite leidimo ištrinti šios kategorijos.';
+  String get channelDeleteNoPermissionCategory =>
+      'Neturite leidimo ištrinti šios kategorijos.';
 
   @override
   String get channelDeleteAlreadyDeletedTitle => 'Jau ištrinta';
 
   @override
-  String get channelDeleteAlreadyDeletedChannel => 'Šis kanalas nebeegzistuoja. Gali būti, kad jis jau buvo ištrintas.';
+  String get channelDeleteAlreadyDeletedChannel =>
+      'Šis kanalas nebeegzistuoja. Gali būti, kad jis jau buvo ištrintas.';
 
   @override
-  String get channelDeleteAlreadyDeletedCategory => 'Ši kategorija nebeegzistuoja. Ji galėjo būti jau ištrinta.';
+  String get channelDeleteAlreadyDeletedCategory =>
+      'Ši kategorija nebeegzistuoja. Ji galėjo būti jau ištrinta.';
 
   @override
   String get channelDeleteFailedChannelTitle => 'Nepavyko ištrinti šio kanalo';
 
   @override
-  String get channelDeleteFailedCategoryTitle => 'Nepavyko ištrinti šios kategorijos';
+  String get channelDeleteFailedCategoryTitle =>
+      'Nepavyko ištrinti šios kategorijos';
 
   @override
-  String get channelPermissionsUpdateFailedTitle => 'Nepavyko atnaujinti kanalo leidimų';
+  String get channelPermissionsUpdateFailedTitle =>
+      'Nepavyko atnaujinti kanalo leidimų';
 
   @override
-  String get channelSettingsSaveFailedTitle => 'Nepavyko įrašyti kanalo nustatymų';
+  String get channelSettingsSaveFailedTitle =>
+      'Nepavyko įrašyti kanalo nustatymų';
 
   @override
   String get emojiSlotsFullTitle => 'Nėra laisvų jaustukų vietų';
@@ -16775,28 +18375,34 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stickerSlotsFullTitle => 'Nėra laisvų lipdukų vietų';
 
   @override
-  String get emojiSomeFailedMessage => 'Peržiūrėkite šiuos failus ir bandykite dar kartą su mažesniais ar paprastesniais vaizdais.';
+  String get emojiSomeFailedMessage =>
+      'Peržiūrėkite šiuos failus ir bandykite dar kartą su mažesniais ar paprastesniais vaizdais.';
 
   @override
-  String get emojiNameInvalidCharacters => 'Jaustukų pavadinimuose galima naudoti tik raides, skaičius ir pabraukimo brūkšnius.';
+  String get emojiNameInvalidCharacters =>
+      'Jaustukų pavadinimuose galima naudoti tik raides, skaičius ir pabraukimo brūkšnius.';
 
   @override
   String get emojiErrorGoneTitle => 'Šis jaustukas nebeegzistuoja';
 
   @override
-  String get emojiRenameGoneMessage => 'Gali būti, kad jis buvo ištrintas. Pavadinimas grąžintas į buvusį.';
+  String get emojiRenameGoneMessage =>
+      'Gali būti, kad jis buvo ištrintas. Pavadinimas grąžintas į buvusį.';
 
   @override
   String get emojiRenameNoPermissionTitle => 'Negalite pervadinti šio jaustuko';
 
   @override
-  String get emojiRenameNoPermissionMessage => 'Neturite leidimo pervadinti šio jaustuko. Pavadinimas buvo grąžintas į ankstesnį.';
+  String get emojiRenameNoPermissionMessage =>
+      'Neturite leidimo pervadinti šio jaustuko. Pavadinimas buvo grąžintas į ankstesnį.';
 
   @override
-  String get emojiRenameRateLimitedMessage => 'Palaukite ir bandykite pervadinti dar kartą.';
+  String get emojiRenameRateLimitedMessage =>
+      'Palaukite ir bandykite pervadinti dar kartą.';
 
   @override
-  String get emojiRenameFailedMessage => 'Pavadinimas grąžintas į buvusį. Bandykite dar kartą po akimirkos.';
+  String get emojiRenameFailedMessage =>
+      'Pavadinimas grąžintas į buvusį. Bandykite dar kartą po akimirkos.';
 
   @override
   String get emojiDeleteGoneMessage => 'Panašu, kad jis jau buvo ištrintas.';
@@ -16805,10 +18411,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get emojiDeleteNoPermissionTitle => 'Negalite ištrinti šio jaustuko';
 
   @override
-  String get emojiDeleteNoPermissionMessage => 'Neturite leidimo ištrinti šio jaustuko.';
+  String get emojiDeleteNoPermissionMessage =>
+      'Neturite leidimo ištrinti šio jaustuko.';
 
   @override
-  String get emojiDeleteRateLimitedMessage => 'Palaukite ir bandykite ištrinti dar kartą.';
+  String get emojiDeleteRateLimitedMessage =>
+      'Palaukite ir bandykite ištrinti dar kartą.';
 
   @override
   String get stickerTooLargeTitle => 'Lipdukas per didelis';
@@ -16819,22 +18427,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get stickerCreateFailedMessage => 'Nepavyko paruošti šio lipduko. Pabandykite kitą failą arba bandykite dar kartą po akimirkos.';
+  String get stickerCreateFailedMessage =>
+      'Nepavyko paruošti šio lipduko. Pabandykite kitą failą arba bandykite dar kartą po akimirkos.';
 
   @override
   String get stickerUpdateFailedTitle => 'Nepavyko atnaujinti šio lipduko';
 
   @override
-  String get moderationTimeoutFailed => 'Nepavyko laikinai apriboti nario. Bandykite dar kartą.';
+  String get moderationTimeoutFailed =>
+      'Nepavyko laikinai apriboti nario. Bandykite dar kartą.';
 
   @override
-  String get moderationRemoveTimeoutFailed => 'Nepavyko pašalinti laikinojo apribojimo. Bandykite dar kartą.';
+  String get moderationRemoveTimeoutFailed =>
+      'Nepavyko pašalinti laikinojo apribojimo. Bandykite dar kartą.';
 
   @override
-  String get moderationKickFailed => 'Nepavyko išmesti nario. Bandykite dar kartą.';
+  String get moderationKickFailed =>
+      'Nepavyko išmesti nario. Bandykite dar kartą.';
 
   @override
-  String get moderationBanFailed => 'Nepavyko užblokuoti nario. Bandykite dar kartą.';
+  String get moderationBanFailed =>
+      'Nepavyko užblokuoti nario. Bandykite dar kartą.';
 
   @override
   String get transferOwnershipFailedTitle => 'Nepavyko perleisti nuosavybės';
@@ -16851,37 +18464,46 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceModerationNoPermissionTitle => 'Negalite to padaryti';
 
   @override
-  String get voiceModerationNoPermissionMessage => 'Neturite leidimo to daryti šiam nariui.';
+  String get voiceModerationNoPermissionMessage =>
+      'Neturite leidimo to daryti šiam nariui.';
 
   @override
   String get voiceModerationLeftTitle => 'Narys išėjo iš skambučio';
 
   @override
-  String get voiceModerationLeftMessage => 'Šis narys nebėra prisijungęs prie balso pokalbio.';
+  String get voiceModerationLeftMessage =>
+      'Šis narys nebėra prisijungęs prie balso pokalbio.';
 
   @override
   String get voiceModerationUnknownMemberTitle => 'Narys nerastas';
 
   @override
-  String get voiceModerationUnknownMemberMessage => 'Šis narys nebėra bendruomenėje. Atnaujinkite ir bandykite dar kartą.';
+  String get voiceModerationUnknownMemberMessage =>
+      'Šis narys nebėra bendruomenėje. Atnaujinkite ir bandykite dar kartą.';
 
   @override
-  String get voiceJoinTimedOut => 'Negalite prisijungti, kol jums taikomas laikinas apribojimas.';
+  String get voiceJoinTimedOut =>
+      'Negalite prisijungti, kol jums taikomas laikinas apribojimas.';
 
   @override
-  String get voiceJoinClaimAccount => 'Užregistruokite paskyrą, kad galėtumėte prisijungti prie šio balso kanalo.';
+  String get voiceJoinClaimAccount =>
+      'Užregistruokite paskyrą, kad galėtumėte prisijungti prie šio balso kanalo.';
 
   @override
-  String get voiceJoinClaimAccountDirectCall => 'Užregistruokite paskyrą, kad galėtumėte pradėti 1:1 skambučius arba prie jų prisijungti.';
+  String get voiceJoinClaimAccountDirectCall =>
+      'Užregistruokite paskyrą, kad galėtumėte pradėti 1:1 skambučius arba prie jų prisijungti.';
 
   @override
-  String get voiceJoinUserLimit => 'Šis balso kanalas pasiekė naudotojų limitą. Bandykite dar kartą vėliau arba prisijunkite prie kito kanalo.';
+  String get voiceJoinUserLimit =>
+      'Šis balso kanalas pasiekė naudotojų limitą. Bandykite dar kartą vėliau arba prisijunkite prie kito kanalo.';
 
   @override
-  String get voiceJoinConnectionLimit => 'Pasiekėte šio balso kanalo prisijungimo limitą.';
+  String get voiceJoinConnectionLimit =>
+      'Pasiekėte šio balso kanalo prisijungimo limitą.';
 
   @override
-  String get voiceJoinChannelUnavailable => 'Šis balso kanalas nebepasiekiamas.';
+  String get voiceJoinChannelUnavailable =>
+      'Šis balso kanalas nebepasiekiamas.';
 
   @override
   String get avatarUploadFailedTitle => 'Nepavyko įkelti avataro';
@@ -16890,7 +18512,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get bannerUploadFailedTitle => 'Nepavyko įkelti reklamjuostės';
 
   @override
-  String get animatedImageUseStatic => 'Vietoj to įkelkite statinį paveikslėlį.';
+  String get animatedImageUseStatic =>
+      'Vietoj to įkelkite statinį paveikslėlį.';
 
   @override
   String get passkeyDeleteFailedTitle => 'Nepavyko ištrinti prieigos rakto';
@@ -16899,76 +18522,94 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get premiumPaymentsUnavailableTitle => 'Mokėjimai nepasiekiami';
 
   @override
-  String get premiumPaymentsUnavailableMessage => 'Mokėjimai laikinai nepasiekiami. Bandykite dar kartą po kurio laiko.';
+  String get premiumPaymentsUnavailableMessage =>
+      'Mokėjimai laikinai nepasiekiami. Bandykite dar kartą po kurio laiko.';
 
   @override
   String get premiumNoSubscriptionTitle => 'Nėra aktyvios prenumeratos';
 
   @override
-  String get premiumNoSubscriptionMessage => 'Nerandame aktyvios prenumeratos šioje paskyroje. Atnaujinkite ir bandykite dar kartą.';
+  String get premiumNoSubscriptionMessage =>
+      'Nerandame aktyvios prenumeratos šioje paskyroje. Atnaujinkite ir bandykite dar kartą.';
 
   @override
   String get premiumAlreadyCancelingTitle => 'Jau nustatyta atšaukti';
 
   @override
-  String get premiumAlreadyCancelingMessage => 'Jūsų prenumerata jau nustatyta atšaukti pasibaigus atsiskaitymo laikotarpiui.';
+  String get premiumAlreadyCancelingMessage =>
+      'Jūsų prenumerata jau nustatyta atšaukti pasibaigus atsiskaitymo laikotarpiui.';
 
   @override
-  String get premiumNotCancelingTitle => 'Prenumeratos atšaukimas nesuplanuotas';
+  String get premiumNotCancelingTitle =>
+      'Prenumeratos atšaukimas nesuplanuotas';
 
   @override
-  String get premiumNotCancelingMessage => 'Jūsų prenumerata nėra nustatyta atšaukti, todėl nėra ko aktyvinti iš naujo.';
+  String get premiumNotCancelingMessage =>
+      'Jūsų prenumerata nėra nustatyta atšaukti, todėl nėra ko aktyvinti iš naujo.';
 
   @override
   String get premiumCancelFailedTitle => 'Nepavyko atšaukti prenumeratos';
 
   @override
-  String get premiumCancelFailedMessage => 'Nepavyko atšaukti prenumeratos. Bandykite dar kartą po akimirkos.';
+  String get premiumCancelFailedMessage =>
+      'Nepavyko atšaukti prenumeratos. Bandykite dar kartą po akimirkos.';
 
   @override
-  String get premiumReactivateFailedTitle => 'Nepavyko iš naujo suaktyvinti prenumeratos';
+  String get premiumReactivateFailedTitle =>
+      'Nepavyko iš naujo suaktyvinti prenumeratos';
 
   @override
-  String get premiumReactivateFailedMessage => 'Nepavyko iš naujo aktyvinti prenumeratos. Bandykite dar kartą po akimirkos.';
+  String get premiumReactivateFailedMessage =>
+      'Nepavyko iš naujo aktyvinti prenumeratos. Bandykite dar kartą po akimirkos.';
 
   @override
-  String get premiumRefundConfirmTitle => 'Grąžinti pinigus už paskutinį pirkinį?';
+  String get premiumRefundConfirmTitle =>
+      'Grąžinti pinigus už paskutinį pirkinį?';
 
   @override
-  String get premiumRefundConfirmBody => 'Tai grąžins pinigus už naujausią sąskaitą faktūrą ir atšauks susijusią prenumeratą. 30 dienų negalėsite dar kartą patys susigrąžinti pinigų.';
+  String get premiumRefundConfirmBody =>
+      'Tai grąžins pinigus už naujausią sąskaitą faktūrą ir atšauks susijusią prenumeratą. 30 dienų negalėsite dar kartą patys susigrąžinti pinigų.';
 
   @override
   String get premiumRefundConfirm => 'Grąžinti pinigus už pirkinį';
 
   @override
-  String get premiumRefundIssuedToast => 'Pinigai grąžinti. Gali praeiti kelios darbo dienos, kol tai bus matoma.';
+  String get premiumRefundIssuedToast =>
+      'Pinigai grąžinti. Gali praeiti kelios darbo dienos, kol tai bus matoma.';
 
   @override
-  String get premiumRefundOutsideWindowTitle => 'Grąžinimo laikotarpis pasibaigęs';
+  String get premiumRefundOutsideWindowTitle =>
+      'Grąžinimo laikotarpis pasibaigęs';
 
   @override
-  String get premiumRefundOutsideWindowMessage => 'Jūsų naujausio pirkinio pinigų grąžinimo terminas jau pasibaigė. Dėl atsiskaitymo problemų susisiekite su palaikymo komanda.';
+  String get premiumRefundOutsideWindowMessage =>
+      'Jūsų naujausio pirkinio pinigų grąžinimo terminas jau pasibaigė. Dėl atsiskaitymo problemų susisiekite su palaikymo komanda.';
 
   @override
   String get premiumRefundCooldownTitle => 'Neseniai atlikote grąžinimą';
 
   @override
-  String get premiumRefundCooldownMessage => 'Neseniai jau pasinaudojote savitarnos pinigų grąžinimo funkcija. Pinigus vėl galėsite susigrąžinti pasibaigus laukimo laikotarpiui.';
+  String get premiumRefundCooldownMessage =>
+      'Neseniai jau pasinaudojote savitarnos pinigų grąžinimo funkcija. Pinigus vėl galėsite susigrąžinti pasibaigus laukimo laikotarpiui.';
 
   @override
   String get premiumRefundNothingTitle => 'Nėra ką grąžinti';
 
   @override
-  String get premiumRefundNothingMessage => 'Šioje paskyroje neradome neseniai atlikto pirkinio, už kurį būtų galima grąžinti pinigus.';
+  String get premiumRefundNothingMessage =>
+      'Šioje paskyroje neradome neseniai atlikto pirkinio, už kurį būtų galima grąžinti pinigus.';
 
   @override
-  String get premiumRefundFailedTitle => 'Nepavyko grąžinti pinigų už šį pirkinį';
+  String get premiumRefundFailedTitle =>
+      'Nepavyko grąžinti pinigų už šį pirkinį';
 
   @override
-  String get premiumRefundFailedMessage => 'Nepavyko grąžinti pinigų. Jei tai kartosis, susisiekite su palaikymo komanda.';
+  String get premiumRefundFailedMessage =>
+      'Nepavyko grąžinti pinigų. Jei tai kartosis, susisiekite su palaikymo komanda.';
 
   @override
-  String get premiumVerifyEmailTitle => 'Pirmiausia patvirtinkite savo el. paštą';
+  String get premiumVerifyEmailTitle =>
+      'Pirmiausia patvirtinkite savo el. paštą';
 
   @override
   String premiumVerifyEmailBody(String productName) {
@@ -16984,7 +18625,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get premiumCheckoutBlockedBodySelfHosted => 'Apmokėjimas šiai paskyrai užblokuotas.';
+  String get premiumCheckoutBlockedBodySelfHosted =>
+      'Apmokėjimas šiai paskyrai užblokuotas.';
 
   @override
   String splashGatewayUnreachable(String domain) {
@@ -16998,7 +18640,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appLockConfigure => 'Configure';
 
   @override
-  String get appLockSettingDescription => 'Larixy asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
+  String get appLockSettingDescription =>
+      'Larixy asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
 
   @override
   String get appLockTimeoutLabel => 'Lock after';
@@ -17028,7 +18671,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appLockTurnOffConfirmTitle => 'Turn off app lock?';
 
   @override
-  String get appLockTurnOffConfirmBody => 'Larixy will open without asking for your PIN.';
+  String get appLockTurnOffConfirmBody =>
+      'Larixy will open without asking for your PIN.';
 
   @override
   String get appLockEnterCurrentPinTitle => 'Enter your PIN';
@@ -17053,7 +18697,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appLockPinMismatch => 'The PINs don\'t match. Try again.';
 
   @override
-  String get appLockTooManyAttemptsShort => 'Too many attempts. Wait before trying again.';
+  String get appLockTooManyAttemptsShort =>
+      'Too many attempts. Wait before trying again.';
 
   @override
   String get appLockUnlockTitle => 'Unlock Larixy';
@@ -17078,7 +18723,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appLockSignOutConfirmTitle => 'Sign out and turn off app lock?';
 
   @override
-  String get appLockSignOutConfirmBody => 'Every account on this device will be signed out and app lock will be turned off.';
+  String get appLockSignOutConfirmBody =>
+      'Every account on this device will be signed out and app lock will be turned off.';
 
   @override
   String get appLockBiometricReason => 'Unlock Larixy';
@@ -17134,7 +18780,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get appLockRowDescriptionEnabledImmediately => 'On. Locks as soon as you leave Larixy.';
+  String get appLockRowDescriptionEnabledImmediately =>
+      'On. Locks as soon as you leave Larixy.';
 
   @override
   String appLockRowDescriptionWithBiometric(String method) {
@@ -17153,7 +18800,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceDiagnosticsCopy => 'Copy voice diagnostics';
 
   @override
-  String get voiceDiagnosticsCopyDescription => 'Share with the developers to help fix call issues';
+  String get voiceDiagnosticsCopyDescription =>
+      'Share with the developers to help fix call issues';
 
   @override
   String get voiceDiagnosticsCopied => 'Copied voice diagnostics to clipboard';
@@ -17177,7 +18825,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String desktopDownloadsViewActive(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -17208,7 +18857,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get desktopDownloadsCompleted => 'Completed';
 
   @override
-  String get desktopDownloadsCancelled => 'Cancelled. The partial file was deleted.';
+  String get desktopDownloadsCancelled =>
+      'Cancelled. The partial file was deleted.';
 
   @override
   String get desktopDownloadsFileMissing => 'The file was moved or deleted.';
@@ -17239,7 +18889,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String desktopBadgeUnreadMessages(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     return 'Unread messages: $countString';
@@ -17326,49 +18977,59 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get desktopSettingsStartMinimized => 'Start minimized';
 
   @override
-  String get desktopSettingsStartMinimizedTrayDescription => 'When launched at login, start in the system tray instead of opening the window';
+  String get desktopSettingsStartMinimizedTrayDescription =>
+      'When launched at login, start in the system tray instead of opening the window';
 
   @override
-  String get desktopSettingsStartMinimizedMenuBarDescription => 'When launched at login, start in the menu bar instead of opening the window';
+  String get desktopSettingsStartMinimizedMenuBarDescription =>
+      'When launched at login, start in the menu bar instead of opening the window';
 
   @override
-  String get desktopSettingsRememberWindowState => 'Remember window size and position';
+  String get desktopSettingsRememberWindowState =>
+      'Remember window size and position';
 
   @override
   String get desktopSettingsColoredTrayIcon => 'Use colored tray icon';
 
   @override
-  String get desktopSettingsColoredTrayIconDescription => 'Show the full-color icon instead of a monochrome one that matches your taskbar.';
+  String get desktopSettingsColoredTrayIconDescription =>
+      'Show the full-color icon instead of a monochrome one that matches your taskbar.';
 
   @override
-  String get desktopSettingsUnreadLauncherBadge => 'Badge the app icon for unread messages';
+  String get desktopSettingsUnreadLauncherBadge =>
+      'Badge the app icon for unread messages';
 
   @override
-  String get desktopSettingsUnreadLauncherBadgeDescription => 'Linux taskbars can only show a number, so unread messages without mentions show as 1. Mentions always show their count.';
+  String get desktopSettingsUnreadLauncherBadgeDescription =>
+      'Linux taskbars can only show a number, so unread messages without mentions show as 1. Mentions always show their count.';
 
   @override
   String get desktopSettingsDarkTaskbarBadge => 'Use dark taskbar badge';
 
   @override
-  String get desktopSettingsDarkTaskbarBadgeDescription => 'Draw the unread badge on the taskbar button in dark gray instead of red.';
+  String get desktopSettingsDarkTaskbarBadgeDescription =>
+      'Draw the unread badge on the taskbar button in dark gray instead of red.';
 
   @override
   String get desktopSettingsUseNativeTitleBar => 'Use native title bar';
 
   @override
-  String get desktopSettingsRestartRequiredDescription => 'Takes effect after you restart the app.';
+  String get desktopSettingsRestartRequiredDescription =>
+      'Takes effect after you restart the app.';
 
   @override
   String get desktopSettingsTrayIconColorTitle => 'Tray icon color';
 
   @override
-  String get desktopSettingsTrayIconColorColoredNotice => 'Turn off the colored tray icon to choose a color here.';
+  String get desktopSettingsTrayIconColorColoredNotice =>
+      'Turn off the colored tray icon to choose a color here.';
 
   @override
   String get desktopSettingsTrayIconColorAuto => 'Match the taskbar';
 
   @override
-  String get desktopSettingsTrayIconColorAutoDescription => 'Pick white or black from the color of your taskbar or panel.';
+  String get desktopSettingsTrayIconColorAutoDescription =>
+      'Pick white or black from the color of your taskbar or panel.';
 
   @override
   String get desktopSettingsTrayIconColorWhite => 'White';
@@ -17383,13 +19044,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get notificationsInAppLabel => 'Show in-app notifications';
 
   @override
-  String get notificationsInAppDescription => 'Show a banner at the top of the app when a new message arrives while you\'re using it.';
+  String get notificationsInAppDescription =>
+      'Show a banner at the top of the app when a new message arrives while you\'re using it.';
 
   @override
-  String get inAppNotificationSemanticsHint => 'Double tap to open. Swipe left for the next notification.';
+  String get inAppNotificationSemanticsHint =>
+      'Double tap to open. Swipe left for the next notification.';
 
   @override
-  String get notificationsUnreadMessageBadgeLabel => 'Enable unread message badge';
+  String get notificationsUnreadMessageBadgeLabel =>
+      'Enable unread message badge';
 
   @override
   String get keybindActionPushToTalk => 'Push to talk';
@@ -17398,13 +19062,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionPushToMute => 'Push to mute';
 
   @override
-  String get keybindActionToggleVoiceActivity => 'Toggle voice activity / push-to-talk';
+  String get keybindActionToggleVoiceActivity =>
+      'Toggle voice activity / push-to-talk';
 
   @override
   String get keybindRecorderSemanticLabel => 'Record keybind';
 
   @override
-  String get keybindRecorderRecording => 'Press a key combination or mouse button…';
+  String get keybindRecorderRecording =>
+      'Press a key combination or mouse button…';
 
   @override
   String get keybindRecorderUnassigned => 'Not assigned';
@@ -17433,7 +19099,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindsCustomSectionTitle => 'Custom keybinds';
 
   @override
-  String get keybindsCustomSectionDescription => 'Add your own keybinds. A custom keybind replaces the built-in shortcut for the same action.';
+  String get keybindsCustomSectionDescription =>
+      'Add your own keybinds. A custom keybind replaces the built-in shortcut for the same action.';
 
   @override
   String get keybindsAddKeybind => 'Add keybind';
@@ -17448,13 +19115,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindsDisableBuiltinLabel => 'Disable built-in shortcuts';
 
   @override
-  String get keybindsDisableBuiltinDescription => 'Only your custom keybinds will work.';
+  String get keybindsDisableBuiltinDescription =>
+      'Only your custom keybinds will work.';
 
   @override
   String get keybindsSyncAcrossDevicesLabel => 'Sync keybinds across devices';
 
   @override
-  String get keybindsSyncAcrossDevicesDescription => 'Use the same custom keybinds and push-to-talk settings on every device signed in to this account.';
+  String get keybindsSyncAcrossDevicesDescription =>
+      'Use the same custom keybinds and push-to-talk settings on every device signed in to this account.';
 
   @override
   String get audioAndVideoInputModeTitle => 'Input mode';
@@ -17463,7 +19132,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoPushToTalkLabel => 'Push-to-talk';
 
   @override
-  String get audioAndVideoPushToTalkDescription => 'Your microphone only transmits while you hold the push-to-talk key and the app is focused.';
+  String get audioAndVideoPushToTalkDescription =>
+      'Your microphone only transmits while you hold the push-to-talk key and the app is focused.';
 
   @override
   String get audioAndVideoPushToTalkKeybindLabel => 'Push-to-talk keybind';
@@ -17472,7 +19142,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get audioAndVideoReleaseDelayLabel => 'Release delay';
 
   @override
-  String get audioAndVideoReleaseDelayDescription => 'How long your microphone stays on after you let go of the key.';
+  String get audioAndVideoReleaseDelayDescription =>
+      'How long your microphone stays on after you let go of the key.';
 
   @override
   String audioAndVideoReleaseDelayMilliseconds(int milliseconds) {
@@ -17485,52 +19156,64 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get audioAndVideoAutoActivityThresholdLabel => 'Auto-set activity threshold';
+  String get audioAndVideoAutoActivityThresholdLabel =>
+      'Auto-set activity threshold';
 
   @override
-  String get audioAndVideoAutoActivityThresholdDescription => 'Turn off to choose how loud you need to be before your microphone transmits.';
+  String get audioAndVideoAutoActivityThresholdDescription =>
+      'Turn off to choose how loud you need to be before your microphone transmits.';
 
   @override
   String get audioAndVideoActivityThresholdLabel => 'Activity threshold';
 
   @override
-  String get audioAndVideoActivityThresholdDescription => 'Your microphone transmits when your input is above this level. Use the mic test to check your levels.';
+  String get audioAndVideoActivityThresholdDescription =>
+      'Your microphone transmits when your input is above this level. Use the mic test to check your levels.';
 
   @override
   String get audioAndVideoShowConnectionIdsLabel => 'Show connection IDs';
 
   @override
-  String get audioAndVideoShowConnectionIdsDescription => 'Show the connection ID in the voice connection panel, useful when reporting call problems.';
+  String get audioAndVideoShowConnectionIdsDescription =>
+      'Show the connection ID in the voice connection panel, useful when reporting call problems.';
 
   @override
-  String get advancedSettingDisableScreenSharePipLabel => 'Disable picture-in-picture popout for screen shares';
+  String get advancedSettingDisableScreenSharePipLabel =>
+      'Disable picture-in-picture popout for screen shares';
 
   @override
-  String get advancedSettingScreenShareAv1OptInLabel => 'Allow AV1 screen sharing';
+  String get advancedSettingScreenShareAv1OptInLabel =>
+      'Allow AV1 screen sharing';
 
   @override
-  String get advancedSettingScreenShareHevcOptInLabel => 'Allow H.265 (HEVC) screen sharing';
+  String get advancedSettingScreenShareHevcOptInLabel =>
+      'Allow H.265 (HEVC) screen sharing';
 
   @override
-  String get advancedSettingScreenShareOptInDescription => 'Off by default because it may cause compatibility issues for viewers.';
+  String get advancedSettingScreenShareOptInDescription =>
+      'Off by default because it may cause compatibility issues for viewers.';
 
   @override
   String get entranceSoundSectionTitle => 'Entrance sound';
 
   @override
-  String get entranceSoundSectionDescription => 'Play a short sound for everyone when you join a voice channel.';
+  String get entranceSoundSectionDescription =>
+      'Play a short sound for everyone when you join a voice channel.';
 
   @override
-  String get entranceSoundUnavailable => 'Custom entrance sounds aren\'t available on your account.';
+  String get entranceSoundUnavailable =>
+      'Custom entrance sounds aren\'t available on your account.';
 
   @override
   String get entranceSoundLoadFailed => 'Couldn\'t load your entrance sounds.';
 
   @override
-  String get entranceSoundUploadFailed => 'Couldn\'t upload that sound. Use an MP3, OGG, M4A or WAV clip up to 5.2 seconds.';
+  String get entranceSoundUploadFailed =>
+      'Couldn\'t upload that sound. Use an MP3, OGG, M4A or WAV clip up to 5.2 seconds.';
 
   @override
-  String get entranceSoundUpdateFailed => 'Couldn\'t update your entrance sound.';
+  String get entranceSoundUpdateFailed =>
+      'Couldn\'t update your entrance sound.';
 
   @override
   String get entranceSoundTooLarge => 'That file is larger than 1 MB.';
@@ -17542,22 +19225,26 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get entranceSoundScopeGlobal => 'All communities and DMs';
 
   @override
-  String get entranceSoundScopeGlobalDescription => 'Used by default unless a community or DM sound overrides it.';
+  String get entranceSoundScopeGlobalDescription =>
+      'Used by default unless a community or DM sound overrides it.';
 
   @override
   String get entranceSoundScopeGuilds => 'All communities';
 
   @override
-  String get entranceSoundScopeGuildsDescription => 'Used in communities that do not have their own sound.';
+  String get entranceSoundScopeGuildsDescription =>
+      'Used in communities that do not have their own sound.';
 
   @override
   String get entranceSoundScopeDms => 'Direct messages';
 
   @override
-  String get entranceSoundScopeDmsDescription => 'Used for all direct-message calls.';
+  String get entranceSoundScopeDmsDescription =>
+      'Used for all direct-message calls.';
 
   @override
-  String get entranceSoundScopeGuildDescription => 'Used only in this community.';
+  String get entranceSoundScopeGuildDescription =>
+      'Used only in this community.';
 
   @override
   String get entranceSoundNone => 'No sound';
@@ -17585,28 +19272,33 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get streamerModeSectionTitle => 'Streamer mode';
 
   @override
-  String get streamerModeSectionDescription => 'Hide personal details and quiet the app while you stream or share your screen.';
+  String get streamerModeSectionDescription =>
+      'Hide personal details and quiet the app while you stream or share your screen.';
 
   @override
   String get streamerModeEnableLabel => 'Enable streamer mode';
 
   @override
-  String get streamerModeAutoEnableLabel => 'Automatically enable streamer mode';
+  String get streamerModeAutoEnableLabel =>
+      'Automatically enable streamer mode';
 
   @override
-  String get streamerModeAutoEnableDescription => 'Turns on when OBS or XSplit is running.';
+  String get streamerModeAutoEnableDescription =>
+      'Turns on when OBS or XSplit is running.';
 
   @override
   String get streamerModeHidePersonalLabel => 'Hide personal information';
 
   @override
-  String get streamerModeHidePersonalDescription => 'Hides your email, profile connections and notes.';
+  String get streamerModeHidePersonalDescription =>
+      'Hides your email, profile connections and notes.';
 
   @override
   String get streamerModeHideInviteLinksLabel => 'Hide invite links';
 
   @override
-  String get streamerModeHideInviteLinksDescription => 'Invite links are hidden but can still be copied.';
+  String get streamerModeHideInviteLinksDescription =>
+      'Invite links are hidden but can still be copied.';
 
   @override
   String get streamerModeDisableSoundsLabel => 'Disable all sound effects';
@@ -17615,7 +19307,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get streamerModeDisableNotificationsLabel => 'Disable notifications';
 
   @override
-  String get streamerModeNagbarMessage => 'Streamer mode is on. Personal details are hidden.';
+  String get streamerModeNagbarMessage =>
+      'Streamer mode is on. Personal details are hidden.';
 
   @override
   String get streamerModeNagbarDisable => 'Turn off';
@@ -17624,7 +19317,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get languageAndTimeRegionalFormatTitle => 'Regional format';
 
   @override
-  String get languageAndTimeRegionalFormatDescription => 'Dates, times and numbers follow this format. Prices stay in the currency of your billing country.';
+  String get languageAndTimeRegionalFormatDescription =>
+      'Dates, times and numbers follow this format. Prices stay in the currency of your billing country.';
 
   @override
   String get languageAndTimeRegionalFormatSearch => 'Search formats…';
@@ -17651,31 +19345,39 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get languageAndTimeDateFormatMonthFirst => 'Month first';
 
   @override
-  String get languageAndTimeFormatSyncFailed => 'Couldn\'t save your format. Try again.';
+  String get languageAndTimeFormatSyncFailed =>
+      'Couldn\'t save your format. Try again.';
 
   @override
-  String get advancedSettingSequentialFileSendLabel => 'Send file messages in order';
+  String get advancedSettingSequentialFileSendLabel =>
+      'Send file messages in order';
 
   @override
-  String get advancedSettingSequentialFileSendDescription => 'Wait for earlier uploads to finish so messages with files arrive in the order you sent them.';
+  String get advancedSettingSequentialFileSendDescription =>
+      'Wait for earlier uploads to finish so messages with files arrive in the order you sent them.';
 
   @override
-  String get advancedSettingKeepAttachmentsOnEmptyEditLabel => 'Keep attachments when clearing an edit';
+  String get advancedSettingKeepAttachmentsOnEmptyEditLabel =>
+      'Keep attachments when clearing an edit';
 
   @override
-  String get advancedSettingKeepAttachmentsOnEmptyEditDescription => 'Saving an edit with no text keeps the attachments instead of doing nothing.';
+  String get advancedSettingKeepAttachmentsOnEmptyEditDescription =>
+      'Saving an edit with no text keeps the attachments instead of doing nothing.';
 
   @override
-  String get advancedSettingDoubleClickActionsLabel => 'Double-click a message to edit or reply';
+  String get advancedSettingDoubleClickActionsLabel =>
+      'Double-click a message to edit or reply';
 
   @override
-  String get advancedSettingDoubleClickActionsDescription => 'Double-click your own message to edit it, or someone else\'s to reply.';
+  String get advancedSettingDoubleClickActionsDescription =>
+      'Double-click your own message to edit it, or someone else\'s to reply.';
 
   @override
   String get messagesMediaConvertEmoticonsLabel => 'Convert emoticons to emoji';
 
   @override
-  String get messagesMediaConvertEmoticonsDescription => 'Turns text like :) into 🙂 when you send a message.';
+  String get messagesMediaConvertEmoticonsDescription =>
+      'Turns text like :) into 🙂 when you send a message.';
 
   @override
   String get languageAndTimeSpellcheckTitle => 'Spellcheck';
@@ -17684,40 +19386,49 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get languageAndTimeSpellcheckLabel => 'Enable spellcheck';
 
   @override
-  String get languageAndTimeSpellcheckDescription => 'Underline misspelled words while you type messages.';
+  String get languageAndTimeSpellcheckDescription =>
+      'Underline misspelled words while you type messages.';
 
   @override
-  String get securityPasskeyTwoFactorLabel => 'Require a passkey as your second factor';
+  String get securityPasskeyTwoFactorLabel =>
+      'Require a passkey as your second factor';
 
   @override
-  String get securityPasskeyTwoFactorDescription => 'Ask for a passkey after your password when you sign in.';
+  String get securityPasskeyTwoFactorDescription =>
+      'Ask for a passkey after your password when you sign in.';
 
   @override
-  String get securityPasskeyTwoFactorFailed => 'Couldn\'t update passkey two-factor authentication.';
+  String get securityPasskeyTwoFactorFailed =>
+      'Couldn\'t update passkey two-factor authentication.';
 
   @override
   String get advancedSettingShowHelpButtonLabel => 'Show help center button';
 
   @override
-  String get advancedSettingShowHelpButtonDescription => 'Show the question mark button at the bottom of the community list.';
+  String get advancedSettingShowHelpButtonDescription =>
+      'Show the question mark button at the bottom of the community list.';
 
   @override
   String get advancedSettingsCategoryExperimental => 'Experimental';
 
   @override
-  String get advancedSettingHideBlockedMessagesLabel => 'Hide messages from blocked users';
+  String get advancedSettingHideBlockedMessagesLabel =>
+      'Hide messages from blocked users';
 
   @override
-  String get advancedSettingHideBlockedMessagesDescription => 'Blocked messages are removed from the chat instead of showing a collapsed row.';
+  String get advancedSettingHideBlockedMessagesDescription =>
+      'Blocked messages are removed from the chat instead of showing a collapsed row.';
 
   @override
-  String get accessibilityAnimateGifPickerLabel => 'Play GIFs in the GIF picker';
+  String get accessibilityAnimateGifPickerLabel =>
+      'Play GIFs in the GIF picker';
 
   @override
   String get guildVanityUrlTitle => 'Vanity URL';
 
   @override
-  String get guildVanityUrlDescription => 'Give your community a custom invite link. Leave it empty to remove it.';
+  String get guildVanityUrlDescription =>
+      'Give your community a custom invite link. Leave it empty to remove it.';
 
   @override
   String get guildVanityUrlHint => 'your-community';
@@ -17743,19 +19454,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get guildVanityUrlRemoved => 'Your vanity URL has been removed.';
 
   @override
-  String get guildVanityUrlSaveFailed => 'Couldn\'t save the vanity URL. It may already be taken.';
+  String get guildVanityUrlSaveFailed =>
+      'Couldn\'t save the vanity URL. It may already be taken.';
 
   @override
-  String get guildVanityUrlLoadFailed => 'Failed to load vanity URL. Try again.';
+  String get guildVanityUrlLoadFailed =>
+      'Failed to load vanity URL. Try again.';
 
   @override
-  String get guildVanityUrlTooShort => 'Vanity URL must be at least 2 characters long.';
+  String get guildVanityUrlTooShort =>
+      'Vanity URL must be at least 2 characters long.';
 
   @override
-  String get guildVanityUrlTooLong => 'Vanity URL must be no more than 32 characters long.';
+  String get guildVanityUrlTooLong =>
+      'Vanity URL must be no more than 32 characters long.';
 
   @override
-  String get guildVanityUrlInvalidCharacters => 'Vanity URL can only contain letters, numbers and hyphens between them.';
+  String get guildVanityUrlInvalidCharacters =>
+      'Vanity URL can only contain letters, numbers and hyphens between them.';
 
   @override
   String get operatorPassWallTitle => 'Operators\' wall';
@@ -17764,34 +19480,41 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get operatorPassWallShowMeLabel => 'Show me on the wall';
 
   @override
-  String get operatorPassWallSendChangesLabel => 'Send profile changes to the wall';
+  String get operatorPassWallSendChangesLabel =>
+      'Send profile changes to the wall';
 
   @override
-  String get operatorPassWallReleaseListLabel => 'Add my name to the yearly Operators list';
+  String get operatorPassWallReleaseListLabel =>
+      'Add my name to the yearly Operators list';
 
   @override
-  String get operatorPassWallReleaseListDescription => 'Each yearly list goes into the notes of a Larixy release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
+  String get operatorPassWallReleaseListDescription =>
+      'Each yearly list goes into the notes of a Larixy release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
 
   @override
   String get operatorPassLabsTitle => 'Larixy Labs';
 
   @override
-  String get operatorPassLabsDescription => 'Your pass opens #operators in Larixy Labs, where you can talk about self-hosting, bots and the API.';
+  String get operatorPassLabsDescription =>
+      'Your pass opens #operators in Larixy Labs, where you can talk about self-hosting, bots and the API.';
 
   @override
   String get operatorPassShowOperatorsLabel => 'Show #operators';
 
   @override
-  String get operatorPassShowOperatorsDescription => 'Turning this off takes away your access to #operators until you turn it on again.';
+  String get operatorPassShowOperatorsDescription =>
+      'Turning this off takes away your access to #operators until you turn it on again.';
 
   @override
   String get operatorPassGreetingLabel => 'Welcome me in #operators';
 
   @override
-  String get operatorPassGreetingDescription => 'We welcome you by name in #operators once, soon after your pass is delivered or you turn this on.';
+  String get operatorPassGreetingDescription =>
+      'We welcome you by name in #operators once, soon after your pass is delivered or you turn this on.';
 
   @override
-  String get operatorPassUpdateFailed => 'Couldn\'t update your Operator Pass settings.';
+  String get operatorPassUpdateFailed =>
+      'Couldn\'t update your Operator Pass settings.';
 
   @override
   String get macPermissionMicrophone => 'Microphone';
@@ -17812,10 +19535,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get macPermissionCameraPurpose => 'Lets people see you on video.';
 
   @override
-  String get macPermissionScreenRecordingPurpose => 'Lets you share your screen or a window.';
+  String get macPermissionScreenRecordingPurpose =>
+      'Lets you share your screen or a window.';
 
   @override
-  String get macPermissionInputMonitoringPurpose => 'Lets push-to-talk and keybinds work in other apps.';
+  String get macPermissionInputMonitoringPurpose =>
+      'Lets push-to-talk and keybinds work in other apps.';
 
   @override
   String get macPermissionAllow => 'Allow';
@@ -17859,21 +19584,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String audioAndVideoPushToTalkPermissionLimited(String productName, String permissionName) {
+  String audioAndVideoPushToTalkPermissionLimited(
+    String productName,
+    String permissionName,
+  ) {
     return 'Push-to-talk only works while $productName is focused until $permissionName is enabled.';
   }
 
   @override
-  String get audioAndVideoPushToTalkGlobalDescription => 'Your microphone only transmits while you hold the push-to-talk key.';
+  String get audioAndVideoPushToTalkGlobalDescription =>
+      'Your microphone only transmits while you hold the push-to-talk key.';
 
   @override
-  String get mediaPermissionBlockedMicrophoneTitle => 'Microphone permission required';
+  String get mediaPermissionBlockedMicrophoneTitle =>
+      'Microphone permission required';
 
   @override
   String get mediaPermissionBlockedCameraTitle => 'Camera permission required';
 
   @override
-  String get mediaPermissionBlockedScreenTitle => 'Screen recording permission required';
+  String get mediaPermissionBlockedScreenTitle =>
+      'Screen recording permission required';
 
   @override
   String mediaPermissionBlockedMicrophoneBody(String productName) {
@@ -18014,10 +19745,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get gifImportMore => 'Import more';
 
   @override
-  String get gifImportBackground => 'You can close this modal. The import will continue in the background.';
+  String get gifImportBackground =>
+      'You can close this modal. The import will continue in the background.';
 
   @override
-  String gifImportProgress(int processedCount, int totalCount, int importedCount) {
+  String gifImportProgress(
+    int processedCount,
+    int totalCount,
+    int importedCount,
+  ) {
     return 'Importing… $processedCount / $totalCount processed, $importedCount added.';
   }
 
@@ -18037,8 +19773,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       importedCount,
       locale: localeName,
-      other: 'Import complete. Added $importedCount GIFs, skipped $skippedCount (duplicates or over the limit).',
-      one: 'Import complete. Added 1 GIF, skipped $skippedCount (duplicates or over the limit).',
+      other:
+          'Import complete. Added $importedCount GIFs, skipped $skippedCount (duplicates or over the limit).',
+      one:
+          'Import complete. Added 1 GIF, skipped $skippedCount (duplicates or over the limit).',
     );
     return '$_temp0';
   }
@@ -18086,32 +19824,44 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get searchProviderPickerWebSearchTitle => 'Pick a web search provider';
 
   @override
-  String get searchProviderPickerReverseImageTitle => 'Pick a reverse image search provider';
+  String get searchProviderPickerReverseImageTitle =>
+      'Pick a reverse image search provider';
 
   @override
-  String get searchProviderPickerTranslationTitle => 'Pick a translation provider';
+  String get searchProviderPickerTranslationTitle =>
+      'Pick a translation provider';
 
   @override
   String get searchProviderPickerWebSearchLabel => 'Web search provider';
 
   @override
-  String get searchProviderPickerReverseImageLabel => 'Reverse image search provider';
+  String get searchProviderPickerReverseImageLabel =>
+      'Reverse image search provider';
 
   @override
   String get searchProviderPickerTranslationLabel => 'Translation provider';
 
   @override
-  String searchProviderPickerWebSearchDescription(String productName, String settingsPath) {
+  String searchProviderPickerWebSearchDescription(
+    String productName,
+    String settingsPath,
+  ) {
     return 'Choose where $productName should search highlighted text. We\'ll remember your pick. You can change it or add your own provider later in $settingsPath.';
   }
 
   @override
-  String searchProviderPickerReverseImageDescription(String productName, String settingsPath) {
+  String searchProviderPickerReverseImageDescription(
+    String productName,
+    String settingsPath,
+  ) {
     return 'Choose where $productName should send images for reverse image search. We\'ll remember your pick. You can change it or add your own provider later in $settingsPath.';
   }
 
   @override
-  String searchProviderPickerTranslationDescription(String productName, String settingsPath) {
+  String searchProviderPickerTranslationDescription(
+    String productName,
+    String settingsPath,
+  ) {
     return 'Choose where $productName should send highlighted text for translation. We\'ll remember your pick. You can change it or add your own provider later in $settingsPath.';
   }
 
@@ -18131,69 +19881,57 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String chatMediaCopy(String kind) {
-    String _temp0 = intl.Intl.selectLogic(
-      kind,
-      {
-        'image': 'Copy image',
-        'gif': 'Copy GIF',
-        'gifv': 'Copy GIF',
-        'video': 'Copy video',
-        'audio': 'Copy audio',
-        'file': 'Copy link',
-        'other': 'Copy media',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'image': 'Copy image',
+      'gif': 'Copy GIF',
+      'gifv': 'Copy GIF',
+      'video': 'Copy video',
+      'audio': 'Copy audio',
+      'file': 'Copy link',
+      'other': 'Copy media',
+    });
     return '$_temp0';
   }
 
   @override
   String chatMediaCopyLink(String kind) {
-    String _temp0 = intl.Intl.selectLogic(
-      kind,
-      {
-        'image': 'Copy image link',
-        'gif': 'Copy GIF link',
-        'gifv': 'Copy GIF link',
-        'video': 'Copy video link',
-        'audio': 'Copy audio link',
-        'file': 'Copy file link',
-        'other': 'Copy link',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'image': 'Copy image link',
+      'gif': 'Copy GIF link',
+      'gifv': 'Copy GIF link',
+      'video': 'Copy video link',
+      'audio': 'Copy audio link',
+      'file': 'Copy file link',
+      'other': 'Copy link',
+    });
     return '$_temp0';
   }
 
   @override
   String chatMediaOpenLink(String kind) {
-    String _temp0 = intl.Intl.selectLogic(
-      kind,
-      {
-        'image': 'Open image link',
-        'gif': 'Open GIF link',
-        'gifv': 'Open GIF link',
-        'video': 'Open video link',
-        'audio': 'Open audio link',
-        'file': 'Open file link',
-        'other': 'Open link',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'image': 'Open image link',
+      'gif': 'Open GIF link',
+      'gifv': 'Open GIF link',
+      'video': 'Open video link',
+      'audio': 'Open audio link',
+      'file': 'Open file link',
+      'other': 'Open link',
+    });
     return '$_temp0';
   }
 
   @override
   String chatMediaDownload(String kind) {
-    String _temp0 = intl.Intl.selectLogic(
-      kind,
-      {
-        'image': 'Download image',
-        'gif': 'Download GIF',
-        'gifv': 'Download GIF',
-        'video': 'Download video',
-        'audio': 'Download audio',
-        'file': 'Download file',
-        'other': 'Download media',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(kind, {
+      'image': 'Download image',
+      'gif': 'Download GIF',
+      'gifv': 'Download GIF',
+      'video': 'Download video',
+      'audio': 'Download audio',
+      'file': 'Download file',
+      'other': 'Download media',
+    });
     return '$_temp0';
   }
 
@@ -18212,10 +19950,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get railMenuCollapseInlineDmList => 'Collapse inline DM list';
 
   @override
-  String get railMenuShowUnreadDmCountWhenCollapsed => 'Show unread DM count when collapsed';
+  String get railMenuShowUnreadDmCountWhenCollapsed =>
+      'Show unread DM count when collapsed';
 
   @override
-  String get railMenuShowIncomingFriendRequestCount => 'Show incoming friend request count';
+  String get railMenuShowIncomingFriendRequestCount =>
+      'Show incoming friend request count';
 
   @override
   String get railMenuMarkAllCommunitiesRead => 'Mark all communities as read';
@@ -18245,7 +19985,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get railMenuGroupChatAddsNobody => 'Group chat adds: nobody';
 
   @override
-  String get railMenuGroupChatAddsFriendsOnly => 'Group chat adds: friends only';
+  String get railMenuGroupChatAddsFriendsOnly =>
+      'Group chat adds: friends only';
 
   @override
   String get railMenuGroupChatAddsEveryone => 'Group chat adds: everyone';
@@ -18260,7 +20001,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get channelHeaderHideMembers => 'Hide members';
 
   @override
-  String get channelHeaderMembersUnavailable => 'Member list unavailable at this screen width';
+  String get channelHeaderMembersUnavailable =>
+      'Member list unavailable at this screen width';
 
   @override
   String chatInlineEditEscapeHint(String action) {
@@ -18302,7 +20044,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerPlusCustomize => 'Customize';
 
   @override
-  String get composerPlusCannotUploadFiles => 'You can\'t upload files in this channel.';
+  String get composerPlusCannotUploadFiles =>
+      'You can\'t upload files in this channel.';
 
   @override
   String get composerPendingStickerRemove => 'Remove sticker';
@@ -18318,13 +20061,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get uploadDropDescription => 'You can add comments before uploading. Hold Shift to upload directly.';
+  String get uploadDropDescription =>
+      'You can add comments before uploading. Hold Shift to upload directly.';
 
   @override
-  String get uploadDropDirectDescription => 'Files will be sent immediately without preview.';
+  String get uploadDropDirectDescription =>
+      'Files will be sent immediately without preview.';
 
   @override
-  String get uploadDropSlowmodeDescription => 'You can add comments before uploading. Direct upload is disabled during slowmode.';
+  String get uploadDropSlowmodeDescription =>
+      'You can add comments before uploading. Direct upload is disabled during slowmode.';
 
   @override
   String get uploadDropDirectActive => 'Direct upload active';
@@ -18421,7 +20167,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userProfileEditNoteLabel => 'Edit note';
 
   @override
-  String get userProfileLimitedNotice => 'This user has limited their profile. Some details are hidden from people who aren\'t their friends.';
+  String get userProfileLimitedNotice =>
+      'This user has limited their profile. Some details are hidden from people who aren\'t their friends.';
 
   @override
   String get userProfileVoiceInVoice => 'In voice';
@@ -18534,7 +20281,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindActionSwitchAccountRecent => 'Switch back to last account';
 
   @override
-  String get keybindActionJumpOtherAccountMention => 'Jump to newest mention on another account';
+  String get keybindActionJumpOtherAccountMention =>
+      'Jump to newest mention on another account';
 
   @override
   String get keybindActionSearchOtherAccounts => 'Search other accounts';
@@ -18545,7 +20293,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get keybindsNoOtherAccountMentions => 'No new mentions on your other accounts.';
+  String get keybindsNoOtherAccountMentions =>
+      'No new mentions on your other accounts.';
 
   @override
   String get quickSwitcherSectionOtherAccounts => 'Other accounts';
@@ -18591,7 +20340,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get quickSwitcherSearchingPeople => 'Searching for people...';
 
   @override
-  String quickSwitcherSuggestionForQuery(String query, String label, int position, int count) {
+  String quickSwitcherSuggestionForQuery(
+    String query,
+    String label,
+    int position,
+    int count,
+  ) {
     return 'Autocomplete suggestion for $query: $label, $position of $count';
   }
 
@@ -18606,7 +20360,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get quickSwitcherRecentChannelsEmpty => 'Your recent channels show up here';
+  String get quickSwitcherRecentChannelsEmpty =>
+      'Your recent channels show up here';
 
   @override
   String get quickSwitcherNoOtherAccounts => 'No other accounts are signed in';
@@ -18655,7 +20410,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindsResetAllTitle => 'Reset all keybinds?';
 
   @override
-  String get keybindsResetAllDescription => 'This removes every custom keybind and re-enables all built-in keybinds. This cannot be undone.';
+  String get keybindsResetAllDescription =>
+      'This removes every custom keybind and re-enables all built-in keybinds. This cannot be undone.';
 
   @override
   String keybindsConflictsWith(String label) {
@@ -18684,7 +20440,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get keybindsChipUnassigned => 'Unassigned';
 
   @override
-  String get keybindsPausedWhileRecording => 'Keybinds are paused while recording.';
+  String get keybindsPausedWhileRecording =>
+      'Keybinds are paused while recording.';
 
   @override
   String get keybindRecorderClear => 'Clear keybind';
@@ -18699,7 +20456,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get accountSwitcherOpenHint => 'Open this anytime with';
 
   @override
-  String get accountSwitcherManageHint => 'Choose an account to manage it, or drag accounts to reorder them.';
+  String get accountSwitcherManageHint =>
+      'Choose an account to manage it, or drag accounts to reorder them.';
 
   @override
   String get accountSwitcherDone => 'Done';
@@ -18737,7 +20495,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get userAreaPushToTalkOnNoKey => 'Push-to-talk is on. Hold your push-to-talk key to speak.';
+  String get userAreaPushToTalkOnNoKey =>
+      'Push-to-talk is on. Hold your push-to-talk key to speak.';
 
   @override
   String get voiceMutedByModerators => 'Muted by moderators';
@@ -18831,16 +20590,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceMenuCollapseDevices => 'Collapse devices';
 
   @override
-  String get voiceStreamDoubleClickTip => 'Double-click someone to watch their stream.';
+  String get voiceStreamDoubleClickTip =>
+      'Double-click someone to watch their stream.';
 
   @override
   String get voicePipResize => 'Resize picture-in-picture';
 
   @override
-  String get voicePipDisableScreenSharePopouts => 'Disable screen share picture-in-picture popouts';
+  String get voicePipDisableScreenSharePopouts =>
+      'Disable screen share picture-in-picture popouts';
 
   @override
-  String get voicePipDisableScreenSharePopoutsTitle => 'Disable screen share picture-in-picture popouts?';
+  String get voicePipDisableScreenSharePopoutsTitle =>
+      'Disable screen share picture-in-picture popouts?';
 
   @override
   String voicePipDisableScreenSharePopoutsDescription(String settingsPath) {
@@ -18854,10 +20616,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceScreenShareShareAudio => 'Share audio';
 
   @override
-  String get voiceScreenSharePreviewsEnabled => 'Screen share previews are enabled.';
+  String get voiceScreenSharePreviewsEnabled =>
+      'Screen share previews are enabled.';
 
   @override
-  String get voiceScreenSharePreviewsDisabled => 'Screen share previews are disabled.';
+  String get voiceScreenSharePreviewsDisabled =>
+      'Screen share previews are disabled.';
 
   @override
   String get voiceScreenSharePreviewsDisable => 'Disable';
@@ -18866,13 +20630,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get voiceScreenSharePreviewsEnable => 'Enable';
 
   @override
-  String get voiceScreenSharePreviewsLearnMore => 'Learn about screen share previews';
+  String get voiceScreenSharePreviewsLearnMore =>
+      'Learn about screen share previews';
 
   @override
   String get voiceScreenSharePreviewsTitle => 'Screen share previews';
 
   @override
-  String get voiceScreenSharePreviewsToggleDescription => 'Upload preview frames for screen shares.';
+  String get voiceScreenSharePreviewsToggleDescription =>
+      'Upload preview frames for screen shares.';
 
   @override
   String voiceScreenSharePreviewsInfoGuild(String productName) {
@@ -18905,7 +20671,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get voiceScreenSharePreviewsDisableBody => 'Disabling previews stops future preview uploads. Existing preview images may remain visible until the stream ends or the preview refreshes.';
+  String get voiceScreenSharePreviewsDisableBody =>
+      'Disabling previews stops future preview uploads. Existing preview images may remain visible until the stream ends or the preview refreshes.';
 
   @override
   String get stageAudienceHeading => 'Listening';
@@ -18952,7 +20719,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageNotifyEveryone => 'Mention everyone in this community';
 
   @override
-  String get stageNotifyEveryoneDescription => 'They get a notification when you go live.';
+  String get stageNotifyEveryoneDescription =>
+      'They get a notification when you go live.';
 
   @override
   String get stageSaveTopic => 'Save';
@@ -18982,25 +20750,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageSpeakersFull => 'The stage is full.';
 
   @override
-  String get stageRequestQueueFull => 'Too many people are asking to speak right now.';
+  String get stageRequestQueueFull =>
+      'Too many people are asking to speak right now.';
 
   @override
   String get stageNotLive => 'This stage isn\'t live.';
 
   @override
-  String get stageUnavailable => 'Stages aren\'t available in this community right now.';
+  String get stageUnavailable =>
+      'Stages aren\'t available in this community right now.';
 
   @override
   String get stageNotInStage => 'This member isn\'t in the stage anymore.';
 
   @override
-  String get stageRequestClock => 'Your device\'s clock is set too far ahead. Check its date and time, then raise your hand again.';
+  String get stageRequestClock =>
+      'Your device\'s clock is set too far ahead. Check its date and time, then raise your hand again.';
 
   @override
-  String get stageJoinFull => 'This stage is full right now. Try again in a little while.';
+  String get stageJoinFull =>
+      'This stage is full right now. Try again in a little while.';
 
   @override
-  String get stageJoinClientUnsupported => 'This stage can\'t be joined from this connection yet. Restart Larixy and try again.';
+  String get stageJoinClientUnsupported =>
+      'This stage can\'t be joined from this connection yet. Restart Larixy and try again.';
 
   @override
   String get channelTypeStage => 'Stage';
@@ -19009,7 +20782,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageChannelLabel => 'Stage channel';
 
   @override
-  String get createChannelTypeStageDescription => 'Host talks and events for a large audience';
+  String get createChannelTypeStageDescription =>
+      'Host talks and events for a large audience';
 
   @override
   String get channelA11yStageKind => 'stage channel';
@@ -19069,19 +20843,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionRequestToSpeak => 'Request to speak';
 
   @override
-  String get permissionRequestToSpeakDescription => 'Ask to speak in stage channels. Stage moderators decide who becomes a speaker.';
+  String get permissionRequestToSpeakDescription =>
+      'Ask to speak in stage channels. Stage moderators decide who becomes a speaker.';
 
   @override
-  String get permissionRequestToSpeakChannelDescription => 'Ask to speak in this stage. Stage moderators decide who becomes a speaker.';
+  String get permissionRequestToSpeakChannelDescription =>
+      'Ask to speak in this stage. Stage moderators decide who becomes a speaker.';
 
   @override
   String get permissionModerateStage => 'Moderate stage';
 
   @override
-  String get permissionModerateStageDescription => 'Lets members invite speakers, move speakers back to the audience, change the topic and start or end the stage in stage channels. Does not let them edit or delete channels.';
+  String get permissionModerateStageDescription =>
+      'Lets members invite speakers, move speakers back to the audience, change the topic and start or end the stage in stage channels. Does not let them edit or delete channels.';
 
   @override
-  String get permissionModerateStageChannelDescription => 'Lets members invite speakers, move speakers back to the audience, change the topic and start or end this stage. Does not let them edit or delete the channel.';
+  String get permissionModerateStageChannelDescription =>
+      'Lets members invite speakers, move speakers back to the audience, change the topic and start or end this stage. Does not let them edit or delete the channel.';
 
   @override
   String get permissionCategoryStage => 'Stage';
@@ -19118,7 +20896,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageAudienceCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19133,7 +20912,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageSpeakingCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19172,7 +20952,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageManySpeaking(String first, String second, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19218,7 +20999,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageNoRequests => 'No requests yet';
 
   @override
-  String get stageNoRequestsDescription => 'When a listener raises a hand, they show up here.';
+  String get stageNoRequestsDescription =>
+      'When a listener raises a hand, they show up here.';
 
   @override
   String get stageAllowRequests => 'Let anyone raise a hand';
@@ -19242,7 +21024,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageEndForEveryone => 'End stage for everyone';
 
   @override
-  String get stageEndConfirmStayBody => 'Everyone on stage goes back to listening and nobody is disconnected.';
+  String get stageEndConfirmStayBody =>
+      'Everyone on stage goes back to listening and nobody is disconnected.';
 
   @override
   String get stageEndTooTitle => 'Do you want to also end the stage?';
@@ -19296,7 +21079,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get stageMovedToAudienceToast => 'A moderator moved you back to listening.';
+  String get stageMovedToAudienceToast =>
+      'A moderator moved you back to listening.';
 
   @override
   String get stageStartDescription => 'Everyone can listen once it is live.';
@@ -19343,7 +21127,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageSpeakerAndOthers(String name, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19362,7 +21147,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stagePeopleSpeaking(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19391,14 +21177,17 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageOtherDevicesPrompt(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'You\'re already in this stage on $countString other devices. What would you like to do?',
-      one: 'You\'re already in this stage on $countString other device. What would you like to do?',
+      other:
+          'You\'re already in this stage on $countString other devices. What would you like to do?',
+      one:
+          'You\'re already in this stage on $countString other device. What would you like to do?',
     );
     return '$_temp0';
   }
@@ -19408,8 +21197,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       limit,
       locale: localeName,
-      other: 'You\'re already using all $limit allowed connections for this stage. Switch to this device or cancel.',
-      one: 'You\'re already in this stage on another device. Switch to this device or cancel.',
+      other:
+          'You\'re already using all $limit allowed connections for this stage. Switch to this device or cancel.',
+      one:
+          'You\'re already in this stage on another device. Switch to this device or cancel.',
     );
     return '$_temp0';
   }
@@ -19472,7 +21263,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String channelA11yVoiceCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19486,9 +21278,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String channelA11yVoiceCountWithLimit(int count, int limit) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
-    final intl.NumberFormat limitNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat limitNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String limitString = limitNumberFormat.format(limit);
 
     return '$countString of $limitString people in voice';
@@ -19499,7 +21293,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String navA11yStageCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19530,7 +21325,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String messageA11yReactionItem(String emoji, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     return '$emoji $countString';
@@ -19548,7 +21344,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String messageA11yNewMessagesLoaded(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19570,7 +21367,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String settingsA11yColorHueValue(int degrees) {
-    final intl.NumberFormat degreesNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat degreesNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String degreesString = degreesNumberFormat.format(degrees);
 
     return '$degreesString degrees';
@@ -19581,9 +21379,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String settingsA11yColorAreaValue(int saturation, int brightness) {
-    final intl.NumberFormat saturationNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat saturationNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String saturationString = saturationNumberFormat.format(saturation);
-    final intl.NumberFormat brightnessNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat brightnessNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String brightnessString = brightnessNumberFormat.format(brightness);
 
     return 'Saturation $saturationString%, brightness $brightnessString%';
@@ -19642,24 +21442,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pickerA11ySavedMediaItem(String name, String type) {
-    String _temp0 = intl.Intl.selectLogic(
-      type,
-      {
-        'image': '$name, image',
-        'gif': '$name, GIF',
-        'video': '$name, video',
-        'audio': '$name, audio',
-        'other': '$name',
-      },
-    );
+    String _temp0 = intl.Intl.selectLogic(type, {
+      'image': '$name, image',
+      'gif': '$name, GIF',
+      'video': '$name, video',
+      'audio': '$name, audio',
+      'other': '$name',
+    });
     return '$_temp0';
   }
 
   @override
   String pickerA11yGalleryPhoto(int position, int total) {
-    final intl.NumberFormat positionNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat positionNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String positionString = positionNumberFormat.format(position);
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     return 'Photo, $positionString of $totalString';
@@ -19667,19 +21466,27 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pickerA11yGalleryVideo(int position, int total) {
-    final intl.NumberFormat positionNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat positionNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String positionString = positionNumberFormat.format(position);
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     return 'Video, $positionString of $totalString';
   }
 
   @override
-  String pickerA11yGalleryVideoDuration(String duration, int position, int total) {
-    final intl.NumberFormat positionNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+  String pickerA11yGalleryVideoDuration(
+    String duration,
+    int position,
+    int total,
+  ) {
+    final intl.NumberFormat positionNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String positionString = positionNumberFormat.format(position);
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     return 'Video, $duration, $positionString of $totalString';
@@ -19713,7 +21520,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String composerA11ySuggestionCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19730,7 +21538,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get composerA11yRecordVoiceMessage => 'Record voice message';
 
   @override
-  String get composerA11yRecordVoiceMessageHint => 'Starts a hands-free recording';
+  String get composerA11yRecordVoiceMessageHint =>
+      'Starts a hands-free recording';
 
   @override
   String get voiceA11yAnnounceConnecting => 'Connecting to voice';
@@ -19802,7 +21611,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageA11yRaisedHands(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19849,7 +21659,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageA11yHeadingCount(String label, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     return '$label, $countString';
@@ -19895,7 +21706,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String navA11yPendingFriendRequests(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19927,7 +21739,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String navA11yQuickSwitcherResultCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -19968,7 +21781,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String voiceA11yConnectionQuality(String quality, int latency) {
-    final intl.NumberFormat latencyNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat latencyNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String latencyString = latencyNumberFormat.format(latency);
 
     return 'Connection: $quality, $latencyString ms';
@@ -19976,22 +21790,28 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String voiceA11yPageOf(int page, int count) {
-    final intl.NumberFormat pageNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat pageNumberFormat = intl.NumberFormat.decimalPattern(
+      localeName,
+    );
     final String pageString = pageNumberFormat.format(page);
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     return 'Page $pageString of $countString';
   }
 
   @override
-  String get voiceA11yStageMediaBlocked => 'Not available on this stage right now';
+  String get voiceA11yStageMediaBlocked =>
+      'Not available on this stage right now';
 
   @override
-  String get voiceControlVideoNoPermission => 'You can\'t turn on your camera in this channel';
+  String get voiceControlVideoNoPermission =>
+      'You can\'t turn on your camera in this channel';
 
   @override
-  String get voiceControlScreenShareNoPermission => 'You can\'t share your screen in this channel';
+  String get voiceControlScreenShareNoPermission =>
+      'You can\'t share your screen in this channel';
 
   @override
   String settingsA11yKeybindRecordFor(String action) {
@@ -20038,7 +21858,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String settingsA11yPercent(int value) {
-    final intl.NumberFormat valueNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat valueNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String valueString = valueNumberFormat.format(value);
 
     return '$valueString%';
@@ -20173,7 +21994,9 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String navA11yPage(int page) {
-    final intl.NumberFormat pageNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat pageNumberFormat = intl.NumberFormat.decimalPattern(
+      localeName,
+    );
     final String pageString = pageNumberFormat.format(page);
 
     return 'Page $pageString';
@@ -20199,7 +22022,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String mediaA11yHours(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20213,7 +22037,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String mediaA11yMinutes(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20227,7 +22052,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String mediaA11ySeconds(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20254,9 +22080,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String mediaA11yGridImage(String name, int position, int total) {
-    final intl.NumberFormat positionNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat positionNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String positionString = positionNumberFormat.format(position);
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     return '$name, image $positionString of $totalString';
@@ -20264,9 +22092,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String mediaA11yGridVideo(String name, int position, int total) {
-    final intl.NumberFormat positionNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat positionNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String positionString = positionNumberFormat.format(position);
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     return '$name, video $positionString of $totalString';
@@ -20274,7 +22104,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String chatA11yReactionChip(String emoji, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20316,7 +22147,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String forumA11yReactionCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20342,7 +22174,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String voiceA11yStreamVolumeMuted(int value) {
-    final intl.NumberFormat valueNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat valueNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String valueString = valueNumberFormat.format(value);
 
     return 'Muted, $valueString%';
@@ -20353,7 +22186,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String voiceA11yPipWidth(int width) {
-    final intl.NumberFormat widthNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat widthNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String widthString = widthNumberFormat.format(width);
 
     return '$widthString pixels wide';
@@ -20377,7 +22211,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageStartTitle => 'Ready to go live?';
 
   @override
-  String get stageStartSubtitle => 'People see the topic in the channel list and on the stage.';
+  String get stageStartSubtitle =>
+      'People see the topic in the channel list and on the stage.';
 
   @override
   String stageInvitedDialogBody(String channel) {
@@ -20449,7 +22284,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stageWelcomeTitle => 'You joined as a listener';
 
   @override
-  String get stageWelcomeBody => 'You are here to listen for now. Raise your hand if you want to say something, and a moderator can bring you up.';
+  String get stageWelcomeBody =>
+      'You are here to listen for now. Raise your hand if you want to say something, and a moderator can bring you up.';
 
   @override
   String get stageWelcomeConfirm => 'Start listening';
@@ -20464,10 +22300,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get stagePanelScreen => 'Screen';
 
   @override
-  String get stageCameraSpeakersOnly => 'Only people on stage can turn on the camera';
+  String get stageCameraSpeakersOnly =>
+      'Only people on stage can turn on the camera';
 
   @override
-  String get stageScreenSpeakersOnly => 'Only people on stage can share their screen';
+  String get stageScreenSpeakersOnly =>
+      'Only people on stage can share their screen';
 
   @override
   String get stageWaitingTitle => 'Waiting for the stage to start';
@@ -20490,7 +22328,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String stageWaitingMany(String name, int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20506,7 +22345,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get settingsAlwaysShowCallControlsLabel => 'Always show call controls';
 
   @override
-  String get settingsAlwaysShowCallControlsDescription => 'Keep the call controls and tile buttons on screen during calls instead of hiding them when idle.';
+  String get settingsAlwaysShowCallControlsDescription =>
+      'Keep the call controls and tile buttons on screen during calls instead of hiding them when idle.';
 
   @override
   String get navA11yTyping => 'typing';
@@ -20534,7 +22374,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollCreateAnswerHint(int number) {
-    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat numberNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String numberString = numberNumberFormat.format(number);
 
     return 'Answer $numberString';
@@ -20548,7 +22389,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollCreateRemoveAnswer(int number) {
-    final intl.NumberFormat numberNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat numberNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String numberString = numberNumberFormat.format(number);
 
     return 'Remove answer $numberString';
@@ -20591,28 +22433,33 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get pollCreateResultsAlways => 'Always';
 
   @override
-  String get pollCreateResultsAlwaysHint => 'Everyone can see the counts while the poll is open.';
+  String get pollCreateResultsAlwaysHint =>
+      'Everyone can see the counts while the poll is open.';
 
   @override
   String get pollCreateResultsAfterVoting => 'After voting';
 
   @override
-  String get pollCreateResultsAfterVotingHint => 'People see the counts once they vote.';
+  String get pollCreateResultsAfterVotingHint =>
+      'People see the counts once they vote.';
 
   @override
   String get pollCreateResultsAfterEnd => 'When the poll ends';
 
   @override
-  String get pollCreateResultsAfterEndHint => 'Counts stay hidden until the poll ends.';
+  String get pollCreateResultsAfterEndHint =>
+      'Counts stay hidden until the poll ends.';
 
   @override
   String get pollCreateResultsSummaryAlways => 'Results always shown';
 
   @override
-  String get pollCreateResultsSummaryAfterVoting => 'Results shown after voting';
+  String get pollCreateResultsSummaryAfterVoting =>
+      'Results shown after voting';
 
   @override
-  String get pollCreateResultsSummaryAfterEnd => 'Results shown when the poll ends';
+  String get pollCreateResultsSummaryAfterEnd =>
+      'Results shown when the poll ends';
 
   @override
   String pollCreateSummaryWithMultiple(String results) {
@@ -20620,11 +22467,13 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get pollCreateSettingsFixed => 'You can\'t change these after posting.';
+  String get pollCreateSettingsFixed =>
+      'You can\'t change these after posting.';
 
   @override
   String pollDurationHours(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20638,7 +22487,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollDurationDays(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20652,7 +22502,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollDurationWeeks(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20671,19 +22522,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get pollSelectMultipleAnswers => 'Select one or more answers';
 
   @override
-  String get pollPrivacyPublic => 'Public poll. Everyone in this channel can see how you vote.';
+  String get pollPrivacyPublic =>
+      'Public poll. Everyone in this channel can see how you vote.';
 
   @override
-  String get pollPrivacyModerators => 'Anonymous poll. Moderators can see how you vote, other members can\'t.';
+  String get pollPrivacyModerators =>
+      'Anonymous poll. Moderators can see how you vote, other members can\'t.';
 
   @override
-  String get pollPrivacyAnonymous => 'Anonymous poll. Other members and moderators can\'t see how you vote.';
+  String get pollPrivacyAnonymous =>
+      'Anonymous poll. Other members and moderators can\'t see how you vote.';
 
   @override
-  String get pollPrivacyAnonymousGroup => 'Anonymous poll. Other people in this group can\'t see how you vote.';
+  String get pollPrivacyAnonymousGroup =>
+      'Anonymous poll. Other people in this group can\'t see how you vote.';
 
   @override
-  String get pollPrivacySmallGroup => 'In a small group, the count changing can give your vote away.';
+  String get pollPrivacySmallGroup =>
+      'In a small group, the count changing can give your vote away.';
 
   @override
   String get pollResultsAfterVoting => 'Results show after you vote.';
@@ -20722,7 +22578,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollVoteCount(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20747,7 +22604,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollMinutesLeft(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20761,7 +22619,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollHoursLeft(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20775,7 +22634,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pollDaysLeft(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     String _temp0 = intl.Intl.pluralLogic(
@@ -20794,7 +22654,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get pollEndTitle => 'End poll now?';
 
   @override
-  String get pollEndBody => 'Voting stops right away and everyone sees the final results.';
+  String get pollEndBody =>
+      'Voting stops right away and everyone sees the final results.';
 
   @override
   String get pollEndConfirm => 'End poll';
@@ -20803,7 +22664,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get pollEndFailed => 'The poll couldn\'t be ended. Try again.';
 
   @override
-  String get pollVoteTimedOut => 'You can\'t vote in polls while you\'re timed out.';
+  String get pollVoteTimedOut =>
+      'You can\'t vote in polls while you\'re timed out.';
 
   @override
   String get pollVoteEnded => 'This poll has ended.';
@@ -20815,7 +22677,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get pollVoteSingleAnswer => 'This poll only allows one answer.';
 
   @override
-  String get pollVoteLimitReached => 'That answer already has the most votes it can get.';
+  String get pollVoteLimitReached =>
+      'That answer already has the most votes it can get.';
 
   @override
   String get pollVoteFailed => 'Your vote didn\'t go through. Try again.';
@@ -20865,34 +22728,43 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get permissionCreatePolls => 'Create polls';
 
   @override
-  String get permissionCreatePollsDescription => 'Post polls that members can vote on.';
+  String get permissionCreatePollsDescription =>
+      'Post polls that members can vote on.';
 
   @override
-  String get permissionCreatePollsChannelDescription => 'Post polls in this channel.';
+  String get permissionCreatePollsChannelDescription =>
+      'Post polls in this channel.';
 
   @override
-  String get permissionSeeVotesOnAnonymousPolls => 'See votes on anonymous polls';
+  String get permissionSeeVotesOnAnonymousPolls =>
+      'See votes on anonymous polls';
 
   @override
-  String get permissionSeeVotesOnAnonymousPollsDescription => 'See who voted for each answer on anonymous polls, in channels where \"Moderators can see anonymous votes\" is on.';
+  String get permissionSeeVotesOnAnonymousPollsDescription =>
+      'See who voted for each answer on anonymous polls, in channels where \"Moderators can see anonymous votes\" is on.';
 
   @override
-  String get permissionSeeVotesOnAnonymousPollsChannelDescription => 'See who voted for each answer on anonymous polls in this channel, if \"Moderators can see anonymous votes\" is on.';
+  String get permissionSeeVotesOnAnonymousPollsChannelDescription =>
+      'See who voted for each answer on anonymous polls in this channel, if \"Moderators can see anonymous votes\" is on.';
 
   @override
   String get selfAssignableRolesPageTitle => 'Roles';
 
   @override
-  String get selfAssignableRolesNotAvailableTitle => 'There\'s nothing to pick here';
+  String get selfAssignableRolesNotAvailableTitle =>
+      'There\'s nothing to pick here';
 
   @override
-  String get selfAssignableRolesNotAvailableBody => 'This community doesn\'t have any roles you can pick.';
+  String get selfAssignableRolesNotAvailableBody =>
+      'This community doesn\'t have any roles you can pick.';
 
   @override
-  String get selfAssignableRolesIntro => 'Pick roles for yourself. You can change them at any time.';
+  String get selfAssignableRolesIntro =>
+      'Pick roles for yourself. You can change them at any time.';
 
   @override
-  String get selfAssignableRolesEmptySectionHint => 'Members can\'t see this section until it has a role.';
+  String get selfAssignableRolesEmptySectionHint =>
+      'Members can\'t see this section until it has a role.';
 
   @override
   String get selfAssignableRolesPickOne => 'Pick one';
@@ -20903,13 +22775,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get selfAssignableRolesLockedSectionHint => 'Only members with a required role can see this section.';
+  String get selfAssignableRolesLockedSectionHint =>
+      'Only members with a required role can see this section.';
 
   @override
-  String get selfAssignableRolesNoSectionsForEditors => 'Add a section with some text and roles, and members can pick those roles here.';
+  String get selfAssignableRolesNoSectionsForEditors =>
+      'Add a section with some text and roles, and members can pick those roles here.';
 
   @override
-  String get selfAssignableRolesNoRolesToPick => 'There are no roles to pick right now.';
+  String get selfAssignableRolesNoRolesToPick =>
+      'There are no roles to pick right now.';
 
   @override
   String get selfAssignableRolesAddSection => 'Add section';
@@ -20921,22 +22796,28 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get selfAssignableRolesCantPickYetTitle => 'You can\'t pick roles yet';
 
   @override
-  String get selfAssignableRolesAccountTooNew => 'Your account is too new to pick roles in this community.';
+  String get selfAssignableRolesAccountTooNew =>
+      'Your account is too new to pick roles in this community.';
 
   @override
-  String get selfAssignableRolesNotMemberLongEnough => 'You haven\'t been a member of this community long enough to pick roles.';
+  String get selfAssignableRolesNotMemberLongEnough =>
+      'You haven\'t been a member of this community long enough to pick roles.';
 
   @override
-  String get selfAssignableRolesTimedOut => 'You can\'t pick roles while you\'re timed out.';
+  String get selfAssignableRolesTimedOut =>
+      'You can\'t pick roles while you\'re timed out.';
 
   @override
-  String get selfAssignableRolesFinishAccount => 'Finish setting up your account to pick roles in this community.';
+  String get selfAssignableRolesFinishAccount =>
+      'Finish setting up your account to pick roles in this community.';
 
   @override
-  String get selfAssignableRolesRoleElevated => 'Roles with moderation or admin permissions can\'t be self-assignable.';
+  String get selfAssignableRolesRoleElevated =>
+      'Roles with moderation or admin permissions can\'t be self-assignable.';
 
   @override
-  String get selfAssignableRolesRoleAboveModerators => 'Self-assignable roles must be below every role with moderation permissions.';
+  String get selfAssignableRolesRoleAboveModerators =>
+      'Self-assignable roles must be below every role with moderation permissions.';
 
   @override
   String selfAssignableRolesSectionNumber(int sectionNumber) {
@@ -20969,10 +22850,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get selfAssignableRolesCantOpenSection => 'Some roles in this section are above your highest role. You can\'t open it to more members.';
+  String get selfAssignableRolesCantOpenSection =>
+      'Some roles in this section are above your highest role. You can\'t open it to more members.';
 
   @override
-  String get selfAssignableRolesSectionTextPlaceholder => 'Tell members what these roles are for';
+  String get selfAssignableRolesSectionTextPlaceholder =>
+      'Tell members what these roles are for';
 
   @override
   String selfAssignableRolesRemoveRoleFromSection(String roleName) {
@@ -20990,7 +22873,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get selfAssignableRolesRoleDescriptionPlaceholder => 'Description (optional)';
+  String get selfAssignableRolesRoleDescriptionPlaceholder =>
+      'Description (optional)';
 
   @override
   String get selfAssignableRolesAddAtLeastOneRole => 'Add at least one role.';
@@ -21016,10 +22900,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get selfAssignableRolesRequiredRolesLabel => 'Only show to members with';
+  String get selfAssignableRolesRequiredRolesLabel =>
+      'Only show to members with';
 
   @override
-  String get selfAssignableRolesEveryoneCanSee => 'Everyone can see this section.';
+  String get selfAssignableRolesEveryoneCanSee =>
+      'Everyone can see this section.';
 
   @override
   String selfAssignableRolesStopRequiringRole(String roleName) {
@@ -21027,7 +22913,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get selfAssignableRolesNoSectionsYet => 'No sections yet. Add one to let members pick roles for themselves.';
+  String get selfAssignableRolesNoSectionsYet =>
+      'No sections yet. Add one to let members pick roles for themselves.';
 
   @override
   String get selfAssignableRolesNoRolesToAdd => 'No roles to add';
@@ -21036,28 +22923,35 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get selfAssignableRolesSwitchLabel => 'Self-assignable roles';
 
   @override
-  String get selfAssignableRolesSwitchDescription => 'Members can pick roles for themselves on the Roles page.';
+  String get selfAssignableRolesSwitchDescription =>
+      'Members can pick roles for themselves on the Roles page.';
 
   @override
-  String get selfAssignableRolesRoleIsSelfAssignable => 'Members can pick this role on the Roles page.';
+  String get selfAssignableRolesRoleIsSelfAssignable =>
+      'Members can pick this role on the Roles page.';
 
   @override
-  String get selfAssignableRolesRoleBlockedElevated => 'This role is on the Roles page, but members can\'t pick it while it has moderation permissions.';
+  String get selfAssignableRolesRoleBlockedElevated =>
+      'This role is on the Roles page, but members can\'t pick it while it has moderation permissions.';
 
   @override
-  String get selfAssignableRolesRoleBlockedAboveModerators => 'This role is on the Roles page, but members can\'t pick it until it\'s below every role with moderation permissions.';
+  String get selfAssignableRolesRoleBlockedAboveModerators =>
+      'This role is on the Roles page, but members can\'t pick it until it\'s below every role with moderation permissions.';
 
   @override
   String get selfAssignableRolesPageLinkHint => 'Opens the Roles page';
 
   @override
-  String get auditLogGuildSelfAssignableRolesTurnedOn => 'Turned on self-assignable roles';
+  String get auditLogGuildSelfAssignableRolesTurnedOn =>
+      'Turned on self-assignable roles';
 
   @override
-  String get auditLogGuildSelfAssignableRolesTurnedOff => 'Turned off self-assignable roles';
+  String get auditLogGuildSelfAssignableRolesTurnedOff =>
+      'Turned off self-assignable roles';
 
   @override
-  String get auditLogGuildSelfAssignableRoleSectionsChanged => 'Changed the self-assignable role sections';
+  String get auditLogGuildSelfAssignableRoleSectionsChanged =>
+      'Changed the self-assignable role sections';
 
   @override
   String get selfAssignableRolesSectionDescriptionLabel => 'Description';
@@ -21158,10 +23052,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsUndo => 'Undo';
 
   @override
-  String get favoriteItemsCouldNotAdd => 'Couldn\'t add that to Favorites. Try again.';
+  String get favoriteItemsCouldNotAdd =>
+      'Couldn\'t add that to Favorites. Try again.';
 
   @override
-  String get favoriteItemsCouldNotRemove => 'Couldn\'t remove that from Favorites. Try again.';
+  String get favoriteItemsCouldNotRemove =>
+      'Couldn\'t remove that from Favorites. Try again.';
 
   @override
   String favoriteItemsCouldNotRemoveMany(int count) {
@@ -21175,7 +23071,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get favoriteItemsCouldNotSave => 'Couldn\'t save your changes. Try again.';
+  String get favoriteItemsCouldNotSave =>
+      'Couldn\'t save your changes. Try again.';
 
   @override
   String favoriteItemsRestoredToast(String name) {
@@ -21225,7 +23122,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoritesAddToFavoriteChannels => 'Add to Favorite channels';
 
   @override
-  String get favoritesRemoveFromFavoriteChannels => 'Remove from Favorite channels';
+  String get favoritesRemoveFromFavoriteChannels =>
+      'Remove from Favorite channels';
 
   @override
   String get emojiMenuPinToTop => 'Pin to top';
@@ -21274,13 +23172,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get bookmarksAddALabel => 'Add a label';
 
   @override
-  String get bookmarksPartialSearch => 'Only your newest bookmarks were searched.';
+  String get bookmarksPartialSearch =>
+      'Only your newest bookmarks were searched.';
 
   @override
   String get bookmarksLoadFailed => 'Couldn\'t load bookmarks';
 
   @override
-  String get bookmarksCouldNotChange => 'Couldn\'t change the bookmark. Try again.';
+  String get bookmarksCouldNotChange =>
+      'Couldn\'t change the bookmark. Try again.';
 
   @override
   String get bookmarksEmptyTitle => 'No bookmarks yet';
@@ -21295,7 +23195,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get bookmarksCopyText => 'Copy text';
 
   @override
-  String get bookmarksLostAccess => 'You lost access to this saved message. Remove?';
+  String get bookmarksLostAccess =>
+      'You lost access to this saved message. Remove?';
 
   @override
   String get bookmarksRemove => 'Remove';
@@ -21355,7 +23256,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsDownload => 'Download';
 
   @override
-  String get favoriteItemsDownloadFailed => 'Couldn\'t download that. Try again.';
+  String get favoriteItemsDownloadFailed =>
+      'Couldn\'t download that. Try again.';
 
   @override
   String get favoriteItemsRestore => 'Restore';
@@ -21401,7 +23303,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsAltText => 'Alt text';
 
   @override
-  String get favoriteItemsAltTextPlaceholder => 'Describe it for people using screen readers';
+  String get favoriteItemsAltTextPlaceholder =>
+      'Describe it for people using screen readers';
 
   @override
   String get favoriteItemsTagsPlaceholder => 'Separate tags with commas';
@@ -21428,28 +23331,33 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsEmptyTitle => 'No favorites yet';
 
   @override
-  String get favoriteItemsEmptyHintDesktop => 'Hover any media and select the star, or right-click it';
+  String get favoriteItemsEmptyHintDesktop =>
+      'Hover any media and select the star, or right-click it';
 
   @override
-  String get favoriteItemsEmptyHintTouch => 'Press and hold any media, then tap Add to Favorites';
+  String get favoriteItemsEmptyHintTouch =>
+      'Press and hold any media, then tap Add to Favorites';
 
   @override
   String get favoriteItemsNoResults => 'No results';
 
   @override
-  String get favoriteItemsTryAnotherSearch => 'Try another word or show all types.';
+  String get favoriteItemsTryAnotherSearch =>
+      'Try another word or show all types.';
 
   @override
   String get favoriteItemsTryAnotherWord => 'Try another word.';
 
   @override
-  String get favoriteItemsCheckConnection => 'Check your connection and try again.';
+  String get favoriteItemsCheckConnection =>
+      'Check your connection and try again.';
 
   @override
   String get favoriteItemsLoadFailed => 'Couldn\'t load favorites';
 
   @override
-  String get favoriteItemsLoadStale => 'Couldn\'t refresh favorites. What you see may be out of date.';
+  String get favoriteItemsLoadStale =>
+      'Couldn\'t refresh favorites. What you see may be out of date.';
 
   @override
   String get favoriteItemsTryAgain => 'Try again';
@@ -21472,10 +23380,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsFirstTitle => 'Your first favorite is here';
 
   @override
-  String get favoriteItemsFirstText => 'Everything you add shows up in this tab. Select one to send it, or rename and tag it from its menu.';
+  String get favoriteItemsFirstText =>
+      'Everything you add shows up in this tab. Select one to send it, or rename and tag it from its menu.';
 
   @override
-  String get favoriteItemsFirstTextTouch => 'Everything you add shows up in this tab. Tap one to send it, or press and hold it to rename or tag it.';
+  String get favoriteItemsFirstTextTouch =>
+      'Everything you add shows up in this tab. Tap one to send it, or press and hold it to rename or tag it.';
 
   @override
   String get favoriteItemsUploadFile => 'Upload file';
@@ -21485,7 +23395,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String favoriteItemsUploadingOne(String name, double percent) {
-    final intl.NumberFormat percentNumberFormat = intl.NumberFormat.percentPattern(localeName);
+    final intl.NumberFormat percentNumberFormat =
+        intl.NumberFormat.percentPattern(localeName);
     final String percentString = percentNumberFormat.format(percent);
 
     return 'Uploading $name ($percentString)';
@@ -21493,7 +23404,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String favoriteItemsUploadingMany(int done, int total, double percent) {
-    final intl.NumberFormat percentNumberFormat = intl.NumberFormat.percentPattern(localeName);
+    final intl.NumberFormat percentNumberFormat =
+        intl.NumberFormat.percentPattern(localeName);
     final String percentString = percentNumberFormat.format(percent);
 
     return 'Uploading $done of $total ($percentString)';
@@ -21552,7 +23464,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsLinkAdd => 'Add';
 
   @override
-  String get favoriteItemsLinkInvalid => 'Enter a link that starts with http:// or https://.';
+  String get favoriteItemsLinkInvalid =>
+      'Enter a link that starts with http:// or https://.';
 
   @override
   String favoriteItemsOpenPreview(String title) {
@@ -21564,7 +23477,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String favoriteItemsShowingNewest(int count) {
-    final intl.NumberFormat countNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat countNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String countString = countNumberFormat.format(count);
 
     return 'Showing results from your newest $countString favorites';
@@ -21619,20 +23533,25 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsCopiesOffTitle => 'Copies on this computer are off';
 
   @override
-  String get favoriteItemsCopiesOffDetail => 'Keep a copy of each favorite in a folder you choose.';
+  String get favoriteItemsCopiesOffDetail =>
+      'Keep a copy of each favorite in a folder you choose.';
 
   @override
   String favoriteItemsCopiesCopying(int done, int total) {
-    final intl.NumberFormat doneNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat doneNumberFormat = intl.NumberFormat.decimalPattern(
+      localeName,
+    );
     final String doneString = doneNumberFormat.format(done);
-    final intl.NumberFormat totalNumberFormat = intl.NumberFormat.decimalPattern(localeName);
+    final intl.NumberFormat totalNumberFormat =
+        intl.NumberFormat.decimalPattern(localeName);
     final String totalString = totalNumberFormat.format(total);
 
     return 'Copying $doneString of $totalString';
   }
 
   @override
-  String get favoriteItemsCopiesUpToDateTitle => 'Copies on this computer are up to date';
+  String get favoriteItemsCopiesUpToDateTitle =>
+      'Copies on this computer are up to date';
 
   @override
   String get favoriteItemsCopiesUpToDate => 'Up to date';
@@ -21657,25 +23576,31 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsCopiesPausedTitle => 'Copies paused';
 
   @override
-  String get favoriteItemsCopiesPausedDetail => 'Resume from Favorites settings';
+  String get favoriteItemsCopiesPausedDetail =>
+      'Resume from Favorites settings';
 
   @override
   String get favoriteItemsCopiesOfflineTitle => 'Waiting for a connection';
 
   @override
-  String get favoriteItemsCopiesOfflineDetail => 'Copying resumes when you\'re back online';
+  String get favoriteItemsCopiesOfflineDetail =>
+      'Copying resumes when you\'re back online';
 
   @override
-  String get favoriteItemsCopiesDiskFull => 'Your disk is full. Free up some space and try again.';
+  String get favoriteItemsCopiesDiskFull =>
+      'Your disk is full. Free up some space and try again.';
 
   @override
-  String get favoriteItemsCopiesMissingFolder => 'Larixy can\'t find the folder. Reconnect the drive or choose another folder.';
+  String get favoriteItemsCopiesMissingFolder =>
+      'Larixy can\'t find the folder. Reconnect the drive or choose another folder.';
 
   @override
-  String get favoriteItemsCopiesNoPermission => 'Larixy isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
+  String get favoriteItemsCopiesNoPermission =>
+      'Larixy isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
 
   @override
-  String get favoriteItemsCopiesOtherAccount => 'This folder has another account\'s favorites. Choose another folder.';
+  String get favoriteItemsCopiesOtherAccount =>
+      'This folder has another account\'s favorites. Choose another folder.';
 
   @override
   String get favoriteItemsOpenFolder => 'Open folder';
@@ -21696,28 +23621,35 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsCopiesOffTitlePhone => 'Copies on this phone are off';
 
   @override
-  String get favoriteItemsCopiesOffDetailPhone => 'Keep a copy of each favorite on this phone.';
+  String get favoriteItemsCopiesOffDetailPhone =>
+      'Keep a copy of each favorite on this phone.';
 
   @override
-  String get favoriteItemsCopiesUpToDateTitlePhone => 'Copies on this phone are up to date';
+  String get favoriteItemsCopiesUpToDateTitlePhone =>
+      'Copies on this phone are up to date';
 
   @override
   String get favoriteItemsKeepCopiesPhone => 'Keep copies on this phone';
 
   @override
-  String get favoriteItemsKeepCopiesTextPhone => 'Larixy saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+  String get favoriteItemsKeepCopiesTextPhone =>
+      'Larixy saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
-  String get favoriteItemsCopiesTurnedOffPhone => 'Copying is off. The copies already on this phone are still there.';
+  String get favoriteItemsCopiesTurnedOffPhone =>
+      'Copying is off. The copies already on this phone are still there.';
 
   @override
-  String get favoriteItemsCopiesRemovedNotePhone => 'When you remove a favorite, its copy on this phone is kept for 30 days and then deleted.';
+  String get favoriteItemsCopiesRemovedNotePhone =>
+      'When you remove a favorite, its copy on this phone is kept for 30 days and then deleted.';
 
   @override
-  String get favoriteItemsCopiesDiskFullPhone => 'This phone is out of storage. Free up some space and try again.';
+  String get favoriteItemsCopiesDiskFullPhone =>
+      'This phone is out of storage. Free up some space and try again.';
 
   @override
-  String get favoriteItemsCopiesSaveFailedPhone => 'Larixy couldn\'t save copies on this phone. Try again.';
+  String get favoriteItemsCopiesSaveFailedPhone =>
+      'Larixy couldn\'t save copies on this phone. Try again.';
 
   @override
   String favoriteItemsRestoreMismatchPhone(String name) {
@@ -21729,8 +23661,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'The original files of $count favorites are no longer available. You can restore them from the copies on this phone.',
-      one: 'The original file of $count favorite is no longer available. You can restore it from the copy on this phone.',
+      other:
+          'The original files of $count favorites are no longer available. You can restore them from the copies on this phone.',
+      one:
+          'The original file of $count favorite is no longer available. You can restore it from the copy on this phone.',
     );
     return '$_temp0';
   }
@@ -21742,13 +23676,16 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsKeepCopies => 'Keep copies on this computer';
 
   @override
-  String get favoriteItemsKeepCopiesText => 'Larixy saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+  String get favoriteItemsKeepCopiesText =>
+      'Larixy saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
-  String get favoriteItemsCopiesTurnedOff => 'Copying is off. Your folder and the files in it are still there.';
+  String get favoriteItemsCopiesTurnedOff =>
+      'Copying is off. Your folder and the files in it are still there.';
 
   @override
-  String get favoriteItemsCopiesRemovedNote => 'When you remove a favorite, its copy moves to the Removed folder in this folder and is deleted after 30 days.';
+  String get favoriteItemsCopiesRemovedNote =>
+      'When you remove a favorite, its copy moves to the Removed folder in this folder and is deleted after 30 days.';
 
   @override
   String get favoriteItemsCopiesStatus => 'Status';
@@ -21773,8 +23710,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String _temp0 = intl.Intl.pluralLogic(
       count,
       locale: localeName,
-      other: 'The original files of $count favorites are no longer available. You can restore them from the copies on this computer.',
-      one: 'The original file of $count favorite is no longer available. You can restore it from the copy on this computer.',
+      other:
+          'The original files of $count favorites are no longer available. You can restore them from the copies on this computer.',
+      one:
+          'The original file of $count favorite is no longer available. You can restore it from the copy on this computer.',
     );
     return '$_temp0';
   }
@@ -21813,16 +23752,19 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get favoriteItemsTransferTitle => 'Export and import';
 
   @override
-  String get favoriteItemsTransferText => 'An export is a single .zip with every file and a list of names, tags and where each one came from. Importing it doesn\'t need the original messages or links and skips anything you already have.';
+  String get favoriteItemsTransferText =>
+      'An export is a single .zip with every file and a list of names, tags and where each one came from. Importing it doesn\'t need the original messages or links and skips anything you already have.';
 
   @override
   String get favoriteItemsShowInSuggestions => 'Show favorites in suggestions';
 
   @override
-  String get favoriteItemsShowInSuggestionsText => 'When you type a colon and a word in the message box, matching favorites show up next to emojis.';
+  String get favoriteItemsShowInSuggestionsText =>
+      'When you type a colon and a word in the message box, matching favorites show up next to emojis.';
 
   @override
-  String get favoriteItemsShowButtonText => 'Shows a star button next to the message box. Select it to open Favorites.';
+  String get favoriteItemsShowButtonText =>
+      'Shows a star button next to the message box. Select it to open Favorites.';
 
   @override
   String get favoriteItemsHowItWorks => 'How Favorites works';
@@ -21924,10 +23866,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get favoriteItemsExportFailed => 'Couldn\'t export your favorites. Try again.';
+  String get favoriteItemsExportFailed =>
+      'Couldn\'t export your favorites. Try again.';
 
   @override
-  String get favoriteItemsNothingToExport => 'There are no favorites to export yet';
+  String get favoriteItemsNothingToExport =>
+      'There are no favorites to export yet';
 
   @override
   String favoriteItemsImported(int count) {
@@ -21985,10 +23929,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get favoriteItemsImportUnreadable => 'That file can\'t be read. Choose a Larixy favorites archive (.zip) or a list of links (.txt).';
+  String get favoriteItemsImportUnreadable =>
+      'That file can\'t be read. Choose a Larixy favorites archive (.zip) or a list of links (.txt).';
 
   @override
-  String get favoriteItemsImportNewer => 'This archive was made by a newer version of Larixy. Update the app and try again.';
+  String get favoriteItemsImportNewer =>
+      'This archive was made by a newer version of Larixy. Update the app and try again.';
 
   @override
   String get favoriteItemsExportCancelled => 'Export cancelled';
@@ -22005,7 +23951,8 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get favoriteItemsTransferBusy => 'An export or import is still running. Try again when it finishes.';
+  String get favoriteItemsTransferBusy =>
+      'An export or import is still running. Try again when it finishes.';
 
   @override
   String get favoriteItemsKeywordExport => 'Export';
