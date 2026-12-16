@@ -5,7 +5,7 @@ import 'package:dio/dio.dart';
 import 'package:fluxer_app/core/api/dio_error_message.dart';
 import 'package:fluxer_app/core/talker.dart';
 
-const kSudoTokenHeader = 'x-fluxer-sudo-mode-jwt';
+const kSudoTokenHeader = 'x-larixy-sudo-mode-jwt';
 
 const _kSudoInternalKey = '_sudoInternal';
 

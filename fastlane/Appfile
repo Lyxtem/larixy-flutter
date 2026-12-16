@@ -1,6 +1,6 @@
-app_identifier("app.fluxer")
+app_identifier("xyz.larixy.app")
 team_id(ENV["APPLE_TEAM_ID"])
 
 for_platform :android do
-  package_name("com.fluxer")
+  package_name("xyz.larixy.app")
 end

@@ -48,7 +48,7 @@ Uri? browserSignInWebApp(InstanceConfigSnapshot instance) {
 }
 
 class BrowserSignInService {
-  static const String returnUri = 'fluxer://handoff';
+  static const String returnUri = 'larixy://handoff';
 
   final AuthRepository _repository;
   final SsoAuthService _browser;

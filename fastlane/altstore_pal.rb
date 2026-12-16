@@ -8,8 +8,8 @@ require "tmpdir"
 require "uri"
 
 module AltstorePal
-  APP_IDENTIFIER = "com.fluxer"
-  BUNDLE_ID = "com.fluxer"
+  APP_IDENTIFIER = "xyz.larixy.app"
+  BUNDLE_ID = "xyz.larixy.app"
   SOURCE_PATH = "altstore/source.json"
   RELEASE_NOTES = "View release notes for this version on https://feedback.fluxer.com/changelog?platform=mobile"
   ALTSTORE_ADP_URL = "https://api.altstore.io/adps"

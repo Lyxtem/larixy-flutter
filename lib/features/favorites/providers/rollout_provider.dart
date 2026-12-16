@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:fluxer_app/core/build/larixy_feature_flags.dart';
 import 'package:fluxer_app/core/experiments/experiments_provider.dart';
 import 'package:fluxer_app/core/local_settings/local_setting_keys.dart';
 import 'package:fluxer_app/core/local_settings/local_settings_store.dart';
@@ -11,6 +12,9 @@ part 'rollout_provider.g.dart';
 
 @Riverpod(keepAlive: true)
 bool favoritesEnabled(Ref ref) {
+  if (!LarixyFeatureFlags.favoritesV2) {
+    return false;
+  }
   final String? userId = ref.watch(currentUserIdProvider);
   if (userId == null) {
     return false;
@@ -47,5 +51,6 @@ bool favoritesEnabled(Ref ref) {
 }
 
 bool readFavoritesEnabledFor(LocalSettingsStore store, String? userId) =>
+    LarixyFeatureFlags.favoritesV2 &&
     userId != null &&
     store.readAccount(LocalSettingKeys.favoritesRolloutEnabled, userId: userId);

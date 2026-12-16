@@ -1,0 +1,12 @@
+Larixy mobile app
+=================
+
+Larixy is a fork of Fluxer (https://github.com/fluxerapp/flutter_client),
+Copyright (C) Fluxer Platform AB and contributors, licensed under the
+GNU Affero General Public License v3.0 (see LICENSE), with the app store
+additional permission in LICENSE-APPSTORE-EXCEPTION.
+
+Larixy is not affiliated with or endorsed by Fluxer Platform AB.
+The Fluxer name and logos are not licensed for use as Larixy branding.
+
+Source code for this app: https://github.com/Lyxtem/larixy-flutter

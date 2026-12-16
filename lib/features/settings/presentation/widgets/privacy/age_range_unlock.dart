@@ -9,7 +9,7 @@ import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_dart/export.dart';
 
-const String ageRangeUnlockHelpUrl = 'https://fluxer.com/help/mature-content';
+const String ageRangeUnlockHelpUrl = 'https://larixy.xyz/help';
 
 bool _offered(WidgetRef ref) {
   if (!ref.watch(declaredAgeReportingSupportedProvider)) {

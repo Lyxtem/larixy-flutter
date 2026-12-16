@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart' show immutable, listEquals;
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/api/fluxer_client_provider.dart';
+import 'package:fluxer_app/core/build/larixy_feature_flags.dart';
 import 'package:fluxer_app/core/database/fluxer_database.dart' as db;
 import 'package:fluxer_app/core/experiments/experiments_provider.dart';
 import 'package:fluxer_app/core/permissions/channel_permission_resolver.dart';
@@ -142,6 +143,7 @@ class SelfAssignableRolesState {
       );
 
   bool get offered =>
+      LarixyFeatureFlags.selfAssignableRoles &&
       hasGuildFeature(guild.features, GuildFeatures.selfAssignableRolesEnabled);
 
   bool get entryVisible => offered && (canEdit || visibleSections.isNotEmpty);

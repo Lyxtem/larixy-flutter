@@ -9,7 +9,7 @@ import 'package:fluxer_app/core/desktop/linux/desktop_integration.dart';
 import 'package:path/path.dart' as p;
 import 'package:velopack_flutter/velopack_flutter.dart' as velopack;
 
-const String kOxygenUpdateBaseUrl = 'https://pkgs.fluxer.com/oxygen';
+const String kOxygenUpdateBaseUrl = 'https://larixy.xyz/download';
 
 @visibleForTesting
 String? oxygenUpdatePlatform(Abi abi) {

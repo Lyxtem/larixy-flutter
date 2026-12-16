@@ -21,8 +21,8 @@ import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_app/shared/icons/phosphor.dart';
 
-const String kFluxerLabsInviteUrl = 'https://fluxer.gg/fluxer-labs';
-const String kFluxerFeedbackUrl = 'https://feedback.fluxer.com';
+const String kFluxerLabsInviteUrl = 'https://larixy.xyz/invite/larixy';
+const String kFluxerFeedbackUrl = 'https://larixy.xyz/help';
 
 bool userSettingsIsMainFluxerInstance(WidgetRef ref) {
   return ref.watch(fluxerBaseUrlProvider) ==

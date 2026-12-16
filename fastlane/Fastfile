@@ -376,10 +376,10 @@ def build_stable_ipa!(dart_define_file:, flutter_build_name:, flutter_build_numb
       teamID: ENV.fetch("APPLE_TEAM_ID"),
       signingCertificate: "Apple Distribution",
       provisioningProfiles: {
-        "com.fluxer" => profile_uuids.fetch(:runner),
-        "com.fluxer.BroadcastExtension" => profile_uuids.fetch(:broadcast),
-        "com.fluxer.NotificationService" => profile_uuids.fetch(:notification),
-        "com.fluxer.ShareExtension" => profile_uuids.fetch(:share)
+        "xyz.larixy.app" => profile_uuids.fetch(:runner),
+        "xyz.larixy.app.BroadcastExtension" => profile_uuids.fetch(:broadcast),
+        "xyz.larixy.app.NotificationService" => profile_uuids.fetch(:notification),
+        "xyz.larixy.app.ShareExtension" => profile_uuids.fetch(:share)
       }
     },
     xcargs: [
@@ -470,7 +470,7 @@ platform :ios do
       key_content: ENV.fetch("APPSTORE_PRIVATE_KEY")
     )
 
-    app_identifier = "com.fluxer"
+    app_identifier = "xyz.larixy.app"
     flutter_build_name = flutter_marketing_version
     flutter_build_number = next_testflight_build_number(
       api_key: api_key,
@@ -541,10 +541,10 @@ platform :ios do
         teamID: ENV.fetch("APPLE_TEAM_ID"),
         signingCertificate: "Apple Distribution",
         provisioningProfiles: {
-          "com.fluxer" => runner_profile_uuid,
-          "com.fluxer.BroadcastExtension" => extension_profile_uuid,
-          "com.fluxer.NotificationService" => notification_service_profile_uuid,
-          "com.fluxer.ShareExtension" => share_extension_profile_uuid
+          "xyz.larixy.app" => runner_profile_uuid,
+          "xyz.larixy.app.BroadcastExtension" => extension_profile_uuid,
+          "xyz.larixy.app.NotificationService" => notification_service_profile_uuid,
+          "xyz.larixy.app.ShareExtension" => share_extension_profile_uuid
         }
       },
       xcargs: [
@@ -580,7 +580,7 @@ platform :ios do
     end
   end
 
-  desc "Build canary archive and upload to TestFlight (com.fluxer.canary)"
+  desc "Build canary archive and upload to TestFlight (xyz.larixy.app.canary)"
   lane :testflight_canary do
     ENV["MEASURE_RELEASE_CHANNEL"] = "canary"
     profile_path = File.expand_path("~/Library/MobileDevice/Provisioning Profiles/profile.mobileprovision")
@@ -604,7 +604,7 @@ platform :ios do
       key_content: ENV.fetch("APPSTORE_PRIVATE_KEY")
     )
 
-    app_identifier = "com.fluxer.canary"
+    app_identifier = "xyz.larixy.app.canary"
     flutter_build_name = flutter_marketing_version
     flutter_build_number = next_testflight_build_number(
       api_key: api_key,
@@ -675,10 +675,10 @@ platform :ios do
         teamID: ENV.fetch("APPLE_TEAM_ID"),
         signingCertificate: "Apple Distribution",
         provisioningProfiles: {
-          "com.fluxer.canary" => runner_profile_uuid,
-          "com.fluxer.canary.BroadcastExtension" => extension_profile_uuid,
-          "com.fluxer.canary.NotificationService" => notification_service_profile_uuid,
-          "com.fluxer.canary.ShareExtension" => share_extension_profile_uuid
+          "xyz.larixy.app.canary" => runner_profile_uuid,
+          "xyz.larixy.app.canary.BroadcastExtension" => extension_profile_uuid,
+          "xyz.larixy.app.canary.NotificationService" => notification_service_profile_uuid,
+          "xyz.larixy.app.canary.ShareExtension" => share_extension_profile_uuid
         }
       },
       xcargs: [
@@ -705,7 +705,7 @@ platform :ios do
       app_identifier: app_identifier,
       app_version: flutter_build_name,
       build_number: flutter_build_number,
-      groups: ["Fluxer Team", "Development collaborations"],
+      groups: ["Larixy Team", "Development collaborations"],
       changelog: changelog
     )
   end
@@ -719,7 +719,7 @@ platform :ios do
       key_content: ENV.fetch("APPSTORE_PRIVATE_KEY")
     )
 
-    app_identifier = "com.fluxer"
+    app_identifier = "xyz.larixy.app"
     flutter_build_name = flutter_marketing_version
     flutter_build_number = next_testflight_build_number(
       api_key: api_key,
@@ -752,7 +752,7 @@ platform :ios do
       key_content: ENV.fetch("APPSTORE_PRIVATE_KEY")
     )
 
-    app_identifier = "com.fluxer"
+    app_identifier = "xyz.larixy.app"
     pubspec_marketing_version = flutter_marketing_version
     flutter_build_name = AltstorePal.prepare_altstore_pal_build_version(
       api_key: api_key,
@@ -823,7 +823,7 @@ platform :android do
     File.write(File.join(changelog_dir, "default.txt"), play_store_beta_release_notes)
 
     upload_to_play_store(
-      package_name: "com.fluxer",
+      package_name: "xyz.larixy.app",
       aab: aab_path,
       track: fetchOptionalEnvironmentValue("PLAY_STORE_TRACK", "beta"),
       json_key_data: fetchRequiredEnvironmentValue("SUPPLY_JSON_KEY_DATA"),
@@ -846,7 +846,7 @@ platform :android do
     end
 
     upload_to_play_store(
-      package_name: "com.fluxer",
+      package_name: "xyz.larixy.app",
       aab: aab_path,
       track: fetchOptionalEnvironmentValue("PLAY_STORE_TRACK", "production"),
       release_status: "draft",
@@ -860,7 +860,7 @@ platform :android do
 end
 
 platform :mac do
-  desc "Build canary macOS archive and upload to TestFlight (com.fluxer.oxygen.canary)"
+  desc "Build canary macOS archive and upload to TestFlight (xyz.larixy.app.canary)"
   lane :testflight_canary do
     profile_path = File.expand_path("~/Library/MobileDevice/Provisioning Profiles/profile.mobileprovision")
     runner_profile_uuid = fetchRequiredEnvironmentValue("PROFILE_UUID")
@@ -871,7 +871,7 @@ platform :mac do
       key_content: ENV.fetch("APPSTORE_PRIVATE_KEY")
     )
 
-    app_identifier = "com.fluxer.oxygen.canary"
+    app_identifier = "xyz.larixy.app.canary"
     flutter_build_name = flutter_marketing_version
     flutter_build_number = next_testflight_build_number(
       api_key: api_key,
@@ -930,7 +930,7 @@ platform :mac do
         signingCertificate: "Apple Distribution",
         installerSigningCertificate: "Mac Installer Distribution",
         provisioningProfiles: {
-          "com.fluxer.oxygen.canary" => runner_profile_uuid
+          "xyz.larixy.app.canary" => runner_profile_uuid
         }
       },
       xcargs: [
@@ -956,7 +956,7 @@ platform :mac do
       app_identifier: app_identifier,
       app_version: flutter_build_name,
       build_number: flutter_build_number,
-      groups: ["Fluxer Team"],
+      groups: ["Larixy Team"],
       changelog: changelog,
       platform: Spaceship::ConnectAPI::Platform::MAC_OS,
       internal_only: true

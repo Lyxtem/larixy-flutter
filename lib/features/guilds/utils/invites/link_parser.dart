@@ -5,19 +5,11 @@ import 'package:fluxer_app/features/gifts/utils/gift_code_utils.dart';
 const int kMaxInviteCodesPerMessage = 10;
 
 const List<String> kOfficialInviteUrlBases = <String>[
-  'https://fluxer.app/invite',
-  'https://canary.fluxer.app/invite',
-  'https://web.fluxer.app/invite',
-  'https://web.canary.fluxer.app/invite',
-  'https://fluxer.gg/invite',
-  'https://fluxer.gg',
+  'https://larixy.xyz/invite',
 ];
 
 const List<String> _officialMessageInviteUrlBases = <String>[
-  'https://fluxer.gg',
-  'https://fluxer.app/invite',
-  'https://web.fluxer.app/invite',
-  'https://fluxer.com/invite',
+  'https://larixy.xyz/invite',
 ];
 
 String? _cachedMessageInvitePatternKey;

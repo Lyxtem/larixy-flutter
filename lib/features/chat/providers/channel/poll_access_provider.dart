@@ -1,4 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'package:fluxer_app/core/build/larixy_feature_flags.dart';
 import 'package:fluxer_app/core/experiments/experiments_provider.dart';
 import 'package:fluxer_app/core/permissions/channel_permission_cache_provider.dart';
 import 'package:fluxer_app/core/permissions/permission.dart';
@@ -30,6 +31,9 @@ const Set<ChannelType> _kPollGuildChannelTypes = <ChannelType>{
 
 @riverpod
 bool pollsActive(Ref ref, String? guildId) {
+  if (!LarixyFeatureFlags.polls) {
+    return false;
+  }
   final PollsAssignmentResponse? assignment = ref.watch(
     experimentsProvider.select(
       (ExperimentAssignmentsResponseAssignments? assignments) =>

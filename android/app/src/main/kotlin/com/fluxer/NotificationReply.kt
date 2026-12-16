@@ -13,7 +13,7 @@ internal const val EXTRA_FEATURES = "fluxer_features"
 internal const val EXTRA_REPLY_MENTION = "fluxer_reply_mention"
 internal const val EXTRA_FAILURE_TITLE = "fluxer_failure_title"
 internal const val EXTRA_FAILURE_BODY = "fluxer_failure_body"
-internal const val FEATURES_HEADER = "X-Fluxer-Features"
+internal const val FEATURES_HEADER = "X-Larixy-Features"
 
 internal const val FAILED_REPLY_NOTIFICATION_ID = 900001
 internal const val FAILED_REPLY_NOTIFICATION_TAG = "fluxer_reply_failed"

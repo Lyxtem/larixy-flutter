@@ -1,4 +1,1 @@
-{
-  "APP_ENVIRONMENT": "stable",
-  "OBSERVABILITY_REPORTING": "false"
-}
+{"APP_ENVIRONMENT": "stable", "OBSERVABILITY_REPORTING": "false"}

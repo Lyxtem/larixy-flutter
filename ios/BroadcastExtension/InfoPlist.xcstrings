@@ -7,205 +7,205 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "مشاركة شاشة Fluxer"
+            "value" : "مشاركة شاشة Larixy"
           }
         },
         "bg" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Споделяне на екран във Fluxer"
+            "value" : "Споделяне на екран във Larixy"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sdílení obrazovky Fluxer"
+            "value" : "Sdílení obrazovky Larixy"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer skærmdeling"
+            "value" : "Larixy skærmdeling"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer Bildschirmfreigabe"
+            "value" : "Larixy Bildschirmfreigabe"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Κοινή χρήση οθόνης Fluxer"
+            "value" : "Κοινή χρήση οθόνης Larixy"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer Screen Share"
+            "value" : "Larixy Screen Share"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer Screen Share"
+            "value" : "Larixy Screen Share"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pantalla compartida de Fluxer"
+            "value" : "Pantalla compartida de Larixy"
           }
         },
         "es-419" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartir pantalla de Fluxer"
+            "value" : "Compartir pantalla de Larixy"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer-näytönjako"
+            "value" : "Larixy-näytönjako"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partage d'écran Fluxer"
+            "value" : "Partage d'écran Larixy"
           }
         },
         "he" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "שיתוף מסך ב-Fluxer"
+            "value" : "שיתוף מסך ב-Larixy"
           }
         },
         "hi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer स्क्रीन शेयर"
+            "value" : "Larixy स्क्रीन शेयर"
           }
         },
         "hr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer dijeljenje zaslona"
+            "value" : "Larixy dijeljenje zaslona"
           }
         },
         "hu" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer képernyőmegosztás"
+            "value" : "Larixy képernyőmegosztás"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Berbagi Layar Fluxer"
+            "value" : "Berbagi Layar Larixy"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Condivisione schermo Fluxer"
+            "value" : "Condivisione schermo Larixy"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer画面共有"
+            "value" : "Larixy画面共有"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer 화면 공유"
+            "value" : "Larixy 화면 공유"
           }
         },
         "lt" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer ekrano bendrinimas"
+            "value" : "Larixy ekrano bendrinimas"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer skjermdeling"
+            "value" : "Larixy skjermdeling"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer-schermdeling"
+            "value" : "Larixy-schermdeling"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer – udostępnianie ekranu"
+            "value" : "Larixy – udostępnianie ekranu"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Compartilhar tela do Fluxer"
+            "value" : "Compartilhar tela do Larixy"
           }
         },
         "ro" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partajare ecran Fluxer"
+            "value" : "Partajare ecran Larixy"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Демонстрация экрана Fluxer"
+            "value" : "Демонстрация экрана Larixy"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer skärmdelning"
+            "value" : "Larixy skärmdelning"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แชร์หน้าจอ Fluxer"
+            "value" : "แชร์หน้าจอ Larixy"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer Ekran Paylaşımı"
+            "value" : "Larixy Ekran Paylaşımı"
           }
         },
         "uk" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Демонстрація екрана Fluxer"
+            "value" : "Демонстрація екрана Larixy"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chia sẻ màn hình Fluxer"
+            "value" : "Chia sẻ màn hình Larixy"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer 屏幕共享"
+            "value" : "Larixy 屏幕共享"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fluxer 螢幕分享"
+            "value" : "Larixy 螢幕分享"
           }
         }
       }

@@ -8,8 +8,8 @@ const List<String> kOAuth2Scopes = <String>[
 
 const int kMaxApplicationRedirectUris = 10;
 
-const String kApplicationDocsUrl = 'https://fluxer.dev';
-const String kApplicationDocsDomain = 'fluxer.dev';
+const String kApplicationDocsUrl = 'https://docs.larixy.xyz';
+const String kApplicationDocsDomain = 'docs.larixy.xyz';
 const String kExampleCallbackUrl = 'https://example.com/callback';
 
 String resolveOAuthAuthorizeOrigin({

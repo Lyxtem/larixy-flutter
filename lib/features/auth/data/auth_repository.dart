@@ -680,7 +680,7 @@ class AuthRepository {
           );
       final String? pollSecret = response.pollSecret;
       if (response.code.isEmpty || pollSecret == null || pollSecret.isEmpty) {
-        throw const AuthFailure('Unexpected handoff response from Fluxer API.');
+        throw const AuthFailure('Unexpected handoff response from Larixy API.');
       }
       return (code: response.code, pollSecret: pollSecret);
     } on DioException catch (error) {
@@ -811,7 +811,7 @@ class AuthRepository {
     final Object? userIdRaw = json['user_id'];
     final String userId = userIdRaw == null ? '' : userIdRaw.toString();
     if (token.isEmpty || userId.isEmpty) {
-      throw const AuthFailure('Unexpected login response from Fluxer API.');
+      throw const AuthFailure('Unexpected login response from Larixy API.');
     }
     final AuthSession session = AuthSession(token: token, userId: userId);
     await _saveSession(session);

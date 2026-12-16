@@ -3,16 +3,11 @@ import 'package:fluxer_app/core/router/route_names.dart';
 import 'package:fluxer_app/core/utils/channel_jump_link.dart';
 import 'package:fluxer_app/features/guilds/utils/invites/link_parser.dart';
 
-const String appProtocolScheme = 'fluxer';
+const String appProtocolScheme = 'larixy';
 
-const Set<String> kInviteShortLinkHosts = <String>{'fluxer.gg'};
+const Set<String> kInviteShortLinkHosts = <String>{};
 
-const Set<String> kOfficialAppLinkHosts = <String>{
-  'fluxer.com',
-  'fluxer.app',
-  'canary.fluxer.com',
-  'fluxer.gg',
-};
+const Set<String> kOfficialAppLinkHosts = <String>{'larixy.xyz'};
 
 final RegExp _inviteShortLinkCodePattern = RegExp(r'^[a-zA-Z0-9\-]{2,32}$');
 
@@ -26,7 +21,7 @@ String normalizeDeepLinkPath(String path) {
 }
 
 Uri? parseFluxerAppLinkUri(String href) {
-  if (!href.startsWith('fluxer:')) {
+  if (!href.startsWith('larixy:') && !href.startsWith('fluxer:')) {
     return null;
   }
   if (href.startsWith('fluxer://') || href.startsWith('fluxer:/')) {

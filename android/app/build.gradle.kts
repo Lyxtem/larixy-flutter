@@ -144,18 +144,18 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.fluxer"
+        applicationId = "xyz.larixy.app"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
         multiDexEnabled = true
-        manifestPlaceholders["appLabel"] = "Fluxer"
+        manifestPlaceholders["appLabel"] = "Larixy"
         manifestPlaceholders["buildEnvironment"] = "stable"
         manifestPlaceholders["pushProvider"] = "fcm"
-        manifestPlaceholders["appIconAliasPrefix"] = "com.fluxer.MainActivity"
+        manifestPlaceholders["appIconAliasPrefix"] = "xyz.larixy.app.MainActivity"
         manifestPlaceholders["measureApiKey"] = ""
-        manifestPlaceholders["measureApiUrl"] = measureApiUrl
+        manifestPlaceholders["measureApiUrl"] = ""
     }
 
     productFlavors {
@@ -163,37 +163,22 @@ android {
             dimension = "environment"
             applicationIdSuffix = ".canary"
             versionNameSuffix = "-canary"
-            manifestPlaceholders["appLabel"] = "Fluxer Canary"
+            manifestPlaceholders["appLabel"] = "Larixy Canary"
             manifestPlaceholders["buildEnvironment"] = "canary"
-            manifestPlaceholders["appIconAliasPrefix"] = "com.fluxer.canary.MainActivity"
-            manifestPlaceholders["measureApiKey"] =
-                readMeasureAndroidApiKey(
-                    environment = "canary",
-                    measureProperties = measureProperties,
-                    localProperties = localProperties,
-                )
+            manifestPlaceholders["appIconAliasPrefix"] = "xyz.larixy.app.canary.MainActivity"
+            manifestPlaceholders["measureApiKey"] = ""
         }
         create("stable") {
             dimension = "environment"
-            manifestPlaceholders["appLabel"] = "Fluxer"
+            manifestPlaceholders["appLabel"] = "Larixy"
             manifestPlaceholders["buildEnvironment"] = "stable"
-            manifestPlaceholders["measureApiKey"] =
-                readMeasureAndroidApiKey(
-                    environment = "stable",
-                    measureProperties = measureProperties,
-                    localProperties = localProperties,
-                )
+            manifestPlaceholders["measureApiKey"] = ""
         }
         create("beta") {
             dimension = "environment"
-            manifestPlaceholders["appLabel"] = "Fluxer Beta"
+            manifestPlaceholders["appLabel"] = "Larixy Beta"
             manifestPlaceholders["buildEnvironment"] = "beta"
-            manifestPlaceholders["measureApiKey"] =
-                readMeasureAndroidApiKey(
-                    environment = "beta",
-                    measureProperties = measureProperties,
-                    localProperties = localProperties,
-                )
+            manifestPlaceholders["measureApiKey"] = ""
         }
         create("fcm") {
             dimension = "push"
@@ -221,7 +206,10 @@ android {
                     keyAlias = keystoreProperties["keyAlias"] as String
                     keyPassword = keystoreProperties["keyPassword"] as String
                 }
-                else -> signingConfigs.getByName("debug")
+                else -> throw GradleException(
+                    "Release build requires android/key.properties with the Larixy upload keystore. " +
+                        "Refusing to sign a release with the debug keystore.",
+                )
             }
         }
     }

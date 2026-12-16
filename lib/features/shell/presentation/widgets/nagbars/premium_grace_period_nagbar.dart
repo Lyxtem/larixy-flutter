@@ -18,7 +18,7 @@ import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_dart/export.dart';
 import 'package:intl/intl.dart';
 
-const String kPremiumProductName = 'Plutonium';
+const String kPremiumProductName = 'Premium';
 
 class PremiumGracePeriodNagbar extends ConsumerStatefulWidget
     implements NagbarWidget {

@@ -3,7 +3,7 @@ import 'package:fluxer_app/features/ui/ui.dart';
 import 'package:fluxer_app/material_ui.dart';
 
 const String attachmentExpiryHelpUrl =
-    'https://fluxer.com/help/attachment-expiry';
+    'https://larixy.xyz/help';
 
 class AttachmentExpiryFootnote extends StatelessWidget {
   const AttachmentExpiryFootnote({required this.text, super.key});

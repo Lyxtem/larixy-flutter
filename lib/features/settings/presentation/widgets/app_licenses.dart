@@ -129,6 +129,15 @@ class _AppLicensesList extends StatelessWidget {
       isFirst: true,
       density: FluxerSettingsSectionDensity.compact,
       children: [
+        const Padding(
+          padding: EdgeInsets.only(bottom: 12),
+          child: SelectableText(
+            'Larixy is a fork of Fluxer, \u00a9 Fluxer Platform AB, '
+            'licensed under AGPL-3.0. Source code: '
+            'https://github.com/Lyxtem/larixy-flutter. '
+            'Not affiliated with Fluxer.',
+          ),
+        ),
         FluxerMenuGroup(
           children: [
             for (final String packageName in data.packages)

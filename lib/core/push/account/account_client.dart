@@ -18,7 +18,7 @@ Dio createPushAccountDio(
       headers: <String, dynamic>{
         'Authorization': formatSessionAuthorizationHeader(token),
         'User-Agent': ref.read(fluxerClientPropertiesProvider).userAgent,
-        'X-Fluxer-Client-Properties': ref.read(
+        'X-Larixy-Client-Properties': ref.read(
           fluxerClientPropertiesHeaderProvider,
         ),
         fluxerApiFeaturesHeaderName: buildFluxerApiFeaturesHeaderValue(),
