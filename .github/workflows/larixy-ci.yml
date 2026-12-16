@@ -1,0 +1,54 @@
+name: Larixy CI
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - canary
+  push:
+    branches:
+      - feat/larixy-rebrand
+
+jobs:
+  analyze-test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Set up Flutter
+        uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
+        with:
+          channel: stable
+          flutter-version: 3.50.2
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Configure OSS build tree (no Firebase, no Measure)
+        run: dart tool/configure_build.dart --profile=oss
+      - name: Install dependencies
+        run: flutter pub get
+      - name: Run code generation
+        run: dart run build_runner build
+      - name: Analyze
+        run: bash tool/flutter_analyze.sh
+      - name: Test
+        run: flutter test --reporter failures-only
+      - name: Generate Nox raster icons
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends librsvg2-bin webp imagemagick
+          bash tool/generate_nox_icons.sh
+      - name: Build debug APK (stable, UnifiedPush flavor)
+        run: >-
+          flutter build apk --debug --flavor stableUnifiedpush
+          --dart-define-from-file=tool/dart_defines/stable.json
+          --dart-define=PUSH_PROVIDER=unifiedpush
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: larixy-debug-apk
+          path: build/app/outputs/flutter-apk/app-stable-unifiedpush-debug.apk
+          if-no-files-found: error
