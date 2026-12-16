@@ -194,9 +194,7 @@ class InstanceConfigSnapshot {
     return _stripTrailingSlashes(endpoints.api.trim());
   }
 
-  static const Set<String> _officialApiPublicHosts = <String>{
-    'larixy.xyz',
-  };
+  static const Set<String> _officialApiPublicHosts = <String>{'larixy.xyz'};
 
   static bool _isOfficialApiPublicUrl(String apiPublic) {
     try {
