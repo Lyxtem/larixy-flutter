@@ -100,7 +100,8 @@ import 'fluxer_localizations_zh.dart';
 /// be consistent with the languages listed in the FluxerLocalizations.supportedLocales
 /// property.
 abstract class FluxerLocalizations {
-  FluxerLocalizations(String locale) : localeName = intl.Intl.canonicalizedLocale(locale.toString());
+  FluxerLocalizations(String locale)
+    : localeName = intl.Intl.canonicalizedLocale(locale.toString());
 
   final String localeName;
 
@@ -108,7 +109,8 @@ abstract class FluxerLocalizations {
     return Localizations.of<FluxerLocalizations>(context, FluxerLocalizations)!;
   }
 
-  static const LocalizationsDelegate<FluxerLocalizations> delegate = _FluxerLocalizationsDelegate();
+  static const LocalizationsDelegate<FluxerLocalizations> delegate =
+      _FluxerLocalizationsDelegate();
 
   /// A list of this localizations delegate along with the default localizations
   /// delegates.
@@ -119,10 +121,11 @@ abstract class FluxerLocalizations {
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
   /// of delegates is preferred or required.
-  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates = <LocalizationsDelegate<dynamic>>[
-    delegate,
-    ...GlobalMaterialLocalizations.delegates,
-  ];
+  static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
+      <LocalizationsDelegate<dynamic>>[
+        delegate,
+        ...GlobalMaterialLocalizations.delegates,
+      ];
 
   /// A list of this localizations delegate's supported locales.
   static const List<Locale> supportedLocales = <Locale>[
@@ -170,7 +173,7 @@ abstract class FluxerLocalizations {
     Locale('uk'),
     Locale('vi'),
     Locale('zh'),
-    Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant')
+    Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant'),
   ];
 
   /// Bottom bar action that returns the message list to the newest messages.
@@ -207,13 +210,19 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{unreadCount}+ new messages since {compactTime}'**
-  String chatNewMessagesBarNewMessagesSinceEstimated(int unreadCount, String compactTime);
+  String chatNewMessagesBarNewMessagesSinceEstimated(
+    int unreadCount,
+    String compactTime,
+  );
 
   /// Wide new messages bar label. compactTime is the date and time of the oldest unread message.
   ///
   /// In en, this message translates to:
   /// **'{unreadCount, plural, one {{unreadCount} new message} other {{unreadCount} new messages}} since {compactTime}'**
-  String chatNewMessagesBarNewMessagesSince(int unreadCount, String compactTime);
+  String chatNewMessagesBarNewMessagesSince(
+    int unreadCount,
+    String compactTime,
+  );
 
   /// Compact new messages bar label when the unread count is a lower bound.
   ///
@@ -507,7 +516,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Welcome to {productFullName}. Explore your {productName} perks and manage your subscription.'**
-  String nagbarPremiumOnboardingDefault(String productFullName, String productName);
+  String nagbarPremiumOnboardingDefault(
+    String productFullName,
+    String productName,
+  );
 
   /// Premium onboarding nagbar CTA.
   ///
@@ -5631,7 +5643,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{premiumProductFullName} subscriber since {date}'**
-  String userProfilePremiumSubscriberSinceTooltip(String premiumProductFullName, String date);
+  String userProfilePremiumSubscriberSinceTooltip(
+    String premiumProductFullName,
+    String date,
+  );
 
   /// Short badge title in the user profile badges popout. English locales use Title Case for official badge titles; other locales should use natural local capitalization.
   ///
@@ -5865,7 +5880,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Other people can only see your current UTC offset when you choose to share profile local time. They do not see your exact time zone identifier, such as {timezoneIdentifierExample}. {productName} stores that identifier only so the offset can update automatically when daylight saving time changes.'**
-  String profileLocalTimePrivacyNote(String timezoneIdentifierExample, String productName);
+  String profileLocalTimePrivacyNote(
+    String timezoneIdentifierExample,
+    String productName,
+  );
 
   /// Profile timezone privacy option label.
   ///
@@ -8451,7 +8469,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{communityName} is currently only accessible to {productName} staff members'**
-  String guildStaffOnlyAccessibleNagbar(String communityName, String productName);
+  String guildStaffOnlyAccessibleNagbar(
+    String communityName,
+    String productName,
+  );
 
   /// Accessibility label suffix for unavailable guild icons.
   ///
@@ -9741,7 +9762,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Replying to {replyAuthorName}, {authorName} said: {formatted}'**
-  String ttsReplyingToSaid(String replyAuthorName, String authorName, String formatted);
+  String ttsReplyingToSaid(
+    String replyAuthorName,
+    String authorName,
+    String formatted,
+  );
 
   /// TTS sentence for non-text-only messages.
   ///
@@ -11277,7 +11302,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{remaining} characters left. Get {productName} to write up to {premiumMaxLength} characters.'**
-  String characterCounterRemainingPlutoniumUpsell(int remaining, String productName, int premiumMaxLength);
+  String characterCounterRemainingPlutoniumUpsell(
+    int remaining,
+    String productName,
+    int premiumMaxLength,
+  );
 
   /// Status label shown under a failed outgoing chat message.
   ///
@@ -13623,7 +13652,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'You changed your nickname in this community from **{previousNickname}** to **{newNickname}**.'**
-  String composerCommandNicknameChanged(String previousNickname, String newNickname);
+  String composerCommandNicknameChanged(
+    String previousNickname,
+    String newNickname,
+  );
 
   /// Fallback name in local command system messages when the current user is unavailable.
   ///
@@ -13839,7 +13871,12 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{textChannelCount} text, {voiceChannelCount} voice, {categoryCount} categories, {roleCount} roles'**
-  String addGuildImportTemplateStats(int textChannelCount, int voiceChannelCount, int categoryCount, int roleCount);
+  String addGuildImportTemplateStats(
+    int textChannelCount,
+    int voiceChannelCount,
+    int categoryCount,
+    int roleCount,
+  );
 
   /// Button label to clear the selected community icon on the import-template create step.
   ///
@@ -13893,7 +13930,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{username} pinned {messageLink} to this channel. See {allPinsLink}.'**
-  String systemPinMessage(String username, String messageLink, String allPinsLink);
+  String systemPinMessage(
+    String username,
+    String messageLink,
+    String allPinsLink,
+  );
 
   /// Link label in the pin system message for jumping to the pinned message.
   ///
@@ -14193,7 +14234,9 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Wait between messages. Members with \"{bypassSlowmodePermissionLabel}\" can bypass this.'**
-  String channelSettingsSlowmodeDescription(String bypassSlowmodePermissionLabel);
+  String channelSettingsSlowmodeDescription(
+    String bypassSlowmodePermissionLabel,
+  );
 
   /// Slowmode option for no rate limit.
   ///
@@ -16929,7 +16972,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{length} for members of {communityName}'**
-  String giftInventorySentMenuTitleForCommunity(String length, String communityName);
+  String giftInventorySentMenuTitleForCommunity(
+    String length,
+    String communityName,
+  );
 
   /// Title of the action sheet for a sent gift that anyone with the link can claim.
   ///
@@ -18687,7 +18733,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{requested} could not start. Using {effective} instead.'**
-  String audioAndVideoNoiseSuppressionFallback(String requested, String effective);
+  String audioAndVideoNoiseSuppressionFallback(
+    String requested,
+    String effective,
+  );
 
   /// Description for echo cancellation toggle.
   ///
@@ -18867,13 +18916,19 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Smooth {frameRate} FPS at up to {resolution}'**
-  String audioAndVideoStreamingModeGamingDescription(int frameRate, String resolution);
+  String audioAndVideoStreamingModeGamingDescription(
+    int frameRate,
+    String resolution,
+  );
 
   /// Description of the Screen share preset. FPS is a technical token.
   ///
   /// In en, this message translates to:
   /// **'Sharp text at up to {resolution}, {frameRate} FPS'**
-  String audioAndVideoStreamingModeScreenShareDescription(String resolution, int frameRate);
+  String audioAndVideoStreamingModeScreenShareDescription(
+    String resolution,
+    int frameRate,
+  );
 
   /// Description of the Custom preset. Lightly playful.
   ///
@@ -18891,7 +18946,13 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Your saved {savedResolution} at {savedFrameRate} FPS needs {premiumProductName}, so shares use {resolution} at {frameRate} FPS.'**
-  String audioAndVideoScreenShareSavedNeedsPremium(String savedResolution, int savedFrameRate, String premiumProductName, String resolution, int frameRate);
+  String audioAndVideoScreenShareSavedNeedsPremium(
+    String savedResolution,
+    int savedFrameRate,
+    String premiumProductName,
+    String resolution,
+    int frameRate,
+  );
 
   /// Video settings group title for screen share quality options.
   ///
@@ -18945,7 +19006,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'This instance currently allows screen sharing up to {resolution} at {frameRate} FPS.'**
-  String audioAndVideoInstanceScreenShareLimit(String resolution, int frameRate);
+  String audioAndVideoInstanceScreenShareLimit(
+    String resolution,
+    int frameRate,
+  );
 
   /// Note in video settings on iOS, where the system broadcast sends at most 1080p.
   ///
@@ -20799,7 +20863,9 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Are you sure you want to remove {engineName}?'**
-  String advancedSettingRemoveSearchProviderConfirmDescription(String engineName);
+  String advancedSettingRemoveSearchProviderConfirmDescription(
+    String engineName,
+  );
 
   /// User settings navigation item for developer applications.
   ///
@@ -20961,7 +21027,12 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Start searches with {peoplePrefix} {textChannelPrefix} {voiceChannelPrefix} {communityPrefix} to narrow down results.'**
-  String quickSwitcherFooterPrefixHint(String peoplePrefix, String textChannelPrefix, String voiceChannelPrefix, String communityPrefix);
+  String quickSwitcherFooterPrefixHint(
+    String peoplePrefix,
+    String textChannelPrefix,
+    String voiceChannelPrefix,
+    String communityPrefix,
+  );
 
   /// Short label in the Explore page sidebar. Keep it concise.
   ///
@@ -22827,7 +22898,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{formats}. At least {minimumSize}, up to {maxSize}.'**
-  String guildSettingsRolesRoleIconUploadHint(String formats, String minimumSize, String maxSize);
+  String guildSettingsRolesRoleIconUploadHint(
+    String formats,
+    String minimumSize,
+    String maxSize,
+  );
 
   /// Accessibility label for empty role icon upload tile.
   ///
@@ -24123,7 +24198,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{username} started a thread: {threadLink}. See {allThreadsLink}.'**
-  String systemThreadCreated(String username, String threadLink, String allThreadsLink);
+  String systemThreadCreated(
+    String username,
+    String threadLink,
+    String allThreadsLink,
+  );
 
   /// Link text in the thread started system message that opens the thread browser.
   ///
@@ -24609,7 +24688,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} added channel permissions for {target} in {channel}.'**
-  String auditLogSummaryChannelOverwriteCreateInChannel(String actor, String target, String channel);
+  String auditLogSummaryChannelOverwriteCreateInChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24621,7 +24704,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} updated channel permissions for {target} in {channel}.'**
-  String auditLogSummaryChannelOverwriteUpdateInChannel(String actor, String target, String channel);
+  String auditLogSummaryChannelOverwriteUpdateInChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24633,7 +24720,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} removed channel permissions for {target} in {channel}.'**
-  String auditLogSummaryChannelOverwriteDeleteInChannel(String actor, String target, String channel);
+  String auditLogSummaryChannelOverwriteDeleteInChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24687,7 +24778,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} moved {target} to {channel}.'**
-  String auditLogSummaryMemberMoveToChannel(String actor, String target, String channel);
+  String auditLogSummaryMemberMoveToChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24729,7 +24824,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} created the invite {target} for {channel}.'**
-  String auditLogSummaryInviteCreateForChannel(String actor, String target, String channel);
+  String auditLogSummaryInviteCreateForChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24741,7 +24840,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} updated the invite {target} for {channel}.'**
-  String auditLogSummaryInviteUpdateForChannel(String actor, String target, String channel);
+  String auditLogSummaryInviteUpdateForChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24753,7 +24856,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} deleted the invite {target} for {channel}.'**
-  String auditLogSummaryInviteDeleteForChannel(String actor, String target, String channel);
+  String auditLogSummaryInviteDeleteForChannel(
+    String actor,
+    String target,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24837,13 +24944,20 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'{actor} deleted multiple messages in {channel}.'**
-  String auditLogSummaryMessageBulkDeleteInChannel(String actor, String channel);
+  String auditLogSummaryMessageBulkDeleteInChannel(
+    String actor,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
   /// In en, this message translates to:
   /// **'{actor} deleted {count} messages in {channel}.'**
-  String auditLogSummaryMessageBulkDeleteCountInChannel(String actor, int count, String channel);
+  String auditLogSummaryMessageBulkDeleteCountInChannel(
+    String actor,
+    int count,
+    String channel,
+  );
 
   /// Activity log entry summary.
   ///
@@ -24879,7 +24993,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Updated {field} from {oldValue} to {newValue}.'**
-  String auditLogChangeUpdatedFromTo(String field, String oldValue, String newValue);
+  String auditLogChangeUpdatedFromTo(
+    String field,
+    String oldValue,
+    String newValue,
+  );
 
   /// Fallback change detail sentence.
   ///
@@ -31401,7 +31519,10 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Push-to-talk only works while {productName} is focused until {permissionName} is enabled.'**
-  String audioAndVideoPushToTalkPermissionLimited(String productName, String permissionName);
+  String audioAndVideoPushToTalkPermissionLimited(
+    String productName,
+    String permissionName,
+  );
 
   /// Description under the push-to-talk toggle on platforms where push-to-talk also works while other apps are focused.
   ///
@@ -31665,7 +31786,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Importing… {processedCount} / {totalCount} processed, {importedCount} added.'**
-  String gifImportProgress(int processedCount, int totalCount, int importedCount);
+  String gifImportProgress(
+    int processedCount,
+    int totalCount,
+    int importedCount,
+  );
 
   /// Completion text in the favorite GIF import modal.
   ///
@@ -31797,19 +31922,28 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Choose where {productName} should search highlighted text. We\'ll remember your pick. You can change it or add your own provider later in {settingsPath}.'**
-  String searchProviderPickerWebSearchDescription(String productName, String settingsPath);
+  String searchProviderPickerWebSearchDescription(
+    String productName,
+    String settingsPath,
+  );
 
   /// Body of the reverse image search provider picker dialog. {productName} is the app name. {settingsPath} is the settings location, like 'Settings > Advanced'.
   ///
   /// In en, this message translates to:
   /// **'Choose where {productName} should send images for reverse image search. We\'ll remember your pick. You can change it or add your own provider later in {settingsPath}.'**
-  String searchProviderPickerReverseImageDescription(String productName, String settingsPath);
+  String searchProviderPickerReverseImageDescription(
+    String productName,
+    String settingsPath,
+  );
 
   /// Body of the translation provider picker dialog. {productName} is the app name. {settingsPath} is the settings location, like 'Settings > Advanced'.
   ///
   /// In en, this message translates to:
   /// **'Choose where {productName} should send highlighted text for translation. We\'ll remember your pick. You can change it or add your own provider later in {settingsPath}.'**
-  String searchProviderPickerTranslationDescription(String productName, String settingsPath);
+  String searchProviderPickerTranslationDescription(
+    String productName,
+    String settingsPath,
+  );
 
   /// Settings location shown in the search provider picker dialog. {settings} is the settings screen name and {section} is the section name.
   ///
@@ -32565,7 +32699,12 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Autocomplete suggestion for {query}: {label}, {position} of {count}'**
-  String quickSwitcherSuggestionForQuery(String query, String label, int position, int count);
+  String quickSwitcherSuggestionForQuery(
+    String query,
+    String label,
+    int position,
+    int count,
+  );
 
   /// Screen reader announcement for the highlighted quick switcher result when nothing is typed. label describes the result, position and count give its place in the list.
   ///
@@ -34203,7 +34342,11 @@ abstract class FluxerLocalizations {
   ///
   /// In en, this message translates to:
   /// **'Video, {duration}, {position} of {total}'**
-  String pickerA11yGalleryVideoDuration(String duration, int position, int total);
+  String pickerA11yGalleryVideoDuration(
+    String duration,
+    int position,
+    int total,
+  );
 
   /// Screen reader hint on the community name header at the top of the channel list, which opens the community menu.
   ///
@@ -37644,104 +37787,196 @@ abstract class FluxerLocalizations {
   String get favoriteItemsKeywordRestore;
 }
 
-class _FluxerLocalizationsDelegate extends LocalizationsDelegate<FluxerLocalizations> {
+class _FluxerLocalizationsDelegate
+    extends LocalizationsDelegate<FluxerLocalizations> {
   const _FluxerLocalizationsDelegate();
 
   @override
   Future<FluxerLocalizations> load(Locale locale) {
-    return SynchronousFuture<FluxerLocalizations>(lookupFluxerLocalizations(locale));
+    return SynchronousFuture<FluxerLocalizations>(
+      lookupFluxerLocalizations(locale),
+    );
   }
 
   @override
-  bool isSupported(Locale locale) => <String>['ar', 'art', 'be', 'bg', 'bn', 'ca', 'cs', 'da', 'de', 'el', 'en', 'es', 'fi', 'fil', 'fr', 'he', 'hi', 'hr', 'hu', 'id', 'it', 'ja', 'ko', 'lt', 'lv', 'nb', 'nl', 'pl', 'pt', 'ro', 'ru', 'sk', 'sl', 'sq', 'sv', 'th', 'tr', 'uk', 'vi', 'zh'].contains(locale.languageCode);
+  bool isSupported(Locale locale) => <String>[
+    'ar',
+    'art',
+    'be',
+    'bg',
+    'bn',
+    'ca',
+    'cs',
+    'da',
+    'de',
+    'el',
+    'en',
+    'es',
+    'fi',
+    'fil',
+    'fr',
+    'he',
+    'hi',
+    'hr',
+    'hu',
+    'id',
+    'it',
+    'ja',
+    'ko',
+    'lt',
+    'lv',
+    'nb',
+    'nl',
+    'pl',
+    'pt',
+    'ro',
+    'ru',
+    'sk',
+    'sl',
+    'sq',
+    'sv',
+    'th',
+    'tr',
+    'uk',
+    'vi',
+    'zh',
+  ].contains(locale.languageCode);
 
   @override
   bool shouldReload(_FluxerLocalizationsDelegate old) => false;
 }
 
 FluxerLocalizations lookupFluxerLocalizations(Locale locale) {
-
   // Lookup logic when language+script codes are specified.
   switch (locale.languageCode) {
-    case 'zh': {
-  switch (locale.scriptCode) {
-    case 'Hant': return FluxerLocalizationsZhHant();
-   }
-  break;
-   }
+    case 'zh':
+      {
+        switch (locale.scriptCode) {
+          case 'Hant':
+            return FluxerLocalizationsZhHant();
+        }
+        break;
+      }
   }
 
   // Lookup logic when language+country codes are specified.
   switch (locale.languageCode) {
-    case 'en': {
-  switch (locale.countryCode) {
-    case 'GB': return FluxerLocalizationsEnGb();
-case 'US': return FluxerLocalizationsEnUs();
-   }
-  break;
-   }
-    case 'es': {
-  switch (locale.countryCode) {
-    case '419': return FluxerLocalizationsEs419();
-   }
-  break;
-   }
-    case 'pt': {
-  switch (locale.countryCode) {
-    case 'BR': return FluxerLocalizationsPtBr();
-   }
-  break;
-   }
+    case 'en':
+      {
+        switch (locale.countryCode) {
+          case 'GB':
+            return FluxerLocalizationsEnGb();
+          case 'US':
+            return FluxerLocalizationsEnUs();
+        }
+        break;
+      }
+    case 'es':
+      {
+        switch (locale.countryCode) {
+          case '419':
+            return FluxerLocalizationsEs419();
+        }
+        break;
+      }
+    case 'pt':
+      {
+        switch (locale.countryCode) {
+          case 'BR':
+            return FluxerLocalizationsPtBr();
+        }
+        break;
+      }
   }
 
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
-    case 'ar': return FluxerLocalizationsAr();
-    case 'art': return FluxerLocalizationsArt();
-    case 'be': return FluxerLocalizationsBe();
-    case 'bg': return FluxerLocalizationsBg();
-    case 'bn': return FluxerLocalizationsBn();
-    case 'ca': return FluxerLocalizationsCa();
-    case 'cs': return FluxerLocalizationsCs();
-    case 'da': return FluxerLocalizationsDa();
-    case 'de': return FluxerLocalizationsDe();
-    case 'el': return FluxerLocalizationsEl();
-    case 'en': return FluxerLocalizationsEn();
-    case 'es': return FluxerLocalizationsEs();
-    case 'fi': return FluxerLocalizationsFi();
-    case 'fil': return FluxerLocalizationsFil();
-    case 'fr': return FluxerLocalizationsFr();
-    case 'he': return FluxerLocalizationsHe();
-    case 'hi': return FluxerLocalizationsHi();
-    case 'hr': return FluxerLocalizationsHr();
-    case 'hu': return FluxerLocalizationsHu();
-    case 'id': return FluxerLocalizationsId();
-    case 'it': return FluxerLocalizationsIt();
-    case 'ja': return FluxerLocalizationsJa();
-    case 'ko': return FluxerLocalizationsKo();
-    case 'lt': return FluxerLocalizationsLt();
-    case 'lv': return FluxerLocalizationsLv();
-    case 'nb': return FluxerLocalizationsNb();
-    case 'nl': return FluxerLocalizationsNl();
-    case 'pl': return FluxerLocalizationsPl();
-    case 'pt': return FluxerLocalizationsPt();
-    case 'ro': return FluxerLocalizationsRo();
-    case 'ru': return FluxerLocalizationsRu();
-    case 'sk': return FluxerLocalizationsSk();
-    case 'sl': return FluxerLocalizationsSl();
-    case 'sq': return FluxerLocalizationsSq();
-    case 'sv': return FluxerLocalizationsSv();
-    case 'th': return FluxerLocalizationsTh();
-    case 'tr': return FluxerLocalizationsTr();
-    case 'uk': return FluxerLocalizationsUk();
-    case 'vi': return FluxerLocalizationsVi();
-    case 'zh': return FluxerLocalizationsZh();
+    case 'ar':
+      return FluxerLocalizationsAr();
+    case 'art':
+      return FluxerLocalizationsArt();
+    case 'be':
+      return FluxerLocalizationsBe();
+    case 'bg':
+      return FluxerLocalizationsBg();
+    case 'bn':
+      return FluxerLocalizationsBn();
+    case 'ca':
+      return FluxerLocalizationsCa();
+    case 'cs':
+      return FluxerLocalizationsCs();
+    case 'da':
+      return FluxerLocalizationsDa();
+    case 'de':
+      return FluxerLocalizationsDe();
+    case 'el':
+      return FluxerLocalizationsEl();
+    case 'en':
+      return FluxerLocalizationsEn();
+    case 'es':
+      return FluxerLocalizationsEs();
+    case 'fi':
+      return FluxerLocalizationsFi();
+    case 'fil':
+      return FluxerLocalizationsFil();
+    case 'fr':
+      return FluxerLocalizationsFr();
+    case 'he':
+      return FluxerLocalizationsHe();
+    case 'hi':
+      return FluxerLocalizationsHi();
+    case 'hr':
+      return FluxerLocalizationsHr();
+    case 'hu':
+      return FluxerLocalizationsHu();
+    case 'id':
+      return FluxerLocalizationsId();
+    case 'it':
+      return FluxerLocalizationsIt();
+    case 'ja':
+      return FluxerLocalizationsJa();
+    case 'ko':
+      return FluxerLocalizationsKo();
+    case 'lt':
+      return FluxerLocalizationsLt();
+    case 'lv':
+      return FluxerLocalizationsLv();
+    case 'nb':
+      return FluxerLocalizationsNb();
+    case 'nl':
+      return FluxerLocalizationsNl();
+    case 'pl':
+      return FluxerLocalizationsPl();
+    case 'pt':
+      return FluxerLocalizationsPt();
+    case 'ro':
+      return FluxerLocalizationsRo();
+    case 'ru':
+      return FluxerLocalizationsRu();
+    case 'sk':
+      return FluxerLocalizationsSk();
+    case 'sl':
+      return FluxerLocalizationsSl();
+    case 'sq':
+      return FluxerLocalizationsSq();
+    case 'sv':
+      return FluxerLocalizationsSv();
+    case 'th':
+      return FluxerLocalizationsTh();
+    case 'tr':
+      return FluxerLocalizationsTr();
+    case 'uk':
+      return FluxerLocalizationsUk();
+    case 'vi':
+      return FluxerLocalizationsVi();
+    case 'zh':
+      return FluxerLocalizationsZh();
   }
 
   throw FlutterError(
     'FluxerLocalizations.delegate failed to load unsupported locale "$locale". This is likely '
     'an issue with the localizations generation tool. Please file an issue '
     'on GitHub with a reproducible sample app and the gen-l10n configuration '
-    'that was used.'
+    'that was used.',
   );
 }
