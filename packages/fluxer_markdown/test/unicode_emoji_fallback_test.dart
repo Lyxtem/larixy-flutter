@@ -212,7 +212,7 @@ void main() {
     );
     expect(
       overrides.lastClient?.lastHeaders?.value(HttpHeaders.refererHeader),
-      'https://web.fluxer.app/',
+      'https://larixy.xyz/',
     );
     expect(overrides.lastClient?.lastHeaders?.value('Sec-Fetch-Dest'), 'image');
     expect(
