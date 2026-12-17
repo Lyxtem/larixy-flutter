@@ -6,9 +6,8 @@ import 'package:passkeys_platform_interface/types/types.dart';
 /// The Android implementation of [PasskeysPlatform].
 class PasskeysAndroid extends PasskeysPlatform {
   /// The method channel used to interact with the native platform.
-  PasskeysAndroid({
-    @visibleForTesting PasskeysApi? api,
-  }) : _api = api ?? PasskeysApi();
+  PasskeysAndroid({@visibleForTesting PasskeysApi? api})
+    : _api = api ?? PasskeysApi();
 
   /// Registers this class as the default instance of [PasskeysPlatform]
   static void registerWith() => PasskeysPlatform.instance = PasskeysAndroid();
@@ -215,11 +214,7 @@ class PasskeysAndroid extends PasskeysPlatform {
 
   List<AllowCredential>? _allowCredentials(AuthenticateRequestType request) {
     return request.allowCredentials?.map((e) {
-      return AllowCredential(
-        id: e.id,
-        type: e.type,
-        transports: e.transports,
-      );
+      return AllowCredential(id: e.id, type: e.type, transports: e.transports);
     }).toList();
   }
 

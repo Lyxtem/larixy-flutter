@@ -4,7 +4,9 @@ import 'package:fluxer_app/features/gifts/utils/gift_code_utils.dart';
 
 const int kMaxSharedThemesPerMessage = 10;
 
-const List<String> kOfficialThemeUrlBases = <String>['https://larixy.xyz/theme'];
+const List<String> kOfficialThemeUrlBases = <String>[
+  'https://larixy.xyz/theme',
+];
 
 String? _cachedThemePatternKey;
 RegExp? _cachedThemePattern;
