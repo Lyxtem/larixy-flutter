@@ -46,12 +46,6 @@ jobs:
         run: dart run build_runner build
       - name: Analyze
         run: bash tool/flutter_analyze.sh
-      - name: Install GTK, X11 and Xi headers
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y --no-install-recommends libgtk-3-dev libx11-dev libxi-dev pkg-config
-      - name: Test
-        run: bash tool/flutter_test_ci.sh
       - name: Generate Nox raster icons
         run: |
           sudo apt-get update
@@ -68,3 +62,9 @@ jobs:
           name: larixy-debug-apk
           path: build/app/outputs/flutter-apk/app-stable-unifiedpush-debug.apk
           if-no-files-found: error
+      - name: Install GTK, X11 and Xi headers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libgtk-3-dev libx11-dev libxi-dev pkg-config
+      - name: Test
+        run: bash tool/flutter_test_ci.sh
