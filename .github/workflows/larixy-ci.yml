@@ -35,7 +35,8 @@ jobs:
             . "$HOME/.cargo/env"
           fi
           rustup show active-toolchain || rustup toolchain install stable
-          (cd fluxer && rustup toolchain install)
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+          (cd fluxer && rustup toolchain install && rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android)
       - name: Enable native asset build hooks
         run: flutter config --enable-native-assets
       - name: Configure OSS build tree (no Firebase, no Measure)
@@ -60,7 +61,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: larixy-debug-apk
-          path: build/app/outputs/flutter-apk/app-stable-unifiedpush-debug.apk
+          path: build/app/outputs/flutter-apk/app-stableunifiedpush-debug.apk
           if-no-files-found: error
       - name: Install GTK, X11 and Xi headers
         run: |
