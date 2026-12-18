@@ -1,15 +1,15 @@
 import 'package:fluxer_app/core/instance/well_known_compat.dart';
 import 'package:fluxer_dart/export.dart';
 
-/// Instance URLs from `/.well-known/fluxer`, with compile-time fallbacks until loaded.
+/// Instance URLs from `/.well-known/larixy`, with compile-time fallbacks until loaded.
 // Preserves the global endpoint holder API used across provider and link code.
 // ignore: avoid_classes_with_only_static_members
 abstract final class InstanceEndpoints {
-  static const String defaultMedia = 'https://fluxerusercontent.com';
-  static const String defaultStaticCdn = 'https://fluxerstatic.com';
-  static const String defaultInvite = 'https://fluxer.app';
-  static const String defaultGift = 'https://fluxer.app/gift';
-  static const String defaultWebApp = 'https://web.fluxer.app';
+  static const String defaultMedia = 'https://larixy.xyz/media';
+  static const String defaultStaticCdn = 'https://larixy.xyz';
+  static const String defaultInvite = 'https://larixy.xyz';
+  static const String defaultGift = 'https://larixy.xyz/gift';
+  static const String defaultWebApp = 'https://larixy.xyz';
 
   static String staticCdn = defaultStaticCdn;
   static String media = defaultMedia;

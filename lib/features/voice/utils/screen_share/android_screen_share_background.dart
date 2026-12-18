@@ -8,7 +8,7 @@ Future<bool> enableAndroidScreenShareBackground({
   required String notificationText,
 }) {
   return FluxerVoiceScreenShareService.instance.start(
-    title: 'Fluxer',
+    title: 'Larixy',
     text: notificationText,
   );
 }

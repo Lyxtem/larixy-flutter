@@ -1,5 +1,5 @@
 name: fluxer_app
-description: "Official Fluxer Mobile client built on the Flutter framework"
+description: "Larixy mobile client built on the Flutter framework (fork of Fluxer, AGPL-3.0)"
 publish_to: "none" # Remove this line if you wish to publish to pub.dev
 
 version: 2026.12.300+1
@@ -227,6 +227,7 @@ dev_dependencies:
     sdk: flutter
   lint_hard: ^8.0.1
   mockito: ^5.8.1
+  pigeon: ^27.3.0
   protoc_plugin: 25.1.0
   riverpod_generator: ^4.0.9
   riverpod_lint: ^3.1.9
@@ -253,6 +254,7 @@ flutter:
     - assets/emoji-sprites/
     - assets/certificates/
     - assets/licenses/
+    - assets/brand/
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

@@ -11,7 +11,7 @@ const String _kEmojiAssetUserAgent =
 
 const String _kEmojiAssetAcceptHeader = 'image/svg+xml';
 
-const String _kEmojiAssetRefererHeader = 'https://web.fluxer.app/';
+const String _kEmojiAssetRefererHeader = 'https://larixy.xyz/';
 
 const String _kEmojiAssetSecFetchDest = 'image';
 const String _kEmojiAssetSecFetchMode = 'no-cors';

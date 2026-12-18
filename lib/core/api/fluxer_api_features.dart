@@ -1,4 +1,4 @@
-const String fluxerApiFeaturesHeaderName = 'X-Fluxer-Features';
+const String fluxerApiFeaturesHeaderName = 'X-Larixy-Features';
 
 const List<String> fluxerApiClientFeatures = <String>[
   'view_channel_members_permission',

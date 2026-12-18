@@ -92,14 +92,14 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get instanceUnavailableBody =>
-      'Fluxer keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
+      'Larixy keeps trying to reconnect. In the meantime, you can switch to an account on another instance.';
 
   @override
   String get instanceMaintenanceTitle => 'Down for maintenance';
 
   @override
   String instanceMaintenanceBody(String domain) {
-    return '$domain is undergoing maintenance. Fluxer reconnects on its own once it\'s back.';
+    return '$domain is undergoing maintenance. Larixy reconnects on its own once it\'s back.';
   }
 
   @override
@@ -121,7 +121,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get gatewayOfflineToast =>
-      'Esate neprisijungę prie interneto. Fluxer vėl prisijungs, kai ryšys atsiras.';
+      'Esate neprisijungę prie interneto. Larixy vėl prisijungs, kai ryšys atsiras.';
 
   @override
   String get sessionExpiredToast =>
@@ -1258,7 +1258,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get giftVisionaryCannotRedeemMessage =>
-      '„Visionary“ paskyros negali išpirkti „Plutonium“ dovanų. Vietoj to nukopijuokite nuorodą, kad pasidalintumėte ją su draugu.';
+      '„Visionary“ paskyros negali išpirkti „Premium“ dovanų. Vietoj to nukopijuokite nuorodą, kad pasidalintumėte ją su draugu.';
 
   @override
   String get giftCopyLink => 'Kopijuoti dovanos nuorodą';
@@ -1856,7 +1856,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String emojiPlutoniumUpsellText(String emojiCount, String communityCount) {
-    return 'Atrakinkite $emojiCount iš $communityCount su Plutonium.';
+    return 'Atrakinkite $emojiCount iš $communityCount su Premium.';
   }
 
   @override
@@ -1912,7 +1912,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
     String stickerCount,
     String communityCount,
   ) {
-    return 'Atrakinkite $stickerCount iš $communityCount su Plutonium.';
+    return 'Atrakinkite $stickerCount iš $communityCount su Premium.';
   }
 
   @override
@@ -2014,11 +2014,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get animatedAvatarsRequirePlutonium =>
-      'Animuoti avatarai reikalauja Plutonium';
+      'Animuoti avatarai reikalauja Premium';
 
   @override
   String get animatedBannersRequirePlutonium =>
-      'Animuoti baneriai reikalauja Plutonium';
+      'Animuoti baneriai reikalauja Premium';
 
   @override
   String get animatedAvifNotSupported => 'Animuoti AVIF nepalaikomi';
@@ -2091,23 +2091,23 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String customTagTemporaryBodyWithDate(String date) {
-    return 'Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Plutonium prenumerata. Kai jūsų prenumerata baigsis $date, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.';
+    return 'Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Premium prenumerata. Kai jūsų prenumerata baigsis $date, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.';
   }
 
   @override
   String get customTagTemporaryBody =>
-      'Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Plutonium prenumerata. Kai jūsų prenumerata baigsis, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.';
+      'Jūsų pasirinktinė 4 skaitmenų žyma yra prieinama tik tol, kol aktyvi jūsų Premium prenumerata. Kai jūsų prenumerata baigsis, jūsų žyma po 3 dienų malonės periodo grįš prie atsitiktinai priskirto numerio.';
 
   @override
   String get iUnderstandContinue => 'Suprantu, tęsti';
 
   @override
   String get premiumWarningPendingDiscriminator =>
-      'Jei išsaugosite šį Vartotojo vardas, jūsų pasirinktinė 4 skaitmenų žyma grįš prie atsitiktinio numerio pasibaigus jūsų Plutonium prenumeratai. Jei jūsų prenumerata nebus atnaujinta, turėsite 3 dienų malonės periodą prieš žymos pakeitimą.';
+      'Jei išsaugosite šį Vartotojo vardas, jūsų pasirinktinė 4 skaitmenų žyma grįš prie atsitiktinio numerio pasibaigus jūsų Premium prenumeratai. Jei jūsų prenumerata nebus atnaujinta, turėsite 3 dienų malonės periodą prieš žymos pakeitimą.';
 
   @override
   String premiumWarningActiveDiscriminator(String discriminator) {
-    return 'Jūsų pasirinktinė 4 skaitmenų žyma (#$discriminator) yra aktyvi, kol aktyvi jūsų Plutonium prenumerata. Jei jūsų prenumerata baigsis arba nebus atnaujinta po 3 dienų malonės periodo, jūsų žyma grįš prie atsitiktinio numerio.';
+    return 'Jūsų pasirinktinė 4 skaitmenų žyma (#$discriminator) yra aktyvi, kol aktyvi jūsų Premium prenumerata. Jei jūsų prenumerata baigsis arba nebus atnaujinta po 3 dienų malonės periodo, jūsų žyma grįš prie atsitiktinio numerio.';
   }
 
   @override
@@ -2143,7 +2143,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String customizeTagWithPlutoniumTooltip(String discriminator) {
-    return 'Tinkinkite savo 4 skaitmenų žymą (#$discriminator) su Plutonium';
+    return 'Tinkinkite savo 4 skaitmenų žymą (#$discriminator) su Premium';
   }
 
   @override
@@ -2152,7 +2152,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String customTagSubscriptionWarning(String discriminator) {
-    return 'Jūsų pasirinktinė žyma (#$discriminator) yra susieta su jūsų Plutonium prenumerata ir grįš prie atsitiktinės žymos, jei ji baigsis.';
+    return 'Jūsų pasirinktinė žyma (#$discriminator) yra susieta su jūsų Premium prenumerata ir grįš prie atsitiktinės žymos, jei ji baigsis.';
   }
 
   @override
@@ -2253,30 +2253,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
       'Rodoma tik tada, kai jūsų „Visionary“ ženklelis matomas ir nerodomas kaip prenumerata.';
 
   @override
-  String get plutoniumBadgePrivacyTitle => 'Plutonium ženkliuko privatumas';
+  String get plutoniumBadgePrivacyTitle => 'Premium ženkliuko privatumas';
 
   @override
   String get plutoniumBadgePrivacyDescription =>
-      'Valdykite, kaip jūsų Plutonium ženkliukas rodomas kitiems';
+      'Valdykite, kaip jūsų Premium ženkliukas rodomas kitiems';
 
   @override
-  String get hidePlutoniumBadgeLabel => 'Visai paslėpti Plutonium ženkliuką';
+  String get hidePlutoniumBadgeLabel => 'Visai paslėpti Premium ženkliuką';
 
   @override
   String get hidePlutoniumBadgeDescription =>
-      'Visiškai paslėpkite savo Plutonium ženkliuką nuo kitų vartotojų';
+      'Visiškai paslėpkite savo Premium ženkliuką nuo kitų vartotojų';
 
   @override
-  String get hidePlutoniumPurchaseDate => 'Paslėpti Plutonium pirkimo datą';
+  String get hidePlutoniumPurchaseDate => 'Paslėpti Premium pirkimo datą';
 
   @override
   String hidePlutoniumPurchaseDateWithDate(String date) {
-    return 'Paslėpti Plutonium pirkimo datą ($date)';
+    return 'Paslėpti Premium pirkimo datą ($date)';
   }
 
   @override
   String get hidePurchaseDateDescription =>
-      'Pašalinkite savo Plutonium pirkimo datą iš ženkliuko';
+      'Pašalinkite savo Premium pirkimo datą iš ženkliuko';
 
   @override
   String get maskVisionaryAsSubscription =>
@@ -2319,21 +2319,21 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get avatarDescriptionNonPremium =>
-      'JPEG, PNG, WebP. Daugiausiai 10MB. Rekomenduojama: 512×512px. Animaciniams avatarams (GIF) reikia Plutonium.';
+      'JPEG, PNG, WebP. Daugiausiai 10MB. Rekomenduojama: 512×512px. Animaciniams avatarams (GIF) reikia Premium.';
 
   @override
   String get bannerPlutoniumUpsell =>
       'Tinkinkite savo profilį su statiniu arba animuotu banerio paveikslėliu, kad jis išsiskirtų.';
 
   @override
-  String get getPlutonium => 'Gauti Plutonium';
+  String get getPlutonium => 'Gauti Premium';
 
   @override
-  String get plutoniumNotAvailableTitle => 'Plutonium';
+  String get plutoniumNotAvailableTitle => 'Premium';
 
   @override
   String get plutoniumNotSoldHere =>
-      'Šioje programėlės versijoje Plutonium įsigyti negalima.';
+      'Šioje programėlės versijoje Premium įsigyti negalima.';
 
   @override
   String get profilePreviewLabel => 'Peržiūra';
@@ -2371,7 +2371,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get perGuildPremiumUpsellText =>
-      'Individualinių bendruomenių profilio, reklamjuostės, akcento spalvos ir biografijos tinkinimas reikalauja Plutonium. Bendruomenės slapyvardis ir įvardžiai yra nemokami visiems.';
+      'Individualinių bendruomenių profilio, reklamjuostės, akcento spalvos ir biografijos tinkinimas reikalauja Premium. Bendruomenės slapyvardis ir įvardžiai yra nemokami visiems.';
 
   @override
   String get avatarModeInherit => 'Naudoti visuotinį profilį';
@@ -2840,11 +2840,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get dangerZoneDeleteAppStoreBilling =>
-      'Jūsų Plutonium prenumeratą apmokestina Apple. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite App Store.';
+      'Jūsų Premium prenumeratą apmokestina Apple. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite App Store.';
 
   @override
   String get dangerZoneDeleteGooglePlayBilling =>
-      'Jūsų Plutonium prenumeratą apmokestina Google Play. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite Google Play.';
+      'Jūsų Premium prenumeratą apmokestina Google Play. Ištrynus paskyrą, ji neatšaukiama, todėl pirmiausia ją atšaukite Google Play.';
 
   @override
   String get dangerZoneDisableConfirmDescription =>
@@ -4640,29 +4640,29 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get matureContentAppLockedBody =>
-      '18+ turinys iPhone ir iPad įrenginiuose išjungtas. Norėdami čia peržiūrėti 18+ pažymėtas bendruomenes ir kanalus, atidarykite Fluxer žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
+      '18+ turinys iPhone ir iPad įrenginiuose išjungtas. Norėdami čia peržiūrėti 18+ pažymėtas bendruomenes ir kanalus, atidarykite Larixy žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
 
   @override
   String get matureMessageHiddenPreview => 'Žinutė 18+ kanale';
 
   @override
-  String get ageRangeUnderMinimumTitle => 'Fluxer šiai paskyrai nepasiekiamas';
+  String get ageRangeUnderMinimumTitle => 'Larixy šiai paskyrai nepasiekiamas';
 
   @override
   String get ageRangeUnderMinimumBody =>
-      'Jūsų Apple Account bendrinamas amžiaus intervalas yra mažesnis nei 13 metų. Fluxer skirtas tik 13 metų ir vyresniems asmenims.';
+      'Jūsų Apple Account bendrinamas amžiaus intervalas yra mažesnis nei 13 metų. Larixy skirtas tik 13 metų ir vyresniems asmenims.';
 
   @override
   String get ageRangeUnderMinimumBodyGoogle =>
-      'The age range shared by your Google Account is under 13. Fluxer is only for people aged 13 and over.';
+      'The age range shared by your Google Account is under 13. Larixy is only for people aged 13 and over.';
 
   @override
   String get ageRangeUnlockUnderAdult =>
-      'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Fluxer.';
+      'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Larixy.';
 
   @override
   String get ageRangeUnlockUnderAdultGoogle =>
-      'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Fluxer.';
+      'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Larixy.';
 
   @override
   String get matureMediaBlurSkipTitle =>
@@ -4670,11 +4670,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get matureMediaBlurSkipBody =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipBodyGoogle =>
-      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
+      'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.';
 
   @override
   String get matureMediaBlurSkipHelpLink => 'Learn more about 18+ content';
@@ -4684,15 +4684,15 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get matureMediaBlurSkipFailed =>
-      'Fluxer couldn\'t use your age range. Please try again later.';
+      'Larixy couldn\'t use your age range. Please try again later.';
 
   @override
   String get matureMediaBlurSkipSourceNotVerified =>
-      'Google hasn\'t verified the age on your Google Account, so Fluxer can\'t use it to skip the blur. You can still tap each image or video to show it.';
+      'Google hasn\'t verified the age on your Google Account, so Larixy can\'t use it to skip the blur. You can still tap each image or video to show it.';
 
   @override
   String get matureMediaBlurSkipInstallFromPlayHint =>
-      'Sharing the age range on your Google Account needs the copy of Fluxer from Google Play.';
+      'Sharing the age range on your Google Account needs the copy of Larixy from Google Play.';
 
   @override
   String get matureMediaBlurSkipFinishInPlayHint =>
@@ -4703,7 +4703,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get ageRangeUnlockDateOfBirthRequired =>
-      'Your account needs a date of birth before Fluxer can use your age range.';
+      'Your account needs a date of birth before Larixy can use your age range.';
 
   @override
   String get matureContentProceedButton => 'Tęsti';
@@ -4740,7 +4740,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get sensitiveContentAppLockedHint =>
-      'Norėdami čia pasirinkti „Rodyti“, atidarykite Fluxer žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
+      'Norėdami čia pasirinkti „Rodyti“, atidarykite Larixy žiniatinklyje arba kompiuteryje, nustatymuose eikite į „Privatumas“ ir įjunkite „Leisti 18+ turinį iPhone ir iPad įrenginiuose“.';
 
   @override
   String chatUploadingAttachmentsSummary(int count) {
@@ -4945,7 +4945,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get connectionRemoveFailed => 'Nepavyko pašalinti jungties';
 
   @override
-  String get connectionTokenSavedToast => 'Fluxer-verification įrašytas';
+  String get connectionTokenSavedToast => 'Larixy-verification įrašytas';
 
   @override
   String get connectionTokenSaveFailedToast => 'Nepavyko įrašyti failo';
@@ -10363,7 +10363,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userSettingsNavSecurityLogin => 'Sauga ir prisijungimas';
 
   @override
-  String get userSettingsNavFluxerPlutonium => 'Fluxer Plutonium';
+  String get userSettingsNavFluxerPlutonium => 'Larixy Premium';
 
   @override
   String get userSettingsNavGiftsAndCodes => 'Dovanos';
@@ -10373,14 +10373,14 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get giftSettingsClaimAccountDescription =>
-      'Susiekite savo paskyrą, kad galėtumėte išpirkti arba tvarkyti „Plutonium“ dovanų kodus.';
+      'Susiekite savo paskyrą, kad galėtumėte išpirkti arba tvarkyti „Premium“ dovanų kodus.';
 
   @override
   String get giftSettingsRedeemTitle => 'Išpirkti dovaną';
 
   @override
   String get giftSettingsRedeemDescription =>
-      'Įveskite dovanos kodą, kad aktyvuotumėte „Plutonium“ savo paskyroje.';
+      'Įveskite dovanos kodą, kad aktyvuotumėte „Premium“ savo paskyroje.';
 
   @override
   String get giftSettingsRedeemPlaceholder => 'Įveskite dovanos kodą…';
@@ -10390,24 +10390,24 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get giftSettingsRedeemSuccess =>
-      'Dovaną pavyko panaudoti. Mėgaukitės „Plutonium“.';
+      'Dovaną pavyko panaudoti. Mėgaukitės „Premium“.';
 
   @override
   String get giftSettingsPurchasedTitle => 'Įsigytos dovanos';
 
   @override
   String get giftSettingsPurchasedDescription =>
-      'Tvarkykite įsigytus „Plutonium“ dovanų kodus. Pasidalinkite dovanos URL su ypatingu žmogumi arba išpirkite jį sau!';
+      'Tvarkykite įsigytus „Premium“ dovanų kodus. Pasidalinkite dovanos URL su ypatingu žmogumi arba išpirkite jį sau!';
 
   @override
   String get giftSettingsEmptyTitle => 'Dar nėra dovanų';
 
   @override
   String get giftSettingsEmptyDescription =>
-      'Pirkite „Plutonium“ dovaną iš „Plutonium“ skirtuko, kad pasidalintumėte su draugais.';
+      'Pirkite „Premium“ dovaną iš „Premium“ skirtuko, kad pasidalintumėte su draugais.';
 
   @override
-  String get giftSettingsGoToPlutonium => 'Eiti į Plutonium';
+  String get giftSettingsGoToPlutonium => 'Eiti į Premium';
 
   @override
   String get giftSettingsLoadFailedTitle =>
@@ -10972,10 +10972,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get premiumScrollPrompt =>
-      'Slinkite žemyn, kad pamatytumėte visas „Plutonium“ teikiamas privilegijas';
+      'Slinkite žemyn, kad pamatytumėte visas „Premium“ teikiamas privilegijas';
 
   @override
-  String get premiumFreeVsPlutonium => 'Nemokama ir Plutonium';
+  String get premiumFreeVsPlutonium => 'Nemokama ir Premium';
 
   @override
   String get premiumFreeColumn => 'Nemokama';
@@ -11087,7 +11087,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get premiumGiftGraceEnded =>
-      'Jūsų dovanos laikas baigėsi. Prenumeruokite, kad išsaugotumėte Plutonium.';
+      'Jūsų dovanos laikas baigėsi. Prenumeruokite, kad išsaugotumėte Premium.';
 
   @override
   String get premiumGiftTimeAddedAfterSubscription =>
@@ -11131,7 +11131,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get premiumCompletePaymentBody =>
-      'Dabar būsite nukreipti į „Stripe“, kad užbaigtumėte mokėjimą. Grįžkite į „Fluxer“, kai baigsite.';
+      'Dabar būsite nukreipti į „Stripe“, kad užbaigtumėte mokėjimą. Grįžkite į „Larixy“, kai baigsite.';
 
   @override
   String get premiumChoosePaymentMethodTitle => 'Pasirinkite mokėjimo būdą';
@@ -11173,7 +11173,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get premiumExistingSubscriptionBody =>
-      'Jūsų paskyrai radome galiojančią „Fluxer Plutonium“ prenumeratą. Tvarkykite ją saugiame atsiskaitymo portale, kad atnaujintumėte mokėjimo duomenis arba patikrintumėte atnaujinimo būseną. Jei ką tik sumokėjote, palaukite minutę ir iš naujo atidarykite šį puslapį.';
+      'Jūsų paskyrai radome galiojančią „Larixy Premium“ prenumeratą. Tvarkykite ją saugiame atsiskaitymo portale, kad atnaujintumėte mokėjimo duomenis arba patikrintumėte atnaujinimo būseną. Jei ką tik sumokėjote, palaukite minutę ir iš naujo atidarykite šį puslapį.';
 
   @override
   String get premiumPurchasesDisabledTitle => 'Pirkimai negalimi';
@@ -11189,11 +11189,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get premiumClaimAccountToPurchase =>
-      'Prisijunkite prie savo paskyros, kad įsigytumėte Fluxer Plutonium.';
+      'Prisijunkite prie savo paskyros, kad įsigytumėte Larixy Premium.';
 
   @override
   String get premiumVerifyEmailToPurchase =>
-      'Norėdami įsigyti „Fluxer Plutonium“, turite patvirtinti savo el. paštą.';
+      'Norėdami įsigyti „Larixy Premium“, turite patvirtinti savo el. paštą.';
 
   @override
   String get premiumPerkCommunities => 'Bendruomenės';
@@ -11348,11 +11348,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get storePlutoniumRestorePurchases => 'Atkurti pirkinius';
 
   @override
-  String get storePlutoniumRestoreDone => 'Jūsų Plutonium prenumerata atkurta.';
+  String get storePlutoniumRestoreDone => 'Jūsų Premium prenumerata atkurta.';
 
   @override
   String get storePlutoniumRestoreNothing =>
-      'Šiai Apple Account nėra Plutonium prenumeratos, kurią būtų galima atkurti.';
+      'Šiai Apple Account nėra Premium prenumeratos, kurią būtų galima atkurti.';
 
   @override
   String get storePlutoniumRestoreFailed =>
@@ -11360,30 +11360,30 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get storePlutoniumAlreadySubscribed =>
-      'Jau turite Fluxer Plutonium prenumeratą.';
+      'Jau turite Larixy Premium prenumeratą.';
 
   @override
   String get storePlutoniumOwnedByOtherAccount =>
-      'Šiame įrenginyje naudojama Apple Account jau moka už Plutonium kitai Fluxer paskyrai.';
+      'Šiame įrenginyje naudojama Apple Account jau moka už Premium kitai Larixy paskyrai.';
 
   @override
-  String get storePlutoniumClaimFailedTitle => 'Plutonium nepridėtas';
+  String get storePlutoniumClaimFailedTitle => 'Premium nepridėtas';
 
   @override
   String get storePlutoniumClaimFailedBody =>
-      'App Store patvirtino jūsų pirkinį, bet Plutonium nepavyko pridėti prie šios paskyros. Bakstelėkite „Atkurti pirkinius“, kad bandytumėte dar kartą, arba susisiekite su pagalbos tarnyba, jei vis tiek neveikia.';
+      'App Store patvirtino jūsų pirkinį, bet Premium nepavyko pridėti prie šios paskyros. Bakstelėkite „Atkurti pirkinius“, kad bandytumėte dar kartą, arba susisiekite su pagalbos tarnyba, jei vis tiek neveikia.';
 
   @override
   String get storePlutoniumWaiting =>
-      'Pirkinys gautas. Plutonium čia atsiras, kai tik bus aktyvuotas.';
+      'Pirkinys gautas. Premium čia atsiras, kai tik bus aktyvuotas.';
 
   @override
   String get storePlutoniumApprovalPending =>
-      'Jūsų pirkinys laukia patvirtinimo. Plutonium bus pridėtas prie jūsų paskyros, kai pirkinys bus patvirtintas.';
+      'Jūsų pirkinys laukia patvirtinimo. Premium bus pridėtas prie jūsų paskyros, kai pirkinys bus patvirtintas.';
 
   @override
   String get storePlutoniumLoadFailed =>
-      'Nepavyko įkelti Plutonium planų. Patikrinkite ryšį ir bandykite dar kartą.';
+      'Nepavyko įkelti Premium planų. Patikrinkite ryšį ir bandykite dar kartą.';
 
   @override
   String get storePlutoniumRetry => 'Bandyti dar kartą';
@@ -11463,10 +11463,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get premiumPageAboutCompany =>
-      'Fluxer is made by Fluxer Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Fluxer is paid for by the people who use it and choose to support it.';
+      'Larixy is made by Larixy Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Larixy is paid for by the people who use it and choose to support it.';
 
   @override
-  String get premiumPageAboutFounderRole => 'Creator of Fluxer';
+  String get premiumPageAboutFounderRole => 'Creator of Larixy';
 
   @override
   String premiumPageAboutLink(String productName, String premiumProductName) {
@@ -11814,7 +11814,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String audioAndVideoExternalProcessorWarning(String processor) {
-    return 'Looks like you\'re using $processor. Stacking Fluxer\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
+    return 'Looks like you\'re using $processor. Stacking Larixy\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.';
   }
 
   @override
@@ -12311,10 +12311,10 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get notificationsPushDeliveryBackgroundAllowAccessibility =>
-      'Background delivery restricted. Allow Fluxer to run in the background so notifications arrive on time';
+      'Background delivery restricted. Allow Larixy to run in the background so notifications arrive on time';
 
   @override
-  String get notificationsPushDeliveryRelayLabel => 'Fluxer Push perdavimas';
+  String get notificationsPushDeliveryRelayLabel => 'Larixy Push perdavimas';
 
   @override
   String get notificationsPushDeliveryRelayInUse => 'Naudojamas';
@@ -12331,12 +12331,12 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String notificationsPushRelaySectionDescription(String pushProvider) {
-    return '$pushProvider pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Fluxer perdavimą.';
+    return '$pushProvider pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Larixy perdavimą.';
   }
 
   @override
   String get notificationsPushRelayConsentLabel =>
-      'Naudoti Fluxer pranešimų perdavimą';
+      'Naudoti Larixy pranešimų perdavimą';
 
   @override
   String get notificationsPushRelayConsentDescription =>
@@ -12347,7 +12347,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String pushRelayConsentDescription(String pushProvider) {
-    return '$pushProvider pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Fluxer perdavimą.';
+    return '$pushProvider pristato tiesioginius pranešimus tik per savo paslaugą, todėl šio įrenginio pranešimai keliauja per Larixy perdavimą.';
   }
 
   @override
@@ -12462,7 +12462,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get appIconAndroidChangeDescription =>
-      'Fluxer bus paleista iš naujo, kad būtų pritaikyta nauja pagrindinio ekrano piktograma.';
+      'Larixy bus paleista iš naujo, kad būtų pritaikyta nauja pagrindinio ekrano piktograma.';
 
   @override
   String get appIconAndroidChangeConfirm => 'Keisti piktogramą';
@@ -12506,7 +12506,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingSectionDescription =>
-      'Padėkite Fluxer taisyti šios programėlės klaidas bendrindami gedimų ir našumo duomenis. Pagal numatytuosius nustatymus tai išjungta.';
+      'Padėkite Larixy taisyti šios programėlės klaidas bendrindami gedimų ir našumo duomenis. Pagal numatytuosius nustatymus tai išjungta.';
 
   @override
   String get advancedPerformanceReportingLabel =>
@@ -12514,18 +12514,18 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get advancedCrashReportingDescription =>
-      'Ataskaitos siunčiamos į Fluxer klaidų sekimo sistemą, net jei esate prisijungę prie kito egzemplioriaus. Jos susietos su atsitiktiniu šio įdiegimo ID, ir jose nėra jūsų paskyros ID, egzempliorių pavadinimų ar žinučių turinio.';
+      'Ataskaitos siunčiamos į Larixy klaidų sekimo sistemą, net jei esate prisijungę prie kito egzemplioriaus. Jos susietos su atsitiktiniu šio įdiegimo ID, ir jose nėra jūsų paskyros ID, egzempliorių pavadinimų ar žinučių turinio.';
 
   @override
   String get observabilityReportingConsentTitle => 'Padėkite taisyti gedimus';
 
   @override
   String get observabilityReportingConsentSubtitle =>
-      'Fluxer netikėtai užsidarė. Išsiuntę gedimo ataskaitą padėsite mums greičiau rasti ir ištaisyti problemą.';
+      'Larixy netikėtai užsidarė. Išsiuntę gedimo ataskaitą padėsite mums greičiau rasti ir ištaisyti problemą.';
 
   @override
   String get observabilityReportingConsentBody =>
-      'Ataskaitose yra gedimų žurnalai, klaidos, našumo duomenys, tinklo užklausų trukmės ir ekranai bei bakstelėjimai, po kurių kilo problema. Jie susiejami su atsitiktiniu šio įdiegimo ID. Ataskaitose niekada nebūna žinučių turinio, ir jos siunčiamos tik į paties Fluxer klaidų sekimo sistemą. Tai galite bet kada išjungti.';
+      'Ataskaitose yra gedimų žurnalai, klaidos, našumo duomenys, tinklo užklausų trukmės ir ekranai bei bakstelėjimai, po kurių kilo problema. Jie susiejami su atsitiktiniu šio įdiegimo ID. Ataskaitose niekada nebūna žinučių turinio, ir jos siunčiamos tik į paties Larixy klaidų sekimo sistemą. Tai galite bet kada išjungti.';
 
   @override
   String observabilityReportingConsentEnableLater(String reportingToggle) {
@@ -13105,7 +13105,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get userSettingsNavFluxerAppPrivacyPolicy =>
-      'Fluxer programėlės privatumo politika';
+      'Larixy programėlės privatumo politika';
 
   @override
   String get userSettingsTitle => 'Nustatymai';
@@ -13129,7 +13129,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get userSettingsNavWhatsNew => 'Kas naujo';
 
   @override
-  String get userSettingsJoinFluxerLabs => 'Prisijunkite prie „Fluxer Labs“';
+  String get userSettingsJoinFluxerLabs => 'Prisijunkite prie „Larixy Labs“';
 
   @override
   String get userSettingsGiveFeedback => 'Pateikti atsiliepimą';
@@ -13378,14 +13378,14 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get instanceUrlPlaceholder =>
-      'Įveskite instance URL (pvz., fluxer.com)';
+      'Įveskite instance URL (pvz., larixy.xyz)';
 
   @override
   String get instanceUrlHelper =>
-      'Naudokite fluxer.com oficialiam egzemplioriui arba tikslų savarankiškai priglobto egzemplioriaus URL.';
+      'Naudokite larixy.xyz oficialiam egzemplioriui arba tikslų savarankiškai priglobto egzemplioriaus URL.';
 
   @override
-  String get resetToDefaultInstance => 'Atstatyti į Fluxer';
+  String get resetToDefaultInstance => 'Atstatyti į Larixy';
 
   @override
   String get instanceConnect => 'Prisijungti';
@@ -13407,17 +13407,17 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String instanceOutdatedForClient(String domain) {
-    return 'Šis egzempliorius per senas šiai programėlei. Paprašykite $domain administratoriaus atnaujinti Fluxer.';
+    return 'Šis egzempliorius per senas šiai programėlei. Paprašykite $domain administratoriaus atnaujinti Larixy.';
   }
 
   @override
   String instanceRequiresNewerClient(String domain) {
-    return '$domain naudoja naujesnę Fluxer versiją nei ši programėlė. Atnaujinkite programėlę ir bandykite dar kartą.';
+    return '$domain naudoja naujesnę Larixy versiją nei ši programėlė. Atnaujinkite programėlę ir bandykite dar kartą.';
   }
 
   @override
   String instanceInsecureConnection(String domain) {
-    return '$domain nenaudoja saugaus ryšio (https). Fluxer per http jungiasi tik prie instancijų jūsų vietiniame tinkle.';
+    return '$domain nenaudoja saugaus ryšio (https). Larixy per http jungiasi tik prie instancijų jūsų vietiniame tinkle.';
   }
 
   @override
@@ -17213,20 +17213,20 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get assistantNeedsLogin =>
-      'Pirmiausia atidarykite Fluxer ir prisijunkite.';
+      'Pirmiausia atidarykite Larixy ir prisijunkite.';
 
   @override
   String get assistantNotInVoice => 'Jūs nedalyvaujate skambutyje.';
 
   @override
-  String get assistantNotFound => 'Fluxer to nerado.';
+  String get assistantNotFound => 'Larixy to nerado.';
 
   @override
   String get assistantDmsDisabled =>
       'Tiesioginės žinutės šiame egzemplioriuje išjungtos.';
 
   @override
-  String get assistantFailed => 'Fluxer negalėjo to atlikti.';
+  String get assistantFailed => 'Larixy negalėjo to atlikti.';
 
   @override
   String get assistantOkMuted => 'Mikrofonas nutildytas.';
@@ -17249,7 +17249,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   }
 
   @override
-  String get assistantOkOpened => 'Atidaromas Fluxer.';
+  String get assistantOkOpened => 'Atidaromas Larixy.';
 
   @override
   String get assistantOkMessageSent => 'Žinutė išsiųsta.';
@@ -18641,7 +18641,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get appLockSettingDescription =>
-      'Fluxer asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
+      'Larixy asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.';
 
   @override
   String get appLockTimeoutLabel => 'Lock after';
@@ -18672,7 +18672,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get appLockTurnOffConfirmBody =>
-      'Fluxer will open without asking for your PIN.';
+      'Larixy will open without asking for your PIN.';
 
   @override
   String get appLockEnterCurrentPinTitle => 'Enter your PIN';
@@ -18701,7 +18701,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
       'Too many attempts. Wait before trying again.';
 
   @override
-  String get appLockUnlockTitle => 'Unlock Fluxer';
+  String get appLockUnlockTitle => 'Unlock Larixy';
 
   @override
   String appLockUnlockSubtitlePin(int digits) {
@@ -18727,7 +18727,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
       'Every account on this device will be signed out and app lock will be turned off.';
 
   @override
-  String get appLockBiometricReason => 'Unlock Fluxer';
+  String get appLockBiometricReason => 'Unlock Larixy';
 
   @override
   String get appLockPinFieldLabel => 'PIN';
@@ -18772,7 +18772,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
   String get appLockChangePinButton => 'Change PIN';
 
   @override
-  String get appLockRowDescription => 'Require a PIN to open Fluxer';
+  String get appLockRowDescription => 'Require a PIN to open Larixy';
 
   @override
   String appLockRowDescriptionEnabled(String duration) {
@@ -18781,11 +18781,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get appLockRowDescriptionEnabledImmediately =>
-      'On. Locks as soon as you leave Fluxer.';
+      'On. Locks as soon as you leave Larixy.';
 
   @override
   String appLockRowDescriptionWithBiometric(String method) {
-    return 'Require a PIN or $method to open Fluxer';
+    return 'Require a PIN or $method to open Larixy';
   }
 
   @override
@@ -19489,14 +19489,14 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get operatorPassWallReleaseListDescription =>
-      'Each yearly list goes into the notes of a Fluxer release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
+      'Each yearly list goes into the notes of a Larixy release and a file in its source code. Earlier versions and copies others made can\'t be recalled.';
 
   @override
-  String get operatorPassLabsTitle => 'Fluxer Labs';
+  String get operatorPassLabsTitle => 'Larixy Labs';
 
   @override
   String get operatorPassLabsDescription =>
-      'Your pass opens #operators in Fluxer Labs, where you can talk about self-hosting, bots and the API.';
+      'Your pass opens #operators in Larixy Labs, where you can talk about self-hosting, bots and the API.';
 
   @override
   String get operatorPassShowOperatorsLabel => 'Show #operators';
@@ -20773,7 +20773,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get stageJoinClientUnsupported =>
-      'This stage can\'t be joined from this connection yet. Restart Fluxer and try again.';
+      'This stage can\'t be joined from this connection yet. Restart Larixy and try again.';
 
   @override
   String get channelTypeStage => 'Stage';
@@ -23592,11 +23592,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get favoriteItemsCopiesMissingFolder =>
-      'Fluxer can\'t find the folder. Reconnect the drive or choose another folder.';
+      'Larixy can\'t find the folder. Reconnect the drive or choose another folder.';
 
   @override
   String get favoriteItemsCopiesNoPermission =>
-      'Fluxer isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
+      'Larixy isn\'t allowed to write to this folder. Choose another folder or change its permissions.';
 
   @override
   String get favoriteItemsCopiesOtherAccount =>
@@ -23633,7 +23633,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeepCopiesTextPhone =>
-      'Fluxer saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'Larixy saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
   String get favoriteItemsCopiesTurnedOffPhone =>
@@ -23649,7 +23649,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get favoriteItemsCopiesSaveFailedPhone =>
-      'Fluxer couldn\'t save copies on this phone. Try again.';
+      'Larixy couldn\'t save copies on this phone. Try again.';
 
   @override
   String favoriteItemsRestoreMismatchPhone(String name) {
@@ -23677,7 +23677,7 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get favoriteItemsKeepCopiesText =>
-      'Fluxer saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
+      'Larixy saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.';
 
   @override
   String get favoriteItemsCopiesTurnedOff =>
@@ -23930,11 +23930,11 @@ class FluxerLocalizationsLt extends FluxerLocalizations {
 
   @override
   String get favoriteItemsImportUnreadable =>
-      'That file can\'t be read. Choose a Fluxer favorites archive (.zip) or a list of links (.txt).';
+      'That file can\'t be read. Choose a Larixy favorites archive (.zip) or a list of links (.txt).';
 
   @override
   String get favoriteItemsImportNewer =>
-      'This archive was made by a newer version of Fluxer. Update the app and try again.';
+      'This archive was made by a newer version of Larixy. Update the app and try again.';
 
   @override
   String get favoriteItemsExportCancelled => 'Export cancelled';

@@ -32,7 +32,7 @@ class AppBuildConfig {
   // ignore: do_not_use_environment -- compile-time build flavor config
   static const String _observabilityReportingValue = String.fromEnvironment(
     'OBSERVABILITY_REPORTING',
-    defaultValue: 'true',
+    defaultValue: 'false',
   );
   // ignore: do_not_use_environment -- compile-time build flavor config
   static const String _distributionValue = String.fromEnvironment(
@@ -160,7 +160,7 @@ class AppBuildConfig {
   static bool parseObservabilityReportingEnabled(String raw) {
     final String normalized = raw.trim().toLowerCase();
     if (normalized.isEmpty) {
-      return true;
+      return false;
     }
     return normalized != 'false' && normalized != '0';
   }

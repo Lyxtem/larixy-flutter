@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:fluxer_app/core/api/api_exception.dart';
 import 'package:fluxer_app/core/api/fluxer_client_provider.dart';
+import 'package:fluxer_app/core/build/larixy_feature_flags.dart';
 import 'package:fluxer_app/core/gateway/providers/event_providers.dart';
 import 'package:fluxer_app/core/permissions/channel_permission_cache_provider.dart';
 import 'package:fluxer_app/core/providers/app/account_user_id.dart';
@@ -406,6 +407,9 @@ int stageMaxVideoUsers(Ref ref, String guildId) => ref.watch(
 
 @riverpod
 bool stageGuildEnabled(Ref ref, String guildId) {
+  if (!LarixyFeatureFlags.stageChannels) {
+    return false;
+  }
   if (!ref.watch(stageChannelsSupportedProvider)) {
     return false;
   }

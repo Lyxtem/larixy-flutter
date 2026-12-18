@@ -1469,7 +1469,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "Desbloqueie {emojiCount} de {communityCount} com Plutonium.",
+    "emojiPlutoniumUpsellText": "Desbloqueie {emojiCount} de {communityCount} com Premium.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1483,7 +1483,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Não mostrar novamente",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 emoji personalizado} other{{count} emojis personalizados}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1601,11 +1601,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Avatares animados exigem Plutonium",
+    "animatedAvatarsRequirePlutonium": "Avatares animados exigem Premium",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Banners animados exigem Plutonium",
+    "animatedBannersRequirePlutonium": "Banners animados exigem Premium",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1695,7 +1695,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Sua tag personalizada de 4 dígitos só estará disponível enquanto sua assinatura Plutonium estiver ativa. Quando sua assinatura expirar em {date}, sua tag voltará a ser um número atribuído aleatoriamente após um período de carência de 3 dias.",
+    "customTagTemporaryBodyWithDate": "Sua tag personalizada de 4 dígitos só estará disponível enquanto sua assinatura Premium estiver ativa. Quando sua assinatura expirar em {date}, sua tag voltará a ser um número atribuído aleatoriamente após um período de carência de 3 dias.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1704,7 +1704,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Sua tag personalizada de 4 dígitos só estará disponível enquanto sua assinatura Plutonium estiver ativa. Quando sua assinatura expirar, sua tag voltará a ser um número atribuído aleatoriamente após um período de carência de 3 dias.",
+    "customTagTemporaryBody": "Sua tag personalizada de 4 dígitos só estará disponível enquanto sua assinatura Premium estiver ativa. Quando sua assinatura expirar, sua tag voltará a ser um número atribuído aleatoriamente após um período de carência de 3 dias.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1712,11 +1712,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Se você salvar esta Nome de usuário, sua tag personalizada de 4 dígitos voltará a ser um número aleatório quando sua assinatura Plutonium terminar. Se sua assinatura não for renovada, você terá um período de carência de 3 dias antes que a tag mude.",
+    "premiumWarningPendingDiscriminator": "Se você salvar esta Nome de usuário, sua tag personalizada de 4 dígitos voltará a ser um número aleatório quando sua assinatura Premium terminar. Se sua assinatura não for renovada, você terá um período de carência de 3 dias antes que a tag mude.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Sua tag personalizada de 4 dígitos (#{discriminator}) está ativa enquanto sua assinatura Plutonium estiver ativa. Se sua assinatura terminar ou não for renovada após um período de carência de 3 dias, sua tag voltará a ser um número aleatório.",
+    "premiumWarningActiveDiscriminator": "Sua tag personalizada de 4 dígitos (#{discriminator}) está ativa enquanto sua assinatura Premium estiver ativa. Se sua assinatura terminar ou não for renovada após um período de carência de 3 dias, sua tag voltará a ser um número aleatório.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1727,7 +1727,7 @@
     },
     "premiumUpsellCustomizeTag": "Personalize sua tag de 4 dígitos ou mantenha-a ao alterar seu nome de usuário",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Nome de usuário atualizado",
     "@fluxerTagUpdated": {
@@ -1761,9 +1761,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Personalize sua tag de 4 dígitos (#{discriminator}) como quiser com Plutonium",
+    "customizeTagWithPlutoniumTooltip": "Personalize sua tag de 4 dígitos (#{discriminator}) como quiser com Premium",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1774,7 +1774,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Sua tag personalizada (#{discriminator}) está vinculada à sua assinatura Plutonium e voltará a ser uma tag aleatória se expirar.",
+    "customTagSubscriptionWarning": "Sua tag personalizada (#{discriminator}) está vinculada à sua assinatura Premium e voltará a ser uma tag aleatória se expirar.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1843,38 +1843,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Privacidade do Selo Plutonium",
+    "plutoniumBadgePrivacyTitle": "Privacidade do Selo Premium",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Controle como seu selo Plutonium é exibido para outras pessoas",
+    "plutoniumBadgePrivacyDescription": "Controle como seu selo Premium é exibido para outras pessoas",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Ocultar selo Plutonium completamente",
+    "hidePlutoniumBadgeLabel": "Ocultar selo Premium completamente",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Oculte completamente seu selo Plutonium de outros usuários",
+    "hidePlutoniumBadgeDescription": "Oculte completamente seu selo Premium de outros usuários",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Ocultar data de compra do Plutonium",
+    "hidePlutoniumPurchaseDate": "Ocultar data de compra do Premium",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Ocultar data de compra do Plutonium ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Ocultar data de compra do Premium ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Remova a data em que você comprou o Plutonium pela primeira vez do seu selo",
+    "hidePurchaseDateDescription": "Remova a data em que você comprou o Premium pela primeira vez do seu selo",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "Exibir Visionary como assinatura",
     "@maskVisionaryAsSubscription": {
@@ -1901,21 +1901,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Máx. 10MB. Recomendado: 512×512px. Avatares animados (GIF) exigem Plutonium.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Máx. 10MB. Recomendado: 512×512px. Avatares animados (GIF) exigem Premium.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Personalize seu perfil com uma imagem de banner estática ou animada para destacá-lo.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Obter Plutonium",
+    "getPlutonium": "Obter Premium",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Prévia",
     "@profilePreviewLabel": {
@@ -1962,7 +1962,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Personalizar seu avatar, banner, cor de destaque e biografia para comunidades individuais requer Plutonium. Apelido e pronomes da comunidade são gratuitos para todos.",
+    "perGuildPremiumUpsellText": "Personalizar seu avatar, banner, cor de destaque e biografia para comunidades individuais requer Premium. Apelido e pronomes da comunidade são gratuitos para todos.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2728,7 +2728,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "Assinante {premiumProductFullName} desde {date}",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Larixy Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3561,7 +3561,7 @@
     },
     "systemDmComposerBarrier": "Comunicados do sistema da equipe {productName}. Não é possível responder aqui.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Larixy product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4285,7 +4285,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "Recolher DMs em Pasta",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Larixy button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Quando ativado, DMs não lidas na barra lateral da comunidade são recolhidas em uma pasta no botão {productName}. Clique no botão {productName} enquanto estiver na página de DMs para expandir ou recolher a pasta.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5173,7 +5173,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} caracteres restantes. Obtenha o {productName} para escrever até {premiumMaxLength} caracteres.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5196,7 +5196,7 @@
     },
     "chatSendFailureDmRestricted": "Sua mensagem não pôde ser entregue. Isso geralmente ocorre porque você não compartilha uma comunidade com o destinatário ou o destinatário só aceita mensagens diretas de amigos. Você também pode precisar ajustar suas próprias configurações de privacidade de mensagens diretas em {settingsPath}.",
     "@chatSendFailureDmRestricted": {
-        "description": "Fluxerbot system message when a DM cannot be delivered due to privacy restrictions.",
+        "description": "Larixybot system message when a DM cannot be delivered due to privacy restrictions.",
         "placeholders": {
             "settingsPath": {
                 "type": "String"
@@ -5205,31 +5205,31 @@
     },
     "chatSendFailureUnclaimedDm": "Sua mensagem não pôde ser entregue. Você precisa reivindicar sua conta para enviar mensagens diretas.",
     "@chatSendFailureUnclaimedDm": {
-        "description": "Fluxerbot system message when an unclaimed account tries to send a DM."
+        "description": "Larixybot system message when an unclaimed account tries to send a DM."
     },
     "chatSendFailureUnclaimedGeneral": "Sua mensagem não pôde ser entregue. Você precisa reivindicar sua conta para enviar mensagens.",
     "@chatSendFailureUnclaimedGeneral": {
-        "description": "Fluxerbot system message when an unclaimed account tries to send a message."
+        "description": "Larixybot system message when an unclaimed account tries to send a message."
     },
     "chatSendFailureContentBlocked": "Sua mensagem não pôde ser entregue porque foi sinalizada pelos nossos sistemas de segurança. Se você acredita que isso é um engano, entre em contato com o suporte.",
     "@chatSendFailureContentBlocked": {
-        "description": "Fluxerbot system message when message content is blocked by safety systems."
+        "description": "Larixybot system message when message content is blocked by safety systems."
     },
     "chatSendFailureContentBlockedSelfHosted": "Sua mensagem não pôde ser entregue porque foi sinalizada pelos nossos sistemas de segurança. Se você acredita que isso é um engano, entre em contato com os administradores desta instância.",
     "@chatSendFailureContentBlockedSelfHosted": {
-        "description": "Fluxerbot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox."
+        "description": "Larixybot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox."
     },
     "chatSendFailureNsfwEmojiSticker": "Sua mensagem não pôde ser entregue porque contém emojis ou stickers adultos que não são permitidos neste contexto.",
     "@chatSendFailureNsfwEmojiSticker": {
-        "description": "Fluxerbot system message when mature emoji or stickers are blocked."
+        "description": "Larixybot system message when mature emoji or stickers are blocked."
     },
     "chatClientSystemOnlyYouCanSee": "Somente você pode ver esta mensagem.",
     "@chatClientSystemOnlyYouCanSee": {
-        "description": "Footer on ephemeral Fluxerbot client system messages."
+        "description": "Footer on ephemeral Larixybot client system messages."
     },
     "chatClientSystemDismiss": "Dispensar",
     "@chatClientSystemDismiss": {
-        "description": "Action to remove an ephemeral Fluxerbot client system message locally."
+        "description": "Action to remove an ephemeral Larixybot client system message locally."
     },
     "privacyDashboardCommunicationSection": "Comunicação",
     "@privacyDashboardCommunicationSection": {
@@ -5484,7 +5484,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Larixy"
             }
         }
     },
@@ -5972,9 +5972,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Larixy Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Larixy Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Presentes",
     "@userSettingsNavGiftsAndCodes": {
@@ -6040,7 +6040,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "Política de privacidade do app Fluxer",
+    "userSettingsNavFluxerAppPrivacyPolicy": "Política de privacidade do app Larixy",
     "userSettingsNavDeveloperTools": "Ferramentas do desenvolvedor",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6227,25 +6227,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Digite a URL da instância (ex: fluxer.com)",
+    "instanceUrlPlaceholder": "Digite a URL da instância (ex: larixy.xyz)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Use fluxer.com para a instância oficial ou a URL exata de uma instância auto-hospedada.",
+    "instanceUrlHelper": "Use larixy.xyz para a instância oficial ou a URL exata de uma instância auto-hospedada.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Redefinir para Fluxer",
+    "resetToDefaultInstance": "Redefinir para Larixy",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Larixy instance."
     },
     "instanceConnect": "Conectar",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Larixy instance."
     },
     "instanceConnecting": "Conectando…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Larixy instance."
     },
     "instanceConnectFailed": "Falha ao conectar à instância",
     "@instanceConnectFailed": {
@@ -6270,7 +6270,7 @@
     },
     "changeInstance": "Alterar",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Larixy instance."
     },
     "instanceConnectionRequired": "Conecte-se à instância para fazer login",
     "@instanceConnectionRequired": {
@@ -11127,7 +11127,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Larixy"
             }
         }
     },
@@ -11137,7 +11137,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Larixy"
             }
         }
     },
@@ -11211,9 +11211,9 @@
     },
     "notificationsPushRelaySectionTitle": "Retransmissão de notificações push",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Larixy push relay."
     },
-    "notificationsPushRelaySectionDescription": "A {pushProvider} só entrega notificações push pelo próprio serviço, então as deste dispositivo passam pela retransmissão da Fluxer.",
+    "notificationsPushRelaySectionDescription": "A {pushProvider} só entrega notificações push pelo próprio serviço, então as deste dispositivo passam pela retransmissão da Larixy.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11222,9 +11222,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "Usar a retransmissão push da Fluxer",
+    "notificationsPushRelayConsentLabel": "Usar a retransmissão push da Larixy",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Larixy push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Se você desativar isso, o registro push deste dispositivo é removido e ele para de receber notificações push.",
     "@notificationsPushRelayConsentDescription": {
@@ -11232,9 +11232,9 @@
     },
     "pushRelayConsentTitle": "Retransmissão de notificações push",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Larixy push relay consent sheet."
     },
-    "pushRelayConsentDescription": "A {pushProvider} só entrega notificações push pelo próprio serviço, então as deste dispositivo passam pela retransmissão da Fluxer.",
+    "pushRelayConsentDescription": "A {pushProvider} só entrega notificações push pelo próprio serviço, então as deste dispositivo passam pela retransmissão da Larixy.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11655,7 +11655,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11668,7 +11668,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11681,7 +11681,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11694,7 +11694,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11707,7 +11707,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11754,7 +11754,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11804,11 +11804,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Não é possível resgatar este presente",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "Contas Visionary não podem resgatar presentes de Plutonium. Copie o link para compartilhá-lo com um amigo.",
+    "giftVisionaryCannotRedeemMessage": "Contas Visionary não podem resgatar presentes de Premium. Copie o link para compartilhá-lo com um amigo.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Copiar link do presente",
     "@giftCopyLink": {
@@ -12595,7 +12595,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Reduzir movimento",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Larixy."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Desativar animações e transições. Atualmente controlado pelas configurações do seu sistema.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13798,7 +13798,7 @@
     },
     "addGuildImportTemplateInvalid": "Os dados do modelo da comunidade são inválidos ou estão mal formatados.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Larixy rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "Não é possível ver os membros",
     "@memberListPermissionDeniedTitle": {
@@ -14186,17 +14186,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "Reivindique sua conta",
-    "giftSettingsClaimAccountDescription": "Resgate sua conta para usar ou gerenciar códigos de presente do Plutonium.",
+    "giftSettingsClaimAccountDescription": "Resgate sua conta para usar ou gerenciar códigos de presente do Premium.",
     "giftSettingsRedeemTitle": "Resgatar um presente",
-    "giftSettingsRedeemDescription": "Digite um código de presente para resgatar Plutonium para sua conta.",
+    "giftSettingsRedeemDescription": "Digite um código de presente para resgatar Premium para sua conta.",
     "giftSettingsRedeemPlaceholder": "Insira o código do presente…",
     "giftSettingsRedeemButton": "Resgatar",
-    "giftSettingsRedeemSuccess": "Presente resgatado com sucesso. Aproveite seu Plutonium.",
+    "giftSettingsRedeemSuccess": "Presente resgatado com sucesso. Aproveite seu Premium.",
     "giftSettingsPurchasedTitle": "Presentes comprados",
-    "giftSettingsPurchasedDescription": "Gerencie seus códigos de presente Plutonium comprados. Compartilhe o link do presente com alguém especial ou resgate-o para você!",
+    "giftSettingsPurchasedDescription": "Gerencie seus códigos de presente Premium comprados. Compartilhe o link do presente com alguém especial ou resgate-o para você!",
     "giftSettingsEmptyTitle": "Nenhum presente ainda",
-    "giftSettingsEmptyDescription": "Compre um presente Plutonium na aba Plutonium para compartilhar com amigos.",
-    "giftSettingsGoToPlutonium": "Ir para Plutonium",
+    "giftSettingsEmptyDescription": "Compre um presente Premium na aba Premium para compartilhar com amigos.",
+    "giftSettingsGoToPlutonium": "Ir para Premium",
     "giftSettingsLoadFailedTitle": "Não foi possível carregar o inventário de presentes",
     "giftSettingsLoadFailedDescription": "Tente novamente mais tarde.",
     "giftSettingsTryAgain": "Tentar novamente",
@@ -14233,8 +14233,8 @@
     "premiumMonthly": "Mensal",
     "premiumYearly": "Anual",
     "premiumBuyGift": "Comprar presente",
-    "premiumScrollPrompt": "Role para baixo para ver todos os benefícios incluídos no Plutonium",
-    "premiumFreeVsPlutonium": "Grátis vs. Plutonium",
+    "premiumScrollPrompt": "Role para baixo para ver todos os benefícios incluídos no Premium",
+    "premiumFreeVsPlutonium": "Grátis vs. Premium",
     "premiumFreeColumn": "Grátis",
     "premiumGiftBannerOne": "Você tem um novo código de presente esperando por você!",
     "premiumGiftBannerMany": "Você tem {count} novos códigos de presente esperando por você!",
@@ -14287,13 +14287,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Seu tempo de presente acabou. Assine para manter o Plutonium.",
+    "premiumGiftGraceEnded": "Seu tempo de presente acabou. Assine para manter o Premium.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Você será cobrado agora. Seu tempo de presente restante será adicionado após o período pago, para que nada seja perdido.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Recurso",
     "premiumDisclaimerRefund": "Você pode solicitar reembolsos pelo aplicativo em até 3 dias após o pagamento, uma vez a cada 30 dias. O reembolso de uma assinatura a cancela. Compradores da UE/EEE renunciam ao direito de desistência de 14 dias ao finalizar a compra para acessar o conteúdo imediatamente. Use o botão de reembolso no aplicativo em vez de contestar a cobrança. Contestações podem restringir sua conta permanentemente. A Stripe processa o pagamento com segurança. Nunca temos acesso ao número completo do seu cartão.",
@@ -14304,11 +14304,11 @@
     "premiumPlanUnavailable": "Este plano não está disponível. Entre em contato com o suporte.",
     "premiumPlanUnavailableSelfHosted": "Este plano não está disponível. Entre em contato com os administradores desta instância.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Os preços nesta versão do aplicativo são um pouco mais altos porque {percent} de cada pagamento vai para o custo de distribuí-lo.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14316,7 +14316,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Concluir pagamento",
-    "premiumCompletePaymentBody": "Você agora será redirecionado para o Stripe para concluir o pagamento. Volte para o Fluxer assim que terminar.",
+    "premiumCompletePaymentBody": "Você agora será redirecionado para o Stripe para concluir o pagamento. Volte para o Larixy assim que terminar.",
     "premiumChoosePaymentMethodTitle": "Escolha a forma de pagamento",
     "premiumPixPaymentPromptDescription": "Pague com Pix automático para autorizar cobranças recorrentes diretamente do seu banco brasileiro. Ou escolha usar cartão para inserir um cartão de crédito na próxima tela da Stripe.",
     "premiumUsePix": "Usar Pix",
@@ -14328,7 +14328,7 @@
     "premiumAlreadyVisionaryTitle": "Você já é assinante Visionary",
     "premiumAlreadyVisionaryBody": "O Visionary já inclui acesso permanente, então não é necessária uma assinatura recorrente. Você ainda pode comprar presentes para outras pessoas.",
     "premiumExistingSubscriptionTitle": "Assinatura já existe",
-    "premiumExistingSubscriptionBody": "Encontramos uma assinatura Fluxer Plutonium existente para esta conta. Gerencie-a no portal de cobrança seguro para atualizar os detalhes de pagamento ou verificar o status de renovação. Se você acabou de pagar, aguarde um minuto e reabra esta página.",
+    "premiumExistingSubscriptionBody": "Encontramos uma assinatura Larixy Premium existente para esta conta. Gerencie-a no portal de cobrança seguro para atualizar os detalhes de pagamento ou verificar o status de renovação. Se você acabou de pagar, aguarde um minuto e reabra esta página.",
     "premiumPurchasesDisabledTitle": "Compras indisponíveis",
     "premiumPurchasesDisabledBody": "As compras estão desativadas para esta conta. Entre em contato com {supportEmail} se isso parecer incorreto.",
     "@premiumPurchasesDisabledBody": {
@@ -14343,8 +14343,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Reivindique sua conta para comprar o Fluxer Plutonium.",
-    "premiumVerifyEmailToPurchase": "Você precisa verificar seu e-mail antes de comprar o Fluxer Plutonium.",
+    "premiumClaimAccountToPurchase": "Reivindique sua conta para comprar o Larixy Premium.",
+    "premiumVerifyEmailToPurchase": "Você precisa verificar seu e-mail antes de comprar o Larixy Premium.",
     "premiumPerkCommunities": "Comunidades",
     "premiumPerkMessageCharacterLimit": "Limite de caracteres da mensagem",
     "premiumPerkBookmarkedMessages": "Mensagens salvas",
@@ -14386,8 +14386,8 @@
     "storePlutoniumHighlightsMore": "E mais",
     "storePlutoniumRenewsThroughPlay": "Renova automaticamente pelo Google Play até você cancelar.",
     "storePlutoniumRenewsThroughAppStore": "Renova automaticamente pela App Store até você cancelar.",
-    "storePlutoniumAlreadySubscribed": "Você já tem uma assinatura do Fluxer Plutonium.",
-    "storePlutoniumWaiting": "Compra recebida. O Plutonium aparecerá aqui assim que for ativado.",
+    "storePlutoniumAlreadySubscribed": "Você já tem uma assinatura do Larixy Premium.",
+    "storePlutoniumWaiting": "Compra recebida. O Premium aparecerá aqui assim que for ativado.",
     "storePlutoniumVisionaryStatus": "Visionary já inclui acesso permanente, então uma assinatura recorrente não é necessária.",
     "userSettingsNavShortcuts": "Atalhos",
     "@userSettingsNavShortcuts": {
@@ -14647,9 +14647,9 @@
             }
         }
     },
-    "userSettingsJoinFluxerLabs": "Entrar no Fluxer Labs",
+    "userSettingsJoinFluxerLabs": "Entrar no Larixy Labs",
     "@userSettingsJoinFluxerLabs": {
-        "description": "User settings What's New action to join the Fluxer Labs community."
+        "description": "User settings What's New action to join the Larixy Labs community."
     },
     "userSettingsNavAppLicenses": "Licenças do app",
     "@userSettingsNavAppLicenses": {
@@ -15489,7 +15489,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Abra o Fluxer e faça login primeiro.",
+    "assistantNeedsLogin": "Abra o Larixy e faça login primeiro.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15497,7 +15497,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "O Fluxer não conseguiu encontrar isso.",
+    "assistantNotFound": "O Larixy não conseguiu encontrar isso.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15505,7 +15505,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "O Fluxer não conseguiu concluir isso.",
+    "assistantFailed": "O Larixy não conseguiu concluir isso.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15522,7 +15522,7 @@
             }
         }
     },
-    "assistantOkOpened": "Abrindo o Fluxer.",
+    "assistantOkOpened": "Abrindo o Larixy.",
     "applicationsTitle": "Aplicativos",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16374,7 +16374,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Desativado",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Larixy relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Alterar ícone",
     "@appIconAndroidChangeConfirm": {
@@ -17838,7 +17838,7 @@
     },
     "storePlutoniumRestorePurchases": "Restaurar compras",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Provedor de push",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17864,17 +17864,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Retransmissão Fluxer Push",
+    "notificationsPushDeliveryRelayLabel": "Retransmissão Larixy Push",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Larixy Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Em uso",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Larixy relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Não usada",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Larixy relay."
     },
     "appIconSectionDescriptionAndroid": "Escolha qual ícone aparece na sua tela inicial. Trocar o ícone reinicia o app.",
     "@appIconSectionDescriptionAndroid": {
@@ -17884,7 +17884,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "O Fluxer será reiniciado para aplicar o novo ícone da tela inicial.",
+    "appIconAndroidChangeDescription": "O Larixy será reiniciado para aplicar o novo ícone da tela inicial.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17912,13 +17912,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Ajude a Fluxer a corrigir bugs neste app compartilhando dados de falhas e desempenho. Isso vem desativado por padrão.",
+    "advancedCrashReportingSectionDescription": "Ajude a Larixy a corrigir bugs neste app compartilhando dados de falhas e desempenho. Isso vem desativado por padrão.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Larixy as is. Larixy is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "Os relatórios vão para o rastreador de erros da Fluxer, mesmo quando você está conectado a outra instância. Eles ficam vinculados a um ID aleatório desta instalação e não incluem o ID da sua conta, nomes de instâncias nem conteúdo de mensagens.",
+    "advancedCrashReportingDescription": "Os relatórios vão para o rastreador de erros da Larixy, mesmo quando você está conectado a outra instância. Eles ficam vinculados a um ID aleatório desta instalação e não incluem o ID da sua conta, nomes de instâncias nem conteúdo de mensagens.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Larixy, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Larixy as is."
     },
     "observabilityReportingConsentTitle": "Ajude a corrigir falhas",
     "@observabilityReportingConsentTitle": {
@@ -17940,13 +17940,13 @@
     },
     "userSettingsGiveFeedback": "Enviar feedback",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Larixy feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Não foi possível ler a configuração desta instância. Verifique o endereço e tente novamente.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Esta instância está desatualizada para este app. Peça a quem administra {domain} que atualize o Fluxer.",
+    "instanceOutdatedForClient": "Esta instância está desatualizada para este app. Peça a quem administra {domain} que atualize o Larixy.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17955,7 +17955,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "{domain} usa uma versão do Fluxer mais nova que este app. Atualize o app e tente novamente.",
+    "instanceRequiresNewerClient": "{domain} usa uma versão do Larixy mais nova que este app. Atualize o app e tente novamente.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18641,7 +18641,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Você está offline. O Fluxer se reconecta quando você voltar a ficar online.",
+    "gatewayOfflineToast": "Você está offline. O Larixy se reconecta quando você voltar a ficar online.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18767,7 +18767,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             }
         }
     },
@@ -18777,7 +18777,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             },
             "deadline": {
                 "type": "String",
@@ -18791,7 +18791,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             },
             "deadline": {
                 "type": "String",
@@ -18805,7 +18805,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             }
         }
     },
@@ -18815,7 +18815,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             }
         }
     },
@@ -18863,9 +18863,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Desbloqueie {stickerCount} de {communityCount} com Plutonium.",
+    "stickerPlutoniumUpsellText": "Desbloqueie {stickerCount} de {communityCount} com Premium.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18965,9 +18965,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "O Plutonium não pode ser comprado nesta versão do app.",
+    "plutoniumNotSoldHere": "O Premium não pode ser comprado nesta versão do app.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Enviar código por e-mail",
     "@sudoEmailCodeSend": {
@@ -19065,13 +19065,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "Sua assinatura do Plutonium é cobrada pela Apple. Excluir sua conta não a cancela, então cancele-a primeiro na App Store.",
+    "dangerZoneDeleteAppStoreBilling": "Sua assinatura do Premium é cobrada pela Apple. Excluir sua conta não a cancela, então cancele-a primeiro na App Store.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "Sua assinatura do Plutonium é cobrada pelo Google Play. Excluir sua conta não a cancela, então cancele-a primeiro no Google Play.",
+    "dangerZoneDeleteGooglePlayBilling": "Sua assinatura do Premium é cobrada pelo Google Play. Excluir sua conta não a cancela, então cancele-a primeiro no Google Play.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Você é dono destas comunidades. Exclua cada uma delas ou transfira-a para outro membro antes de excluir sua conta.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -19093,7 +19093,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "O conteúdo 18+ está desativado no iPhone e iPad. Para ver aqui comunidades e canais marcados como 18+, abra o Fluxer na web ou no desktop, vá em \"Privacidade\" nas suas configurações e ative \"Permitir conteúdo 18+ no iPhone e iPad\".",
+    "matureContentAppLockedBody": "O conteúdo 18+ está desativado no iPhone e iPad. Para ver aqui comunidades e canais marcados como 18+, abra o Larixy na web ou no desktop, vá em \"Privacidade\" nas suas configurações e ative \"Permitir conteúdo 18+ no iPhone e iPad\".",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -19101,15 +19101,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "O Fluxer não está disponível nesta conta",
+    "ageRangeUnderMinimumTitle": "O Larixy não está disponível nesta conta",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "A faixa etária compartilhada pela sua Apple Account é menor de 13 anos. O Fluxer é apenas para pessoas com 13 anos ou mais.",
+    "ageRangeUnderMinimumBody": "A faixa etária compartilhada pela sua Apple Account é menor de 13 anos. O Larixy é apenas para pessoas com 13 anos ou mais.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Para escolher \"Mostrar\" aqui, abra o Fluxer na web ou no desktop, vá em \"Privacidade\" nas suas configurações e ative \"Permitir conteúdo 18+ no iPhone e iPad\".",
+    "sensitiveContentAppLockedHint": "Para escolher \"Mostrar\" aqui, abra o Larixy na web ou no desktop, vá em \"Privacidade\" nas suas configurações e ative \"Permitir conteúdo 18+ no iPhone e iPad\".",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19309,49 +19309,49 @@
     "storePlutoniumManageHeading": "Sua assinatura",
     "storePlutoniumAppleEula": "Termos de Uso padrão da Apple (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "Sua assinatura do Plutonium foi restaurada.",
+    "storePlutoniumRestoreDone": "Sua assinatura do Premium foi restaurada.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Não há nenhuma assinatura do Plutonium para restaurar nesta Apple Account.",
+    "storePlutoniumRestoreNothing": "Não há nenhuma assinatura do Premium para restaurar nesta Apple Account.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Não foi possível restaurar as compras. Tente novamente em instantes.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "A Apple Account deste dispositivo já paga o Plutonium em outra conta do Fluxer.",
+    "storePlutoniumOwnedByOtherAccount": "A Apple Account deste dispositivo já paga o Premium em outra conta do Larixy.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Larixy account."
     },
-    "storePlutoniumClaimFailedTitle": "O Plutonium não foi adicionado",
+    "storePlutoniumClaimFailedTitle": "O Premium não foi adicionado",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "A App Store confirmou sua compra, mas não foi possível adicionar o Plutonium a esta conta. Toque em \"Restaurar compras\" para tentar novamente ou entre em contato com o suporte se ainda não funcionar.",
+    "storePlutoniumClaimFailedBody": "A App Store confirmou sua compra, mas não foi possível adicionar o Premium a esta conta. Toque em \"Restaurar compras\" para tentar novamente ou entre em contato com o suporte se ainda não funcionar.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "Sua compra está aguardando aprovação. O Plutonium será adicionado à sua conta assim que ela for aprovada.",
+    "storePlutoniumApprovalPending": "Sua compra está aguardando aprovação. O Premium será adicionado à sua conta assim que ela for aprovada.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Não foi possível carregar os planos do Plutonium. Verifique sua conexão e tente novamente.",
+    "storePlutoniumLoadFailed": "Não foi possível carregar os planos do Premium. Verifique sua conexão e tente novamente.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Tentar novamente",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "O Fluxer fechou inesperadamente. Enviar um relatório de falha nos ajuda a encontrar e corrigir o problema mais rápido.",
+    "observabilityReportingConsentSubtitle": "O Larixy fechou inesperadamente. Enviar um relatório de falha nos ajuda a encontrar e corrigir o problema mais rápido.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Larixy as is."
     },
-    "observabilityReportingConsentBody": "Os relatórios incluem registros de falhas, erros, dados de desempenho, tempos de solicitações de rede e as telas e toques que levaram ao problema, vinculados a um ID aleatório desta instalação. Eles nunca incluem o conteúdo das mensagens e vão apenas para o rastreador de erros do próprio Fluxer. Você pode desativar isso a qualquer momento.",
+    "observabilityReportingConsentBody": "Os relatórios incluem registros de falhas, erros, dados de desempenho, tempos de solicitações de rede e as telas e toques que levaram ao problema, vinculados a um ID aleatório desta instalação. Eles nunca incluem o conteúdo das mensagens e vão apenas para o rastreador de erros do próprio Larixy. Você pode desativar isso a qualquer momento.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19402,7 +19402,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "{domain} não usa uma conexão segura (https). O Fluxer só se conecta por http a instâncias na sua rede local.",
+    "instanceInsecureConnection": "{domain} não usa uma conexão segura (https). O Larixy só se conecta por http a instâncias na sua rede local.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19677,11 +19677,11 @@
     },
     "splashGatewayUnreachable": "Não foi possível se conectar a {domain}. Verifique sua conexão com a internet e tente novamente.",
     "@splashGatewayUnreachable": {
-        "description": "Shown on the splash screen when the app can't connect to the instance at launch and there is no cached content to show. A Retry button follows. domain is the instance host, for example fluxer.com.",
+        "description": "Shown on the splash screen when the app can't connect to the instance at launch and there is no cached content to show. A Retry button follows. domain is the instance host, for example larixy.xyz.",
         "placeholders": {
             "domain": {
                 "type": "String",
-                "example": "fluxer.com"
+                "example": "larixy.xyz"
             }
         }
     },
@@ -19711,7 +19711,7 @@
     },
     "notificationChannelDescription": "Mensagens e alertas",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Larixy notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Nova mensagem",
     "@notificationNewMessageFallback": {

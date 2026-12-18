@@ -1,5 +1,6 @@
 import 'package:dio/dio.dart';
 import 'package:fluxer_app/core/api/fluxer_client_provider.dart';
+import 'package:fluxer_app/core/build/larixy_feature_flags.dart';
 import 'package:fluxer_app/core/database/fluxer_database.dart';
 import 'package:fluxer_app/core/gateway/identify_client_properties.dart';
 import 'package:fluxer_app/core/gateway/ready_guild_parser.dart';
@@ -86,7 +87,9 @@ GatewayConnection gatewayConnection(Ref ref) {
     flags:
         GatewayIdentifyFlagBits.debounceMessageReactions |
         GatewayIdentifyFlagBits.channelThreads |
-        GatewayIdentifyFlagBits.stageChannels |
+        (LarixyFeatureFlags.stageChannels
+            ? GatewayIdentifyFlagBits.stageChannels
+            : 0) |
         (favoritesEnabled ? GatewayIdentifyFlagBits.favorites : 0),
     ignoredEvents: favoritesEnabled ? kLegacyFavoritesEvents : const <String>[],
     traceAsync: FluxerObservability.instance.traceAsync,

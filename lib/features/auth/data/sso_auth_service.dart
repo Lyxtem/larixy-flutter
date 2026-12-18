@@ -23,7 +23,7 @@ class SsoAuthService {
            ((Uri url) => launchUrl(url, mode: LaunchMode.externalApplication));
 
   static const String callbackUrlScheme = 'fluxer';
-  static const String ssoCallbackUrl = 'fluxer://auth/sso/callback';
+  static const String ssoCallbackUrl = 'larixy://auth/sso/callback';
 
   /// Whether [link] is the [ssoCallbackUrl] redirect carrying the `state` of
   /// [authorizationUrl].

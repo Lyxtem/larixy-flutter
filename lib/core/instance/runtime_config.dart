@@ -1,5 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/painting.dart';
+import 'package:fluxer_app/core/build/larixy_feature_flags.dart';
 import 'package:fluxer_app/core/instance/instance_constants.dart';
 import 'package:fluxer_dart/export.dart';
 
@@ -147,7 +148,8 @@ class InstanceRuntimeConfig {
 
   bool get showsPremiumFeatures => !selfHosted || premiumEnabled;
 
-  bool get giftsEnabled => !selfHosted || stripeEnabled;
+  bool get giftsEnabled =>
+      LarixyFeatureFlags.giftLinks && (!selfHosted || stripeEnabled);
 
   InstanceConnectionProviderSchema? connectionProviderFor(
     ConnectionType type,

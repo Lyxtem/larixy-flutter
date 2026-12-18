@@ -99,7 +99,7 @@ class InstanceConfigSnapshot {
         'app_public': <String, dynamic>{
           ...Map<String, dynamic>.from(appPublic),
           'branding': <String, dynamic>{
-            'premium_product_name': 'Plutonium',
+            'premium_product_name': 'Premium',
             ...Map<String, dynamic>.from(branding),
           },
         },
@@ -194,10 +194,7 @@ class InstanceConfigSnapshot {
     return _stripTrailingSlashes(endpoints.api.trim());
   }
 
-  static const Set<String> _officialApiPublicHosts = <String>{
-    'fluxer.com',
-    'canary.fluxer.com',
-  };
+  static const Set<String> _officialApiPublicHosts = <String>{'larixy.xyz'};
 
   static bool _isOfficialApiPublicUrl(String apiPublic) {
     try {

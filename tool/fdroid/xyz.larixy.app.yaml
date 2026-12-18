@@ -2,14 +2,14 @@ Categories:
   - Messaging
   - Voice & Video Chat
 License: AGPL-3.0-only
-WebSite: https://fluxer.com
+WebSite: https://larixy.xyz
 SourceCode: https://github.com/fluxerapp/flutter_client
-IssueTracker: https://feedback.fluxer.com
-Changelog: https://feedback.fluxer.com/changelog?platform=mobile
-Donate: https://fluxer.com/donate
+IssueTracker: https://feedback.larixy.xyz
+Changelog: https://feedback.larixy.xyz/changelog?platform=mobile
+Donate: https://larixy.xyz/donate
 
-AuthorName: Fluxer Platform AB
-AutoName: Fluxer
+AuthorName: Larixy Platform AB
+AutoName: Larixy
 
 RepoType: git
 Repo: https://github.com/fluxerapp/flutter_client.git

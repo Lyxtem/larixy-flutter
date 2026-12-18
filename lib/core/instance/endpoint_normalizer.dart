@@ -6,7 +6,7 @@ import 'package:fluxer_app/core/instance/instance_constants.dart';
 final RegExp _schemePrefixPattern = RegExp(r'^[a-zA-Z][a-zA-Z0-9+\-.]*://');
 final RegExp _trailingSlashesPattern = RegExp(r'/+$');
 final RegExp _apiPathSuffixPattern = RegExp(r'/api/?$');
-const String _wellKnownPath = '/api/.well-known/fluxer';
+const String _wellKnownPath = '/api/.well-known/larixy';
 
 class InstanceEndpointNormalizer {
   const InstanceEndpointNormalizer();

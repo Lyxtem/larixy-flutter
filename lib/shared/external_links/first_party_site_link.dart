@@ -1,9 +1,4 @@
-const Set<String> _kFirstPartySiteHosts = <String>{
-  'fluxer.com',
-  'canary.fluxer.com',
-  'fluxer.app',
-  'canary.fluxer.app',
-};
+const Set<String> _kFirstPartySiteHosts = <String>{'larixy.xyz'};
 
 const List<String> _kFirstPartySitePaths = <String>[
   '/help',

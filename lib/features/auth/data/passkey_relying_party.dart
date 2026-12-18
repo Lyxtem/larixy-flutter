@@ -1,7 +1,7 @@
 import 'package:fluxer_app/core/instance/endpoint_normalizer.dart';
 import 'package:passkeys/exceptions.dart';
 
-const String kPasskeyMigrationRpId = 'fluxer.com';
+const String kPasskeyMigrationRpId = 'larixy.xyz';
 
 String? preferredPasskeyRpId(String apiBaseUrl) {
   return const InstanceEndpointNormalizer().isOfficialInstanceInput(apiBaseUrl)

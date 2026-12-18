@@ -81,7 +81,7 @@ Dio _buildFluxerDio({
       receiveTimeout: const Duration(seconds: 10),
       headers: <String, dynamic>{
         'User-Agent': userAgent,
-        'X-Fluxer-Client-Properties': clientPropertiesHeader,
+        'X-Larixy-Client-Properties': clientPropertiesHeader,
         fluxerApiFeaturesHeaderName: buildFluxerApiFeaturesHeaderValue(),
       },
     ),

@@ -251,7 +251,7 @@ abstract class FluxerLocalizations {
   /// Body on the full-screen block shown when the active instance is down. The app retries on its own and the user can switch accounts.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer keeps trying to reconnect. In the meantime, you can switch to an account on another instance.'**
+  /// **'Larixy keeps trying to reconnect. In the meantime, you can switch to an account on another instance.'**
   String get instanceUnavailableBody;
 
   /// Title on the full-screen block shown while the active instance is down for maintenance.
@@ -263,7 +263,7 @@ abstract class FluxerLocalizations {
   /// Body on the full-screen block shown while the active instance is down for maintenance.
   ///
   /// In en, this message translates to:
-  /// **'{domain} is undergoing maintenance. Fluxer reconnects on its own once it\'s back.'**
+  /// **'{domain} is undergoing maintenance. Larixy reconnects on its own once it\'s back.'**
   String instanceMaintenanceBody(String domain);
 
   /// Line under the maintenance body with the local time maintenance is expected to end.
@@ -299,7 +299,7 @@ abstract class FluxerLocalizations {
   /// Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own.
   ///
   /// In en, this message translates to:
-  /// **'You\'re offline. Fluxer reconnects when you\'re back online.'**
+  /// **'You\'re offline. Larixy reconnects when you\'re back online.'**
   String get gatewayOfflineToast;
 
   /// Toast shown when the stored session is rejected by the server and the user is signed out to the login screen.
@@ -689,7 +689,7 @@ abstract class FluxerLocalizations {
   /// **'Register'**
   String get register;
 
-  /// Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example Fluxer.
+  /// Heading on the sign-in screen. {productName} is the name of the instance the user is signing in to, for example Larixy.
   ///
   /// In en, this message translates to:
   /// **'Sign in to {productName}'**
@@ -2093,16 +2093,16 @@ abstract class FluxerLocalizations {
   /// **'Couldn\'t redeem this gift. Try again.'**
   String get giftRedeemFailedMessage;
 
-  /// Error modal title when a Visionary user cannot redeem Plutonium.
+  /// Error modal title when a Visionary user cannot redeem Premium.
   ///
   /// In en, this message translates to:
   /// **'Can\'t redeem this gift'**
   String get giftVisionaryCannotRedeemTitle;
 
-  /// Error modal body when a Visionary user cannot redeem Plutonium.
+  /// Error modal body when a Visionary user cannot redeem Premium.
   ///
   /// In en, this message translates to:
-  /// **'Visionary accounts can\'t redeem Plutonium gifts. Copy the link to share it with a friend instead.'**
+  /// **'Visionary accounts can\'t redeem Premium gifts. Copy the link to share it with a friend instead.'**
   String get giftVisionaryCannotRedeemMessage;
 
   /// Button to copy a gift share URL.
@@ -3164,10 +3164,10 @@ abstract class FluxerLocalizations {
   /// Upsell banner text in emoji picker for non-premium users.
   ///
   /// In en, this message translates to:
-  /// **'Unlock {emojiCount} from {communityCount} with Plutonium.'**
+  /// **'Unlock {emojiCount} from {communityCount} with Premium.'**
   String emojiPlutoniumUpsellText(String emojiCount, String communityCount);
 
-  /// Dismiss link on the Plutonium upsell banner.
+  /// Dismiss link on the Premium upsell banner.
   ///
   /// In en, this message translates to:
   /// **'Don\'t show this again'**
@@ -3227,10 +3227,10 @@ abstract class FluxerLocalizations {
   /// **'Try a different search term.'**
   String get stickerPickerNoResultsBody;
 
-  /// Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.
+  /// Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.
   ///
   /// In en, this message translates to:
-  /// **'Unlock {stickerCount} from {communityCount} with Plutonium.'**
+  /// **'Unlock {stickerCount} from {communityCount} with Premium.'**
   String stickerPlutoniumUpsellText(String stickerCount, String communityCount);
 
   /// Sticker count label in the sticker picker upsell banner.
@@ -3374,13 +3374,13 @@ abstract class FluxerLocalizations {
   /// Toast shown when non-premium user tries uploading animated avatar.
   ///
   /// In en, this message translates to:
-  /// **'Animated avatars require Plutonium'**
+  /// **'Animated avatars require Premium'**
   String get animatedAvatarsRequirePlutonium;
 
   /// Toast shown when non-premium user tries uploading animated banner.
   ///
   /// In en, this message translates to:
-  /// **'Animated banners require Plutonium'**
+  /// **'Animated banners require Premium'**
   String get animatedBannersRequirePlutonium;
 
   /// Title for animated AVIF confirmation sheet.
@@ -3500,13 +3500,13 @@ abstract class FluxerLocalizations {
   /// Warning body when premium subscription has a known expiry date.
   ///
   /// In en, this message translates to:
-  /// **'Your custom 4-digit tag is only available while your Plutonium subscription is active. When your subscription expires on {date}, your tag will revert to a randomly assigned number after a 3-day grace period.'**
+  /// **'Your custom 4-digit tag is only available while your Premium subscription is active. When your subscription expires on {date}, your tag will revert to a randomly assigned number after a 3-day grace period.'**
   String customTagTemporaryBodyWithDate(String date);
 
   /// Warning body when premium subscription expiry date is unknown.
   ///
   /// In en, this message translates to:
-  /// **'Your custom 4-digit tag is only available while your Plutonium subscription is active. When your subscription expires, your tag will revert to a randomly assigned number after a 3-day grace period.'**
+  /// **'Your custom 4-digit tag is only available while your Premium subscription is active. When your subscription expires, your tag will revert to a randomly assigned number after a 3-day grace period.'**
   String get customTagTemporaryBody;
 
   /// Button to acknowledge a warning and proceed.
@@ -3518,16 +3518,16 @@ abstract class FluxerLocalizations {
   /// Warning shown when premium user is about to change their discriminator.
   ///
   /// In en, this message translates to:
-  /// **'If you save this username, your custom 4-digit tag will revert to a random number when your Plutonium subscription ends. If your subscription fails to renew, you\'ll have a 3-day grace period before the tag changes.'**
+  /// **'If you save this username, your custom 4-digit tag will revert to a random number when your Premium subscription ends. If your subscription fails to renew, you\'ll have a 3-day grace period before the tag changes.'**
   String get premiumWarningPendingDiscriminator;
 
   /// Warning shown when premium user already has a custom discriminator.
   ///
   /// In en, this message translates to:
-  /// **'Your custom 4-digit tag (#{discriminator}) is active while your Plutonium subscription is active. If your subscription ends or fails to renew after a 3-day grace period, your tag will revert to a random number.'**
+  /// **'Your custom 4-digit tag (#{discriminator}) is active while your Premium subscription is active. If your subscription ends or fails to renew after a 3-day grace period, your tag will revert to a random number.'**
   String premiumWarningActiveDiscriminator(String discriminator);
 
-  /// Upsell text encouraging non-premium users to get Plutonium for tag customization.
+  /// Upsell text encouraging non-premium users to get Premium for tag customization.
   ///
   /// In en, this message translates to:
   /// **'Customize your 4-digit tag or keep it when changing your username'**
@@ -3581,10 +3581,10 @@ abstract class FluxerLocalizations {
   /// **'Change username'**
   String get changeFluxerTag;
 
-  /// Tooltip on the Plutonium upsell button next to the username button.
+  /// Tooltip on the Premium upsell button next to the username button.
   ///
   /// In en, this message translates to:
-  /// **'Customize your 4-digit tag (#{discriminator}) to your liking with Plutonium'**
+  /// **'Customize your 4-digit tag (#{discriminator}) to your liking with Premium'**
   String customizeTagWithPlutoniumTooltip(String discriminator);
 
   /// Hint text below the username buttons.
@@ -3596,7 +3596,7 @@ abstract class FluxerLocalizations {
   /// Warning shown when user has a premium discriminator that is not lifetime.
   ///
   /// In en, this message translates to:
-  /// **'Your custom tag (#{discriminator}) is tied to your Plutonium subscription and will revert to a random tag if it expires.'**
+  /// **'Your custom tag (#{discriminator}) is tied to your Premium subscription and will revert to a random tag if it expires.'**
   String customTagSubscriptionWarning(String discriminator);
 
   /// Label for the display name input.
@@ -3752,43 +3752,43 @@ abstract class FluxerLocalizations {
   /// Heading for the premium badge privacy settings section.
   ///
   /// In en, this message translates to:
-  /// **'Plutonium badge privacy'**
+  /// **'Premium badge privacy'**
   String get plutoniumBadgePrivacyTitle;
 
   /// Subheading for the premium badge privacy settings section.
   ///
   /// In en, this message translates to:
-  /// **'Control how your Plutonium badge is displayed to others'**
+  /// **'Control how your Premium badge is displayed to others'**
   String get plutoniumBadgePrivacyDescription;
 
-  /// Label for the toggle to hide the Plutonium badge.
+  /// Label for the toggle to hide the Premium badge.
   ///
   /// In en, this message translates to:
-  /// **'Hide Plutonium badge entirely'**
+  /// **'Hide Premium badge entirely'**
   String get hidePlutoniumBadgeLabel;
 
-  /// Description for the toggle to hide the Plutonium badge.
+  /// Description for the toggle to hide the Premium badge.
   ///
   /// In en, this message translates to:
-  /// **'Completely hide your Plutonium badge from other users'**
+  /// **'Completely hide your Premium badge from other users'**
   String get hidePlutoniumBadgeDescription;
 
-  /// Label for the toggle to hide the Plutonium purchase date.
+  /// Label for the toggle to hide the Premium purchase date.
   ///
   /// In en, this message translates to:
-  /// **'Hide Plutonium purchase date'**
+  /// **'Hide Premium purchase date'**
   String get hidePlutoniumPurchaseDate;
 
-  /// Label for the toggle to hide the Plutonium purchase date, showing the actual date.
+  /// Label for the toggle to hide the Premium purchase date, showing the actual date.
   ///
   /// In en, this message translates to:
-  /// **'Hide Plutonium purchase date ({date})'**
+  /// **'Hide Premium purchase date ({date})'**
   String hidePlutoniumPurchaseDateWithDate(String date);
 
-  /// Description for the toggle to hide the Plutonium purchase date.
+  /// Description for the toggle to hide the Premium purchase date.
   ///
   /// In en, this message translates to:
-  /// **'Remove when you first bought Plutonium from your badge'**
+  /// **'Remove when you first bought Premium from your badge'**
   String get hidePurchaseDateDescription;
 
   /// Label for the toggle to mask Visionary as a regular subscription.
@@ -3851,10 +3851,10 @@ abstract class FluxerLocalizations {
   /// **'Hide how many Operator Passes you have'**
   String get operatorPassHideCount;
 
-  /// Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars.
+  /// Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars.
   ///
   /// In en, this message translates to:
-  /// **'JPEG, PNG, WebP. Max 10MB. Recommended: 512×512px. Animated avatars (GIF) require Plutonium.'**
+  /// **'JPEG, PNG, WebP. Max 10MB. Recommended: 512×512px. Animated avatars (GIF) require Premium.'**
   String get avatarDescriptionNonPremium;
 
   /// Upsell text shown in place of banner upload for non-premium users.
@@ -3863,22 +3863,22 @@ abstract class FluxerLocalizations {
   /// **'Customize your profile with a static or animated banner image to make it stand out.'**
   String get bannerPlutoniumUpsell;
 
-  /// Button label for the Plutonium upsell call-to-action.
+  /// Button label for the Premium upsell call-to-action.
   ///
   /// In en, this message translates to:
-  /// **'Get Plutonium'**
+  /// **'Get Premium'**
   String get getPlutonium;
 
-  /// Title for the Plutonium not-available-yet bottom sheet.
+  /// Title for the Premium not-available-yet bottom sheet.
   ///
   /// In en, this message translates to:
-  /// **'Plutonium'**
+  /// **'Premium'**
   String get plutoniumNotAvailableTitle;
 
-  /// Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build.
+  /// Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build.
   ///
   /// In en, this message translates to:
-  /// **'Plutonium can\'t be bought in this version of the app.'**
+  /// **'Premium can\'t be bought in this version of the app.'**
   String get plutoniumNotSoldHere;
 
   /// Label shown above the profile preview card in settings.
@@ -3944,7 +3944,7 @@ abstract class FluxerLocalizations {
   /// Upsell text for per-guild premium features
   ///
   /// In en, this message translates to:
-  /// **'Customizing your avatar, banner, accent color, and bio for individual communities requires Plutonium. Community nickname and pronouns are free for everyone.'**
+  /// **'Customizing your avatar, banner, accent color, and bio for individual communities requires Premium. Community nickname and pronouns are free for everyone.'**
   String get perGuildPremiumUpsellText;
 
   /// Avatar/banner mode: inherit from global profile
@@ -4745,16 +4745,16 @@ abstract class FluxerLocalizations {
   /// **'Your account is deleted right away and can\'t be recovered.'**
   String get dangerZoneDeleteNowConfirmBody;
 
-  /// Notice in the delete account sheet when the Plutonium subscription was bought in the App Store.
+  /// Notice in the delete account sheet when the Premium subscription was bought in the App Store.
   ///
   /// In en, this message translates to:
-  /// **'Your Plutonium subscription is billed by Apple. Deleting your account doesn\'t cancel it, so cancel it in the App Store first.'**
+  /// **'Your Premium subscription is billed by Apple. Deleting your account doesn\'t cancel it, so cancel it in the App Store first.'**
   String get dangerZoneDeleteAppStoreBilling;
 
-  /// Notice in the delete account sheet when the Plutonium subscription was bought in Google Play.
+  /// Notice in the delete account sheet when the Premium subscription was bought in Google Play.
   ///
   /// In en, this message translates to:
-  /// **'Your Plutonium subscription is billed by Google Play. Deleting your account doesn\'t cancel it, so cancel it in Google Play first.'**
+  /// **'Your Premium subscription is billed by Google Play. Deleting your account doesn\'t cancel it, so cancel it in Google Play first.'**
   String get dangerZoneDeleteGooglePlayBilling;
 
   /// Confirmation description for account disable.
@@ -5639,7 +5639,7 @@ abstract class FluxerLocalizations {
   /// **'{productName} Bug Hunter'**
   String userProfileBugHunterBadgeTooltip(String productName);
 
-  /// Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep "subscriber since" lowercase. Other locales should use natural local capitalization.
+  /// Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Larixy Premium. In English, keep "subscriber since" lowercase. Other locales should use natural local capitalization.
   ///
   /// In en, this message translates to:
   /// **'{premiumProductFullName} subscriber since {date}'**
@@ -6785,7 +6785,7 @@ abstract class FluxerLocalizations {
   /// **'You can\'t send messages in this channel.'**
   String get channelNoSendPermissionHint;
 
-  /// Read-only system DM barrier message. productName is the Fluxer product name.
+  /// Read-only system DM barrier message. productName is the Larixy product name.
   ///
   /// In en, this message translates to:
   /// **'System announcements from {productName} staff. You can\'t reply here.'**
@@ -7295,7 +7295,7 @@ abstract class FluxerLocalizations {
   /// **'This mature community is not available to your account.'**
   String get matureCommunityUnavailableBody;
 
-  /// Body when mature access must be enabled on web or desktop instead of in the iOS app. webAddress is the web app address of the instance the user is signed in to, such as fluxer.com or chat.example.com.
+  /// Body when mature access must be enabled on web or desktop instead of in the iOS app. webAddress is the web app address of the instance the user is signed in to, such as larixy.xyz or chat.example.com.
   ///
   /// In en, this message translates to:
   /// **'Turn on age-restricted communities and channels at {webAddress} in your browser or in the desktop app. They stay hidden in the iOS app until you do.'**
@@ -7316,7 +7316,7 @@ abstract class FluxerLocalizations {
   /// Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch.
   ///
   /// In en, this message translates to:
-  /// **'18+ content is off on iPhone and iPad. To view communities and channels marked 18+ here, open Fluxer on the web or on desktop, go to \"Privacy\" in your settings and turn on \"Allow 18+ content on iPhone and iPad\".'**
+  /// **'18+ content is off on iPhone and iPad. To view communities and channels marked 18+ here, open Larixy on the web or on desktop, go to \"Privacy\" in your settings and turn on \"Allow 18+ content on iPhone and iPad\".'**
   String get matureContentAppLockedBody;
 
   /// Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device.
@@ -7328,31 +7328,31 @@ abstract class FluxerLocalizations {
   /// Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer isn\'t available on this account'**
+  /// **'Larixy isn\'t available on this account'**
   String get ageRangeUnderMinimumTitle;
 
   /// Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13.
   ///
   /// In en, this message translates to:
-  /// **'The age range shared by your Apple Account is under 13. Fluxer is only for people aged 13 and over.'**
+  /// **'The age range shared by your Apple Account is under 13. Larixy is only for people aged 13 and over.'**
   String get ageRangeUnderMinimumBody;
 
   /// Body of the full-screen page shown on Android when the age range shared through Google Play is under 13.
   ///
   /// In en, this message translates to:
-  /// **'The age range shared by your Google Account is under 13. Fluxer is only for people aged 13 and over.'**
+  /// **'The age range shared by your Google Account is under 13. Larixy is only for people aged 13 and over.'**
   String get ageRangeUnderMinimumBodyGoogle;
 
   /// Shown in the sensitive content settings on iPhone and iPad when the age range from the Apple Account is under 18. The app keeps it on the device and never sends it.
   ///
   /// In en, this message translates to:
-  /// **'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Fluxer.'**
+  /// **'Mature content stays off because the age range on your Apple Account is under 18. The age range stays on this device and isn\'t sent to Larixy.'**
   String get ageRangeUnlockUnderAdult;
 
   /// Shown in the sensitive content settings on Android when the age range from the Google Account is under 18. The app keeps it on the device and never sends it.
   ///
   /// In en, this message translates to:
-  /// **'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Fluxer.'**
+  /// **'Mature content stays off because the age range on your Google Account is under 18. The age range stays on this device and isn\'t sent to Larixy.'**
   String get ageRangeUnlockUnderAdultGoogle;
 
   /// Title of the optional setting in the sensitive content settings that stops images and videos in 18+ channels from starting blurred.
@@ -7364,13 +7364,13 @@ abstract class FluxerLocalizations {
   /// Helper text under "Show images and videos in 18+ channels without the blur" in the sensitive content settings on iPhone and iPad.
   ///
   /// In en, this message translates to:
-  /// **'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.'**
+  /// **'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Apple Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.'**
   String get matureMediaBlurSkipBody;
 
   /// Helper text under "Show images and videos in 18+ channels without the blur" in the sensitive content settings on Android.
   ///
   /// In en, this message translates to:
-  /// **'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Fluxer only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.'**
+  /// **'In some countries, images and videos in 18+ channels start blurred and you tap each one to show it. To skip the tapping, you can share the age range on your Google Account. Larixy only gets the age range if it\'s 18 or over. An age range under 18 stays on this device.'**
   String get matureMediaBlurSkipBodyGoogle;
 
   /// Link to the help article about 18+ content, shown in the sensitive content settings.
@@ -7388,19 +7388,19 @@ abstract class FluxerLocalizations {
   /// Hint under the "Share age range" button when sending the age range failed.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer couldn\'t use your age range. Please try again later.'**
+  /// **'Larixy couldn\'t use your age range. Please try again later.'**
   String get matureMediaBlurSkipFailed;
 
   /// Hint under the "Share age range" button on Android when the age on the Google Account was only typed in by the user.
   ///
   /// In en, this message translates to:
-  /// **'Google hasn\'t verified the age on your Google Account, so Fluxer can\'t use it to skip the blur. You can still tap each image or video to show it.'**
+  /// **'Google hasn\'t verified the age on your Google Account, so Larixy can\'t use it to skip the blur. You can still tap each image or video to show it.'**
   String get matureMediaBlurSkipSourceNotVerified;
 
   /// Hint under the "Share age range" button on Android when the app was not installed from Google Play.
   ///
   /// In en, this message translates to:
-  /// **'Sharing the age range on your Google Account needs the copy of Fluxer from Google Play.'**
+  /// **'Sharing the age range on your Google Account needs the copy of Larixy from Google Play.'**
   String get matureMediaBlurSkipInstallFromPlayHint;
 
   /// Hint under the "Share age range" button on Android when Google Play needs the user to finish a step in the Play Store first. The quoted label must match the "Share age range" button.
@@ -7415,10 +7415,10 @@ abstract class FluxerLocalizations {
   /// **'This community is for adults only.'**
   String get communityAdultsOnlyMessage;
 
-  /// Shown under the "Unlock mature content" button when the account has no date of birth, which Fluxer needs before it accepts an age range.
+  /// Shown under the "Unlock mature content" button when the account has no date of birth, which Larixy needs before it accepts an age range.
   ///
   /// In en, this message translates to:
-  /// **'Your account needs a date of birth before Fluxer can use your age range.'**
+  /// **'Your account needs a date of birth before Larixy can use your age range.'**
   String get ageRangeUnlockDateOfBirthRequired;
 
   /// Primary action on mature content gates.
@@ -7490,7 +7490,7 @@ abstract class FluxerLocalizations {
   /// Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels.
   ///
   /// In en, this message translates to:
-  /// **'To choose \"Show\" here, open Fluxer on the web or on desktop, go to \"Privacy\" in your settings and turn on \"Allow 18+ content on iPhone and iPad\".'**
+  /// **'To choose \"Show\" here, open Larixy on the web or on desktop, go to \"Privacy\" in your settings and turn on \"Allow 18+ content on iPhone and iPad\".'**
   String get sensitiveContentAppLockedHint;
 
   /// Filename-like progress label for a temporary message attachment while multiple selected files are uploading.
@@ -8480,7 +8480,7 @@ abstract class FluxerLocalizations {
   /// **'temporarily unavailable'**
   String get guildNavbarTemporarilyUnavailable;
 
-  /// Toggle label — collapse unread DMs into the Fluxer button folder.
+  /// Toggle label — collapse unread DMs into the Larixy button folder.
   ///
   /// In en, this message translates to:
   /// **'Collapse DMs into folder'**
@@ -9632,7 +9632,7 @@ abstract class FluxerLocalizations {
   /// **'Use this device\'s system reduced motion preference, or customize it below.'**
   String get accessibilitySyncReducedMotionWithSystemDescription;
 
-  /// Toggle label for reducing motion in Fluxer.
+  /// Toggle label for reducing motion in Larixy.
   ///
   /// In en, this message translates to:
   /// **'Reduce motion'**
@@ -11298,7 +11298,7 @@ abstract class FluxerLocalizations {
   /// **'Messages can be up to {maxLength} characters. Shorten this one to send it.'**
   String characterCounterTooLongToast(int maxLength);
 
-  /// Character counter tooltip with a Plutonium upsell when nearing the limit.
+  /// Character counter tooltip with a Premium upsell when nearing the limit.
   ///
   /// In en, this message translates to:
   /// **'{remaining} characters left. Get {productName} to write up to {premiumMaxLength} characters.'**
@@ -11320,49 +11320,49 @@ abstract class FluxerLocalizations {
   /// **'Failed to send message. Tap for options.'**
   String get chatMessageFailedToSendTapForOptions;
 
-  /// Fluxerbot system message when a DM cannot be delivered due to privacy restrictions.
+  /// Larixybot system message when a DM cannot be delivered due to privacy restrictions.
   ///
   /// In en, this message translates to:
   /// **'Your message could not be delivered. This is usually because you don\'t share a community with the recipient or the recipient is only accepting direct messages from friends. You may also need to adjust your own direct message privacy settings in {settingsPath}.'**
   String chatSendFailureDmRestricted(String settingsPath);
 
-  /// Fluxerbot system message when an unclaimed account tries to send a DM.
+  /// Larixybot system message when an unclaimed account tries to send a DM.
   ///
   /// In en, this message translates to:
   /// **'Your message could not be delivered. You need to claim your account to send direct messages.'**
   String get chatSendFailureUnclaimedDm;
 
-  /// Fluxerbot system message when an unclaimed account tries to send a message.
+  /// Larixybot system message when an unclaimed account tries to send a message.
   ///
   /// In en, this message translates to:
   /// **'Your message could not be delivered. You need to claim your account to send messages.'**
   String get chatSendFailureUnclaimedGeneral;
 
-  /// Fluxerbot system message when message content is blocked by safety systems.
+  /// Larixybot system message when message content is blocked by safety systems.
   ///
   /// In en, this message translates to:
   /// **'Your message could not be delivered because it was flagged by our safety systems. If you believe this is a mistake, please contact support.'**
   String get chatSendFailureContentBlocked;
 
-  /// Fluxerbot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox.
+  /// Larixybot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox.
   ///
   /// In en, this message translates to:
   /// **'Your message could not be delivered because it was flagged by our safety systems. If you believe this is a mistake, please contact the administrators of this instance.'**
   String get chatSendFailureContentBlockedSelfHosted;
 
-  /// Fluxerbot system message when mature emoji or stickers are blocked.
+  /// Larixybot system message when mature emoji or stickers are blocked.
   ///
   /// In en, this message translates to:
   /// **'Your message could not be delivered because it contains mature emoji or stickers that are not allowed in this context.'**
   String get chatSendFailureNsfwEmojiSticker;
 
-  /// Footer on ephemeral Fluxerbot client system messages.
+  /// Footer on ephemeral Larixybot client system messages.
   ///
   /// In en, this message translates to:
   /// **'Only you can see this message.'**
   String get chatClientSystemOnlyYouCanSee;
 
-  /// Action to remove an ephemeral Fluxerbot client system message locally.
+  /// Action to remove an ephemeral Larixybot client system message locally.
   ///
   /// In en, this message translates to:
   /// **'Dismiss'**
@@ -12334,7 +12334,7 @@ abstract class FluxerLocalizations {
   /// **'Direct messages without sound'**
   String get notificationChannelDirectMessagesSilent;
 
-  /// Description shown for Fluxer notification channels in Android settings.
+  /// Description shown for Larixy notification channels in Android settings.
   ///
   /// In en, this message translates to:
   /// **'Messages and alerts'**
@@ -13884,7 +13884,7 @@ abstract class FluxerLocalizations {
   /// **'Remove icon'**
   String get addGuildImportRemoveIcon;
 
-  /// API error when Fluxer rejects the imported community template payload.
+  /// API error when Larixy rejects the imported community template payload.
   ///
   /// In en, this message translates to:
   /// **'The community template data is invalid or malformed.'**
@@ -16650,10 +16650,10 @@ abstract class FluxerLocalizations {
   /// **'Security & login'**
   String get userSettingsNavSecurityLogin;
 
-  /// User settings navigation item for Fluxer Plutonium subscription settings.
+  /// User settings navigation item for Larixy Premium subscription settings.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer Plutonium'**
+  /// **'Larixy Premium'**
   String get userSettingsNavFluxerPlutonium;
 
   /// User settings navigation item for gifts and promo codes.
@@ -16671,7 +16671,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @giftSettingsClaimAccountDescription.
   ///
   /// In en, this message translates to:
-  /// **'Claim your account to redeem or manage Plutonium gift codes.'**
+  /// **'Claim your account to redeem or manage Premium gift codes.'**
   String get giftSettingsClaimAccountDescription;
 
   /// No description provided for @giftSettingsRedeemTitle.
@@ -16683,7 +16683,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @giftSettingsRedeemDescription.
   ///
   /// In en, this message translates to:
-  /// **'Enter a gift code to redeem Plutonium for your account.'**
+  /// **'Enter a gift code to redeem Premium for your account.'**
   String get giftSettingsRedeemDescription;
 
   /// No description provided for @giftSettingsRedeemPlaceholder.
@@ -16701,7 +16701,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @giftSettingsRedeemSuccess.
   ///
   /// In en, this message translates to:
-  /// **'Gift redeemed successfully. Enjoy your Plutonium.'**
+  /// **'Gift redeemed successfully. Enjoy your Premium.'**
   String get giftSettingsRedeemSuccess;
 
   /// No description provided for @giftSettingsPurchasedTitle.
@@ -16713,7 +16713,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @giftSettingsPurchasedDescription.
   ///
   /// In en, this message translates to:
-  /// **'Manage your purchased Plutonium gift codes. Share the gift URL with someone special or redeem it for yourself!'**
+  /// **'Manage your purchased Premium gift codes. Share the gift URL with someone special or redeem it for yourself!'**
   String get giftSettingsPurchasedDescription;
 
   /// No description provided for @giftSettingsEmptyTitle.
@@ -16725,13 +16725,13 @@ abstract class FluxerLocalizations {
   /// No description provided for @giftSettingsEmptyDescription.
   ///
   /// In en, this message translates to:
-  /// **'Buy a Plutonium gift from the Plutonium tab to share with friends.'**
+  /// **'Buy a Premium gift from the Premium tab to share with friends.'**
   String get giftSettingsEmptyDescription;
 
   /// No description provided for @giftSettingsGoToPlutonium.
   ///
   /// In en, this message translates to:
-  /// **'Go to Plutonium'**
+  /// **'Go to Premium'**
   String get giftSettingsGoToPlutonium;
 
   /// No description provided for @giftSettingsLoadFailedTitle.
@@ -16914,25 +16914,25 @@ abstract class FluxerLocalizations {
   /// **'New link made. The old link no longer works.'**
   String get giftNewLinkMade;
 
-  /// Short gift length in the gift list, where every gift is Plutonium.
+  /// Short gift length in the gift list, where every gift is Premium.
   ///
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 day} other{{count} days}}'**
   String giftLengthDays(int count);
 
-  /// Short gift length in the gift list, where every gift is Plutonium.
+  /// Short gift length in the gift list, where every gift is Premium.
   ///
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 week} other{{count} weeks}}'**
   String giftLengthWeeks(int count);
 
-  /// Short gift length in the gift list, where every gift is Plutonium.
+  /// Short gift length in the gift list, where every gift is Premium.
   ///
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 month} other{{count} months}}'**
   String giftLengthMonths(int count);
 
-  /// Short gift length in the gift list, where every gift is Plutonium.
+  /// Short gift length in the gift list, where every gift is Premium.
   ///
   /// In en, this message translates to:
   /// **'{count, plural, =1{1 year} other{{count} years}}'**
@@ -17031,7 +17031,7 @@ abstract class FluxerLocalizations {
   /// **'Redeem this gift for yourself?'**
   String get giftInventoryRedeemConfirmTitle;
 
-  /// Body of the confirmation before the buyer redeems one of their own gifts. duration is like 1 month of Plutonium.
+  /// Body of the confirmation before the buyer redeems one of their own gifts. duration is like 1 month of Premium.
   ///
   /// In en, this message translates to:
   /// **'It adds {duration} to your account, and you can\'t send it to anyone afterwards.'**
@@ -17115,7 +17115,7 @@ abstract class FluxerLocalizations {
   /// **'Send a gift'**
   String get giftSendTitle;
 
-  /// Title of the send dialog when only one gift length is ready. duration is like 1 month of Plutonium.
+  /// Title of the send dialog when only one gift length is ready. duration is like 1 month of Premium.
   ///
   /// In en, this message translates to:
   /// **'Send {duration}'**
@@ -17544,13 +17544,13 @@ abstract class FluxerLocalizations {
   /// No description provided for @premiumScrollPrompt.
   ///
   /// In en, this message translates to:
-  /// **'Scroll down to view all the perks included with Plutonium'**
+  /// **'Scroll down to view all the perks included with Premium'**
   String get premiumScrollPrompt;
 
   /// No description provided for @premiumFreeVsPlutonium.
   ///
   /// In en, this message translates to:
-  /// **'Free vs Plutonium'**
+  /// **'Free vs Premium'**
   String get premiumFreeVsPlutonium;
 
   /// No description provided for @premiumFreeColumn.
@@ -17655,7 +17655,7 @@ abstract class FluxerLocalizations {
   /// **'{links, select, both{By purchasing, you agree to our <terms>Terms of service</terms> and <privacy>Privacy policy</privacy>.} terms{By purchasing, you agree to our <terms>Terms of service</terms>.} other{By purchasing, you agree to our <privacy>Privacy policy</privacy>.}}'**
   String premiumDisclaimerAgreement(String links);
 
-  /// Sentence shown to someone who already bought Plutonium. Keep the <terms> and <privacy> tags around the words that open each document, and inflect those words to fit the sentence. 'both' shows both links, 'terms' only the terms of service, 'other' only the privacy policy.
+  /// Sentence shown to someone who already bought Premium. Keep the <terms> and <privacy> tags around the words that open each document, and inflect those words to fit the sentence. 'both' shows both links, 'terms' only the terms of service, 'other' only the privacy policy.
   ///
   /// In en, this message translates to:
   /// **'{links, select, both{By purchasing, you agreed to our <terms>Terms of service</terms> and <privacy>Privacy policy</privacy>.} terms{By purchasing, you agreed to our <terms>Terms of service</terms>.} other{By purchasing, you agreed to our <privacy>Privacy policy</privacy>.}}'**
@@ -17697,13 +17697,13 @@ abstract class FluxerLocalizations {
   /// **'Gifted until {date}. Does not renew automatically.'**
   String premiumGiftedUntil(String date);
 
-  /// Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out.
+  /// Premium settings summary line shown during the grace period after gifted Premium time runs out.
   ///
   /// In en, this message translates to:
-  /// **'Your gift time has ended. Subscribe to keep Plutonium.'**
+  /// **'Your gift time has ended. Subscribe to keep Premium.'**
   String get premiumGiftGraceEnded;
 
-  /// Note next to the subscription plans when the user still has gifted Plutonium time left.
+  /// Note next to the subscription plans when the user still has gifted Premium time left.
   ///
   /// In en, this message translates to:
   /// **'Subscribing charges you now. Your remaining gift time is added after your paid period.'**
@@ -17751,13 +17751,13 @@ abstract class FluxerLocalizations {
   /// **'This plan isn\'t available. Contact support.'**
   String get premiumPlanUnavailable;
 
-  /// Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox.
+  /// Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox.
   ///
   /// In en, this message translates to:
   /// **'This plan isn\'t available. Contact the administrators of this instance.'**
   String get premiumPlanUnavailableSelfHosted;
 
-  /// Note under the Plutonium plan prices in app builds whose prices are higher to pay for the place the app was installed from. percent is a formatted percentage such as 5%.
+  /// Note under the Premium plan prices in app builds whose prices are higher to pay for the place the app was installed from. percent is a formatted percentage such as 5%.
   ///
   /// In en, this message translates to:
   /// **'Prices in this version of the app are a little higher because {percent} of each payment goes to the cost of distributing it.'**
@@ -17772,7 +17772,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @premiumCompletePaymentBody.
   ///
   /// In en, this message translates to:
-  /// **'You are now navigating to Stripe to complete the payment. Return to Fluxer once you\'ve completed it.'**
+  /// **'You are now navigating to Stripe to complete the payment. Return to Larixy once you\'ve completed it.'**
   String get premiumCompletePaymentBody;
 
   /// No description provided for @premiumChoosePaymentMethodTitle.
@@ -17844,7 +17844,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @premiumExistingSubscriptionBody.
   ///
   /// In en, this message translates to:
-  /// **'We found an existing Fluxer Plutonium subscription for this account. Manage it in the secure billing portal to update payment details or check renewal status. If you just paid, wait a minute and reopen this page.'**
+  /// **'We found an existing Larixy Premium subscription for this account. Manage it in the secure billing portal to update payment details or check renewal status. If you just paid, wait a minute and reopen this page.'**
   String get premiumExistingSubscriptionBody;
 
   /// No description provided for @premiumPurchasesDisabledTitle.
@@ -17868,13 +17868,13 @@ abstract class FluxerLocalizations {
   /// No description provided for @premiumClaimAccountToPurchase.
   ///
   /// In en, this message translates to:
-  /// **'Claim your account to purchase Fluxer Plutonium.'**
+  /// **'Claim your account to purchase Larixy Premium.'**
   String get premiumClaimAccountToPurchase;
 
   /// No description provided for @premiumVerifyEmailToPurchase.
   ///
   /// In en, this message translates to:
-  /// **'You need to verify your email before you can purchase Fluxer Plutonium.'**
+  /// **'You need to verify your email before you can purchase Larixy Premium.'**
   String get premiumVerifyEmailToPurchase;
 
   /// No description provided for @premiumPerkCommunities.
@@ -18099,31 +18099,31 @@ abstract class FluxerLocalizations {
   /// **'Renews automatically through the App Store until you cancel.'**
   String get storePlutoniumRenewsThroughAppStore;
 
-  /// Link under the iOS Plutonium buttons to Apple's standard end user licence agreement.
+  /// Link under the iOS Premium buttons to Apple's standard end user licence agreement.
   ///
   /// In en, this message translates to:
   /// **'Apple\'s standard Terms of Use (EULA)'**
   String get storePlutoniumAppleEula;
 
-  /// Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID.
+  /// Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID.
   ///
   /// In en, this message translates to:
   /// **'Restore purchases'**
   String get storePlutoniumRestorePurchases;
 
-  /// Toast after "Restore purchases" on the iOS Plutonium page found and restored a subscription.
+  /// Toast after "Restore purchases" on the iOS Premium page found and restored a subscription.
   ///
   /// In en, this message translates to:
-  /// **'Your Plutonium subscription was restored.'**
+  /// **'Your Premium subscription was restored.'**
   String get storePlutoniumRestoreDone;
 
-  /// Toast after "Restore purchases" on the iOS Plutonium page found nothing to restore.
+  /// Toast after "Restore purchases" on the iOS Premium page found nothing to restore.
   ///
   /// In en, this message translates to:
-  /// **'There\'s no Plutonium subscription to restore for this Apple Account.'**
+  /// **'There\'s no Premium subscription to restore for this Apple Account.'**
   String get storePlutoniumRestoreNothing;
 
-  /// Toast when "Restore purchases" on the iOS Plutonium page failed.
+  /// Toast when "Restore purchases" on the iOS Premium page failed.
   ///
   /// In en, this message translates to:
   /// **'Couldn\'t restore purchases. Try again in a moment.'**
@@ -18132,46 +18132,46 @@ abstract class FluxerLocalizations {
   /// No description provided for @storePlutoniumAlreadySubscribed.
   ///
   /// In en, this message translates to:
-  /// **'You already have a Fluxer Plutonium subscription.'**
+  /// **'You already have a Larixy Premium subscription.'**
   String get storePlutoniumAlreadySubscribed;
 
-  /// Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account.
+  /// Shown on the iOS Premium page when the App Store subscription on this device belongs to another Larixy account.
   ///
   /// In en, this message translates to:
-  /// **'The Apple Account on this device already pays for Plutonium on a different Fluxer account.'**
+  /// **'The Apple Account on this device already pays for Premium on a different Larixy account.'**
   String get storePlutoniumOwnedByOtherAccount;
 
-  /// Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium.
+  /// Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium.
   ///
   /// In en, this message translates to:
-  /// **'Plutonium wasn\'t added'**
+  /// **'Premium wasn\'t added'**
   String get storePlutoniumClaimFailedTitle;
 
-  /// Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium.
+  /// Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium.
   ///
   /// In en, this message translates to:
-  /// **'The App Store confirmed your purchase, but Plutonium couldn\'t be added to this account. Tap \"Restore purchases\" to try again, or contact support if it still doesn\'t work.'**
+  /// **'The App Store confirmed your purchase, but Premium couldn\'t be added to this account. Tap \"Restore purchases\" to try again, or contact support if it still doesn\'t work.'**
   String get storePlutoniumClaimFailedBody;
 
   /// No description provided for @storePlutoniumWaiting.
   ///
   /// In en, this message translates to:
-  /// **'Purchase received. Plutonium will show here once it activates.'**
+  /// **'Purchase received. Premium will show here once it activates.'**
   String get storePlutoniumWaiting;
 
-  /// Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy.
+  /// Status line on the Premium page while a purchase waits for approval, for example Ask to Buy.
   ///
   /// In en, this message translates to:
-  /// **'Your purchase is waiting for approval. Plutonium is added to your account once it\'s approved.'**
+  /// **'Your purchase is waiting for approval. Premium is added to your account once it\'s approved.'**
   String get storePlutoniumApprovalPending;
 
-  /// Message on the Plutonium page when the plans failed to load.
+  /// Message on the Premium page when the plans failed to load.
   ///
   /// In en, this message translates to:
-  /// **'Couldn\'t load Plutonium plans. Check your connection and try again.'**
+  /// **'Couldn\'t load Premium plans. Check your connection and try again.'**
   String get storePlutoniumLoadFailed;
 
-  /// Button on the Plutonium page that loads the plans again after a failure.
+  /// Button on the Premium page that loads the plans again after a failure.
   ///
   /// In en, this message translates to:
   /// **'Try again'**
@@ -18273,16 +18273,16 @@ abstract class FluxerLocalizations {
   /// **'Your gift time has ended. Subscribe to keep {premiumProductName}.'**
   String premiumPageGiftGrace(String premiumProductName);
 
-  /// Quote from the founder of Fluxer on the premium page, shown above his photo and name. Keep Fluxer Platform AB unchanged.
+  /// Quote from the founder of Larixy on the premium page, shown above his photo and name. Keep Larixy Platform AB unchanged.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer is made by Fluxer Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Fluxer is paid for by the people who use it and choose to support it.'**
+  /// **'Larixy is made by Larixy Platform AB, a small independent company in Sweden. We have no venture capital, and we won\'t take any. Larixy is paid for by the people who use it and choose to support it.'**
   String get premiumPageAboutCompany;
 
-  /// Role shown under the name of the founder of Fluxer, below his quote on the premium page.
+  /// Role shown under the name of the founder of Larixy, below his quote on the premium page.
   ///
   /// In en, this message translates to:
-  /// **'Creator of Fluxer'**
+  /// **'Creator of Larixy'**
   String get premiumPageAboutFounderRole;
 
   /// Link at the end of the premium page section about the company. Opens a help article on the website. productName is the app name and premiumProductName is the paid tier name.
@@ -18777,7 +18777,7 @@ abstract class FluxerLocalizations {
   /// Warning when the input device belongs to external audio software. {processor} is a product name such as NVIDIA Broadcast.
   ///
   /// In en, this message translates to:
-  /// **'Looks like you\'re using {processor}. Stacking Fluxer\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.'**
+  /// **'Looks like you\'re using {processor}. Stacking Larixy\'s processing on top can cause pumping or distortion. Direct input passes your audio through untouched.'**
   String audioAndVideoExternalProcessorWarning(String processor);
 
   /// Button that switches voice processing to the direct input profile.
@@ -19581,7 +19581,7 @@ abstract class FluxerLocalizations {
   /// **'Background delivery'**
   String get notificationsPushDeliveryBackgroundLabel;
 
-  /// Shown when Android blocked Fluxer from handling a push in the background because of battery restrictions.
+  /// Shown when Android blocked Larixy from handling a push in the background because of battery restrictions.
   ///
   /// In en, this message translates to:
   /// **'Restricted'**
@@ -19590,34 +19590,34 @@ abstract class FluxerLocalizations {
   /// Accessibility label for the row that opens the system prompt to lift battery restrictions.
   ///
   /// In en, this message translates to:
-  /// **'Background delivery restricted. Allow Fluxer to run in the background so notifications arrive on time'**
+  /// **'Background delivery restricted. Allow Larixy to run in the background so notifications arrive on time'**
   String get notificationsPushDeliveryBackgroundAllowAccessibility;
 
-  /// Label for Fluxer Push relay status on notification settings.
+  /// Label for Larixy Push relay status on notification settings.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer Push relay'**
+  /// **'Larixy Push relay'**
   String get notificationsPushDeliveryRelayLabel;
 
-  /// Fluxer relay is active for this device.
+  /// Larixy relay is active for this device.
   ///
   /// In en, this message translates to:
   /// **'In use'**
   String get notificationsPushDeliveryRelayInUse;
 
-  /// Fluxer relay is required but not enabled for this device.
+  /// Larixy relay is required but not enabled for this device.
   ///
   /// In en, this message translates to:
   /// **'Off'**
   String get notificationsPushDeliveryRelayOff;
 
-  /// This push provider does not use the Fluxer relay.
+  /// This push provider does not use the Larixy relay.
   ///
   /// In en, this message translates to:
   /// **'Not used'**
   String get notificationsPushDeliveryRelayNotUsed;
 
-  /// Notification settings section title for the Fluxer push relay.
+  /// Notification settings section title for the Larixy push relay.
   ///
   /// In en, this message translates to:
   /// **'Push notification relay'**
@@ -19626,13 +19626,13 @@ abstract class FluxerLocalizations {
   /// Notification settings section description explaining why the push relay exists.
   ///
   /// In en, this message translates to:
-  /// **'{pushProvider} only delivers push notifications through their own service, so pushes for this device pass through the Fluxer relay.'**
+  /// **'{pushProvider} only delivers push notifications through their own service, so pushes for this device pass through the Larixy relay.'**
   String notificationsPushRelaySectionDescription(String pushProvider);
 
-  /// Toggle label for agreeing to the Fluxer push relay on this device.
+  /// Toggle label for agreeing to the Larixy push relay on this device.
   ///
   /// In en, this message translates to:
-  /// **'Use the Fluxer push relay'**
+  /// **'Use the Larixy push relay'**
   String get notificationsPushRelayConsentLabel;
 
   /// Toggle description explaining that revoking push relay consent unregisters the device.
@@ -19641,7 +19641,7 @@ abstract class FluxerLocalizations {
   /// **'Turning this off removes this device\'s push registration, so this device stops receiving push notifications.'**
   String get notificationsPushRelayConsentDescription;
 
-  /// Title of the one-time Fluxer push relay consent sheet.
+  /// Title of the one-time Larixy push relay consent sheet.
   ///
   /// In en, this message translates to:
   /// **'Push notification relay'**
@@ -19650,7 +19650,7 @@ abstract class FluxerLocalizations {
   /// Subtitle of the push relay consent sheet explaining why the relay exists.
   ///
   /// In en, this message translates to:
-  /// **'{pushProvider} only delivers push notifications through their own service, so pushes for this device pass through the Fluxer relay.'**
+  /// **'{pushProvider} only delivers push notifications through their own service, so pushes for this device pass through the Larixy relay.'**
   String pushRelayConsentDescription(String pushProvider);
 
   /// Text before the push relay privacy notice link in the consent sheet.
@@ -19842,7 +19842,7 @@ abstract class FluxerLocalizations {
   /// Body for the confirmation sheet before changing the app icon on Android.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer will restart to apply the new home screen icon.'**
+  /// **'Larixy will restart to apply the new home screen icon.'**
   String get appIconAndroidChangeDescription;
 
   /// Confirm button for changing the app icon on Android.
@@ -19923,10 +19923,10 @@ abstract class FluxerLocalizations {
   /// **'Performance reporting'**
   String get advancedPerformanceReportingTitle;
 
-  /// Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker.
+  /// Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Larixy as is. Larixy is the company that runs the error tracker.
   ///
   /// In en, this message translates to:
-  /// **'Help Fluxer fix bugs in this app by sharing crash and performance data. This is off by default.'**
+  /// **'Help Larixy fix bugs in this app by sharing crash and performance data. This is off by default.'**
   String get advancedCrashReportingSectionDescription;
 
   /// Toggle label for opting into crash and performance reporting.
@@ -19935,10 +19935,10 @@ abstract class FluxerLocalizations {
   /// **'Send crash and performance reports'**
   String get advancedPerformanceReportingLabel;
 
-  /// Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to. They are tied to a random per-install ID and leave out the account ID, instance names and message content. Keep the name Fluxer as is.
+  /// Toggle description for crash and performance reporting. Reports always go to the error tracker run by Larixy, the company, never to the instance the user is signed in to. They are tied to a random per-install ID and leave out the account ID, instance names and message content. Keep the name Larixy as is.
   ///
   /// In en, this message translates to:
-  /// **'Reports go to Fluxer\'s error tracker, even when you\'re signed in to another instance. They\'re linked to a random ID for this install and don\'t include your account ID, instance names or message content.'**
+  /// **'Reports go to Larixy\'s error tracker, even when you\'re signed in to another instance. They\'re linked to a random ID for this install and don\'t include your account ID, instance names or message content.'**
   String get advancedCrashReportingDescription;
 
   /// Title of the post-crash opt-in sheet for crash and error reporting.
@@ -19947,16 +19947,16 @@ abstract class FluxerLocalizations {
   /// **'Help fix crashes'**
   String get observabilityReportingConsentTitle;
 
-  /// Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is.
+  /// Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Larixy as is.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer closed unexpectedly. Sending a crash report helps us find and fix the problem faster.'**
+  /// **'Larixy closed unexpectedly. Sending a crash report helps us find and fix the problem faster.'**
   String get observabilityReportingConsentSubtitle;
 
   /// Body copy on the post-crash crash reporting opt-in sheet explaining what is collected.
   ///
   /// In en, this message translates to:
-  /// **'Reports include crash logs, errors, performance data, network request timings and the screens and taps that led up to a problem, linked to a random ID for this install. They never include message content, and they go only to Fluxer\'s own error tracker. You can turn this off at any time.'**
+  /// **'Reports include crash logs, errors, performance data, network request timings and the screens and taps that led up to a problem, linked to a random ID for this install. They never include message content, and they go only to Larixy\'s own error tracker. You can turn this off at any time.'**
   String get observabilityReportingConsentBody;
 
   /// Hint on the post-crash crash reporting opt-in sheet for finding the setting later.
@@ -20879,10 +20879,10 @@ abstract class FluxerLocalizations {
   /// **'App logs'**
   String get userSettingsNavAppLogs;
 
-  /// User settings navigation item shown on self-hosted instances. It opens the privacy policy of Fluxer, the company that makes the app, which still receives push relay traffic and opt-in crash reports. Keep the name Fluxer as is.
+  /// User settings navigation item shown on self-hosted instances. It opens the privacy policy of Larixy, the company that makes the app, which still receives push relay traffic and opt-in crash reports. Keep the name Larixy as is.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer app privacy policy'**
+  /// **'Larixy app privacy policy'**
   String get userSettingsNavFluxerAppPrivacyPolicy;
 
   /// Title of the user settings sheet on phones.
@@ -20927,13 +20927,13 @@ abstract class FluxerLocalizations {
   /// **'What\'s new'**
   String get userSettingsNavWhatsNew;
 
-  /// User settings What's New action to join the Fluxer Labs community.
+  /// User settings What's New action to join the Larixy Labs community.
   ///
   /// In en, this message translates to:
-  /// **'Join Fluxer Labs'**
+  /// **'Join Larixy Labs'**
   String get userSettingsJoinFluxerLabs;
 
-  /// User settings navigation action to open the Fluxer feedback site.
+  /// User settings navigation action to open the Larixy feedback site.
   ///
   /// In en, this message translates to:
   /// **'Give feedback'**
@@ -21367,28 +21367,28 @@ abstract class FluxerLocalizations {
   /// Placeholder for the instance URL input.
   ///
   /// In en, this message translates to:
-  /// **'fluxer.com'**
+  /// **'larixy.xyz'**
   String get instanceUrlPlaceholder;
 
   /// Helper text explaining official vs self-hosted instance URLs.
   ///
   /// In en, this message translates to:
-  /// **'Use fluxer.com for the official instance, or the exact URL of a self-hosted instance.'**
+  /// **'Use larixy.xyz for the official instance, or the exact URL of a self-hosted instance.'**
   String get instanceUrlHelper;
 
-  /// Tooltip for the button that resets the instance URL to the official Fluxer instance.
+  /// Tooltip for the button that resets the instance URL to the official Larixy instance.
   ///
   /// In en, this message translates to:
-  /// **'Reset to Fluxer'**
+  /// **'Reset to Larixy'**
   String get resetToDefaultInstance;
 
-  /// Button label to connect to a custom Fluxer instance.
+  /// Button label to connect to a custom Larixy instance.
   ///
   /// In en, this message translates to:
   /// **'Connect'**
   String get instanceConnect;
 
-  /// Status text while discovering a custom Fluxer instance.
+  /// Status text while discovering a custom Larixy instance.
   ///
   /// In en, this message translates to:
   /// **'Connecting…'**
@@ -21415,19 +21415,19 @@ abstract class FluxerLocalizations {
   /// Error when the instance api_code_version is below what this client requires.
   ///
   /// In en, this message translates to:
-  /// **'This instance is out of date for this app. Ask whoever runs {domain} to update Fluxer.'**
+  /// **'This instance is out of date for this app. Ask whoever runs {domain} to update Larixy.'**
   String instanceOutdatedForClient(String domain);
 
   /// Error when the instance speaks a protocol generation this client does not support.
   ///
   /// In en, this message translates to:
-  /// **'{domain} runs a newer version of Fluxer than this app. Update the app, then try again.'**
+  /// **'{domain} runs a newer version of Larixy than this app. Update the app, then try again.'**
   String instanceRequiresNewerClient(String domain);
 
   /// Error when adding an instance whose address uses http on the public internet. domain is the instance address.
   ///
   /// In en, this message translates to:
-  /// **'{domain} doesn\'t use a secure connection (https). Fluxer connects over http only to instances on your local network.'**
+  /// **'{domain} doesn\'t use a secure connection (https). Larixy connects over http only to instances on your local network.'**
   String instanceInsecureConnection(String domain);
 
   /// Title on the full-screen instance compatibility blocker.
@@ -21478,7 +21478,7 @@ abstract class FluxerLocalizations {
   /// **'Connect to instance'**
   String get instanceSheetTitle;
 
-  /// Link to change the connected Fluxer instance.
+  /// Link to change the connected Larixy instance.
   ///
   /// In en, this message translates to:
   /// **'Change'**
@@ -27672,7 +27672,7 @@ abstract class FluxerLocalizations {
   /// Siri/Shortcuts result when the user is logged out.
   ///
   /// In en, this message translates to:
-  /// **'Open Fluxer and sign in first.'**
+  /// **'Open Larixy and sign in first.'**
   String get assistantNeedsLogin;
 
   /// Siri/Shortcuts result when mute or leave runs with no live call.
@@ -27684,7 +27684,7 @@ abstract class FluxerLocalizations {
   /// Siri/Shortcuts result when a friend, channel, or community cannot be resolved.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer could not find that.'**
+  /// **'Larixy could not find that.'**
   String get assistantNotFound;
 
   /// Siri/Shortcuts result when DM actions are blocked by instance config.
@@ -27696,7 +27696,7 @@ abstract class FluxerLocalizations {
   /// Siri/Shortcuts fallback when an assistant command fails.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer could not complete that.'**
+  /// **'Larixy could not complete that.'**
   String get assistantFailed;
 
   /// No description provided for @assistantOkMuted.
@@ -27738,7 +27738,7 @@ abstract class FluxerLocalizations {
   /// No description provided for @assistantOkOpened.
   ///
   /// In en, this message translates to:
-  /// **'Opening Fluxer.'**
+  /// **'Opening Larixy.'**
   String get assistantOkOpened;
 
   /// No description provided for @assistantOkMessageSent.
@@ -29931,7 +29931,7 @@ abstract class FluxerLocalizations {
   /// **'Checkout is blocked for this account.'**
   String get premiumCheckoutBlockedBodySelfHosted;
 
-  /// Shown on the splash screen when the app can't connect to the instance at launch and there is no cached content to show. A Retry button follows. domain is the instance host, for example fluxer.com.
+  /// Shown on the splash screen when the app can't connect to the instance at launch and there is no cached content to show. A Retry button follows. domain is the instance host, for example larixy.xyz.
   ///
   /// In en, this message translates to:
   /// **'Can\'t connect to {domain}. Check your internet connection and try again.'**
@@ -29952,7 +29952,7 @@ abstract class FluxerLocalizations {
   /// App lock: appLockSettingDescription
   ///
   /// In en, this message translates to:
-  /// **'Fluxer asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.'**
+  /// **'Larixy asks for your PIN after it has been in the background for the time you choose. App lock applies to every account on this device.'**
   String get appLockSettingDescription;
 
   /// App lock: appLockTimeoutLabel
@@ -30012,7 +30012,7 @@ abstract class FluxerLocalizations {
   /// App lock: appLockTurnOffConfirmBody
   ///
   /// In en, this message translates to:
-  /// **'Fluxer will open without asking for your PIN.'**
+  /// **'Larixy will open without asking for your PIN.'**
   String get appLockTurnOffConfirmBody;
 
   /// App lock: appLockEnterCurrentPinTitle
@@ -30060,7 +30060,7 @@ abstract class FluxerLocalizations {
   /// App lock: appLockUnlockTitle
   ///
   /// In en, this message translates to:
-  /// **'Unlock Fluxer'**
+  /// **'Unlock Larixy'**
   String get appLockUnlockTitle;
 
   /// App lock: appLockUnlockSubtitlePin
@@ -30102,7 +30102,7 @@ abstract class FluxerLocalizations {
   /// App lock: appLockBiometricReason
   ///
   /// In en, this message translates to:
-  /// **'Unlock Fluxer'**
+  /// **'Unlock Larixy'**
   String get appLockBiometricReason;
 
   /// App lock: appLockPinFieldLabel
@@ -30180,7 +30180,7 @@ abstract class FluxerLocalizations {
   /// App lock: appLockRowDescription
   ///
   /// In en, this message translates to:
-  /// **'Require a PIN to open Fluxer'**
+  /// **'Require a PIN to open Larixy'**
   String get appLockRowDescription;
 
   /// App lock: settings row description while app lock is on
@@ -30192,13 +30192,13 @@ abstract class FluxerLocalizations {
   /// App lock: settings row description while app lock is on with no delay
   ///
   /// In en, this message translates to:
-  /// **'On. Locks as soon as you leave Fluxer.'**
+  /// **'On. Locks as soon as you leave Larixy.'**
   String get appLockRowDescriptionEnabledImmediately;
 
   /// App lock: appLockRowDescriptionWithBiometric
   ///
   /// In en, this message translates to:
-  /// **'Require a PIN or {method} to open Fluxer'**
+  /// **'Require a PIN or {method} to open Larixy'**
   String appLockRowDescriptionWithBiometric(String method);
 
   /// App lock: appLockBiometricSwitchHint
@@ -31356,19 +31356,19 @@ abstract class FluxerLocalizations {
   /// Description under the yearly Operators list toggle.
   ///
   /// In en, this message translates to:
-  /// **'Each yearly list goes into the notes of a Fluxer release and a file in its source code. Earlier versions and copies others made can\'t be recalled.'**
+  /// **'Each yearly list goes into the notes of a Larixy release and a file in its source code. Earlier versions and copies others made can\'t be recalled.'**
   String get operatorPassWallReleaseListDescription;
 
-  /// Operator Pass settings section for the Fluxer Labs community.
+  /// Operator Pass settings section for the Larixy Labs community.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer Labs'**
+  /// **'Larixy Labs'**
   String get operatorPassLabsTitle;
 
-  /// Description of the Fluxer Labs section. #operators is a channel name, keep it as is.
+  /// Description of the Larixy Labs section. #operators is a channel name, keep it as is.
   ///
   /// In en, this message translates to:
-  /// **'Your pass opens #operators in Fluxer Labs, where you can talk about self-hosting, bots and the API.'**
+  /// **'Your pass opens #operators in Larixy Labs, where you can talk about self-hosting, bots and the API.'**
   String get operatorPassLabsDescription;
 
   /// Operator Pass toggle; #operators is a channel name, keep it as is.
@@ -32784,7 +32784,7 @@ abstract class FluxerLocalizations {
   /// **'Add another custom keybind'**
   String get keybindsAddAnotherCustom;
 
-  /// Checkbox menu item. When on, the keybind works even when Fluxer is not focused.
+  /// Checkbox menu item. When on, the keybind works even when Larixy is not focused.
   ///
   /// In en, this message translates to:
   /// **'Global keybind'**
@@ -33429,7 +33429,7 @@ abstract class FluxerLocalizations {
   /// Error shown when the gateway does not support stage channels yet.
   ///
   /// In en, this message translates to:
-  /// **'This stage can\'t be joined from this connection yet. Restart Fluxer and try again.'**
+  /// **'This stage can\'t be joined from this connection yet. Restart Larixy and try again.'**
   String get stageJoinClientUnsupported;
 
   /// Channel type label for a stage channel. A stage channel is a voice channel where a few speakers talk and everyone else listens.
@@ -37090,7 +37090,7 @@ abstract class FluxerLocalizations {
   /// **'{name} is too large to add to Favorites. The limit is {limit}.'**
   String favoriteItemsUploadTooLarge(String name, String limit);
 
-  /// Toast when a file chosen for Favorites is not media that Fluxer can show.
+  /// Toast when a file chosen for Favorites is not media that Larixy can show.
   ///
   /// In en, this message translates to:
   /// **'{name} can\'t be added to Favorites. Choose an image, GIF, video or audio file.'**
@@ -37315,13 +37315,13 @@ abstract class FluxerLocalizations {
   /// Error when the folder for copies of favorites is gone, for example an unplugged drive.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer can\'t find the folder. Reconnect the drive or choose another folder.'**
+  /// **'Larixy can\'t find the folder. Reconnect the drive or choose another folder.'**
   String get favoriteItemsCopiesMissingFolder;
 
   /// Error when the folder for copies of favorites cannot be written to.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer isn\'t allowed to write to this folder. Choose another folder or change its permissions.'**
+  /// **'Larixy isn\'t allowed to write to this folder. Choose another folder or change its permissions.'**
   String get favoriteItemsCopiesNoPermission;
 
   /// Error when the chosen folder already holds copies for a different account.
@@ -37387,7 +37387,7 @@ abstract class FluxerLocalizations {
   /// Description of the switch that keeps copies of favorites on this phone.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.'**
+  /// **'Larixy saves every favorite as a file on this phone and updates the copies when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.'**
   String get favoriteItemsKeepCopiesTextPhone;
 
   /// Description of the copies switch on a phone after someone turned copying off.
@@ -37411,7 +37411,7 @@ abstract class FluxerLocalizations {
   /// Error when copies of favorites can't be saved on a phone for another reason.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer couldn\'t save copies on this phone. Try again.'**
+  /// **'Larixy couldn\'t save copies on this phone. Try again.'**
   String get favoriteItemsCopiesSaveFailedPhone;
 
   /// Error when a favorite's copy on this phone doesn't match the original file.
@@ -37441,7 +37441,7 @@ abstract class FluxerLocalizations {
   /// Description of the switch that keeps copies of favorites on this computer.
   ///
   /// In en, this message translates to:
-  /// **'Fluxer saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.'**
+  /// **'Larixy saves every favorite as a file in a folder you choose and updates the folder when you add or remove favorites. If the original file of a favorite is no longer available, you can restore it from this copy.'**
   String get favoriteItemsKeepCopiesText;
 
   /// Shown under the copies switch while it is off and a folder exists.
@@ -37723,13 +37723,13 @@ abstract class FluxerLocalizations {
   /// Toast when the chosen import file is not a favorites archive.
   ///
   /// In en, this message translates to:
-  /// **'That file can\'t be read. Choose a Fluxer favorites archive (.zip) or a list of links (.txt).'**
+  /// **'That file can\'t be read. Choose a Larixy favorites archive (.zip) or a list of links (.txt).'**
   String get favoriteItemsImportUnreadable;
 
   /// Toast when the favorites archive has a newer format version.
   ///
   /// In en, this message translates to:
-  /// **'This archive was made by a newer version of Fluxer. Update the app and try again.'**
+  /// **'This archive was made by a newer version of Larixy. Update the app and try again.'**
   String get favoriteItemsImportNewer;
 
   /// Toast after someone cancelled an export of favorites.

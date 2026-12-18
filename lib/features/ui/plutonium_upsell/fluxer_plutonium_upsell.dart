@@ -13,7 +13,7 @@ import 'package:fluxer_app/l10n/generated/fluxer_localizations.dart';
 import 'package:fluxer_app/material_ui.dart';
 import 'package:fluxer_app/shared/external_links/external_link_handler.dart';
 
-const String _kPlutoniumUrl = 'https://fluxer.app/plutonium';
+const String _kPlutoniumUrl = 'https://larixy.xyz/premium';
 
 class FluxerPlutoniumUpsell extends ConsumerWidget {
   const FluxerPlutoniumUpsell({

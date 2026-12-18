@@ -35,13 +35,13 @@ import 'package:go_router/go_router.dart';
 String _fluxerAppLinkToHttps(String href) {
   if (href.startsWith('fluxer://')) {
     final Uri uri = Uri.parse(href);
-    return 'https://fluxer.app${uri.path}';
+    return 'https://larixy.xyz${uri.path}';
   }
   if (href.startsWith('fluxer:/')) {
-    return 'https://fluxer.app/${href.substring('fluxer:/'.length)}';
+    return 'https://larixy.xyz/${href.substring('fluxer:/'.length)}';
   }
   if (href.startsWith('fluxer:')) {
-    return 'https://fluxer.app/${href.substring('fluxer:'.length)}';
+    return 'https://larixy.xyz/${href.substring('fluxer:'.length)}';
   }
   return href;
 }

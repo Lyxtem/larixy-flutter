@@ -1,39 +1,15 @@
-<p align="center">
-  <img src="./docs/media/logo-graphic.png" alt="Fluxer graphic logo" width="400">
-</p>
+# Larixy Mobile
 
-<p align="center">
-  <a href="https://fluxer.app/donate">
-    <img src="https://img.shields.io/badge/Donate-fluxer.app%2Fdonate-brightgreen" alt="Donate" /></a>
-  <a href="https://docs.fluxer.app">
-    <img src="https://img.shields.io/badge/Docs-docs.fluxer.app-blue" alt="Documentation" /></a>
-  <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-AGPLv3-purple" alt="AGPLv3 License" /></a>
-  <a href="https://github.com/fluxerapp/flutter_client/actions/workflows/dart-analyze.yml">
-    <img src="https://github.com/fluxerapp/flutter_client/actions/workflows/dart-analyze.yml/badge.svg" alt="Dart analyze" /></a>
-  <a href="https://weblate.fluxer.tools/engage/flutter-client/"><img src="https://weblate.fluxer.tools/widget/flutter-client/svg-badge.svg" alt="Translation status"></a>
-</p>
+Native Android and iOS client for [Larixy](https://larixy.xyz), built with
+[Flutter](https://flutter.dev).
 
-# Fluxer Mobile / Oxygen
+Larixy is a fork of Fluxer (© Fluxer Platform AB), licensed under
+AGPL-3.0 with the app store additional permission in
+[LICENSE-APPSTORE-EXCEPTION](./LICENSE-APPSTORE-EXCEPTION). See
+[NOTICE](./NOTICE). Larixy is not affiliated with or endorsed by Fluxer
+Platform AB.
 
-<p align="center">
-  <a href="https://github.com/fluxerapp/flutter_client/releases">
-    <img src="./docs/media/badge_github.png" alt="Get it on GitHub" height="78" align="middle">
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.fluxer&amp;referrer=utm_source%3Dgithub-android-readme">
-    <img src="./docs/media/badge_google_play.png" alt="Download at https://play.google.com/store/apps/details?id=com.fluxer" height="78" align="middle">
-  </a>
-</p>
-
-This is the repo for the official Fluxer mobile, tablet, and desktop app powered by [Flutter framework](https://flutter.dev).
-
-You can follow what is planned in the [Fluxer roadmap](https://fluxer.app/blog/roadmap-2026).
-
-# Community
-
-For updates, support, and discussion, there is an Fluxer Labs community for all users to be able to join and give feedback.
-
-Join here: [Join Link](https://fluxer.gg/fluxer-labs)
+Source code: https://github.com/Lyxtem/larixy-flutter
 
 ## Download
 

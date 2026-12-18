@@ -1469,7 +1469,7 @@
     "@emojiCategoryFlags": {
         "description": "Flags category."
     },
-    "emojiPlutoniumUpsellText": "{emojiCount} darab emojit oldhatsz fel {communityCount} közösségből a Plutoniummal.",
+    "emojiPlutoniumUpsellText": "{emojiCount} darab emojit oldhatsz fel {communityCount} közösségből a Premiummal.",
     "@emojiPlutoniumUpsellText": {
         "description": "Upsell banner text in emoji picker for non-premium users.",
         "placeholders": {
@@ -1483,7 +1483,7 @@
     },
     "emojiPlutoniumUpsellDismiss": "Ne mutasd többé",
     "@emojiPlutoniumUpsellDismiss": {
-        "description": "Dismiss link on the Plutonium upsell banner."
+        "description": "Dismiss link on the Premium upsell banner."
     },
     "emojiPlutoniumUpsellCustomEmoji": "{count, plural, =1{1 egyéni emojit} other{{count} egyéni emojit}}",
     "@emojiPlutoniumUpsellCustomEmoji": {
@@ -1601,11 +1601,11 @@
     "@imageFileTooLarge": {
         "description": "Error when a selected image exceeds the maximum file size."
     },
-    "animatedAvatarsRequirePlutonium": "Az animált avatarokhoz Plutonium szükséges",
+    "animatedAvatarsRequirePlutonium": "Az animált avatarokhoz Premium szükséges",
     "@animatedAvatarsRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated avatar."
     },
-    "animatedBannersRequirePlutonium": "Az animált bannerekhez Plutonium szükséges",
+    "animatedBannersRequirePlutonium": "Az animált bannerekhez Premium szükséges",
     "@animatedBannersRequirePlutonium": {
         "description": "Toast shown when non-premium user tries uploading animated banner."
     },
@@ -1695,7 +1695,7 @@
     "@customTagIsTemporary": {
         "description": "Title for the temporary tag warning sheet."
     },
-    "customTagTemporaryBodyWithDate": "Az egyéni 4 számjegyű tagod csak akkor érhető el, amíg a Plutonium előfizetésed aktív. Amikor az előfizetésed lejár {date} napon, a tagod egy véletlenszerűen hozzárendelt számra változik egy 3 napos türelmi idő után.",
+    "customTagTemporaryBodyWithDate": "Az egyéni 4 számjegyű tagod csak akkor érhető el, amíg a Premium előfizetésed aktív. Amikor az előfizetésed lejár {date} napon, a tagod egy véletlenszerűen hozzárendelt számra változik egy 3 napos türelmi idő után.",
     "@customTagTemporaryBodyWithDate": {
         "description": "Warning body when premium subscription has a known expiry date.",
         "placeholders": {
@@ -1704,7 +1704,7 @@
             }
         }
     },
-    "customTagTemporaryBody": "Az egyéni 4 számjegyű tagod csak akkor érhető el, amíg a Plutonium előfizetésed aktív. Amikor az előfizetésed lejár, a tagod egy véletlenszerűen hozzárendelt számra változik egy 3 napos türelmi idő után.",
+    "customTagTemporaryBody": "Az egyéni 4 számjegyű tagod csak akkor érhető el, amíg a Premium előfizetésed aktív. Amikor az előfizetésed lejár, a tagod egy véletlenszerűen hozzárendelt számra változik egy 3 napos türelmi idő után.",
     "@customTagTemporaryBody": {
         "description": "Warning body when premium subscription expiry date is unknown."
     },
@@ -1712,11 +1712,11 @@
     "@iUnderstandContinue": {
         "description": "Button to acknowledge a warning and proceed."
     },
-    "premiumWarningPendingDiscriminator": "Ha elmented ezt a Felhasználónév-et, az egyéni 4 számjegyű tagod véletlenszerű számra változik, amikor a Plutonium előfizetésed véget ér. Ha az előfizetésed nem újul meg, 3 napos türelmi időd lesz, mielőtt a tag megváltozik.",
+    "premiumWarningPendingDiscriminator": "Ha elmented ezt a Felhasználónév-et, az egyéni 4 számjegyű tagod véletlenszerű számra változik, amikor a Premium előfizetésed véget ér. Ha az előfizetésed nem újul meg, 3 napos türelmi időd lesz, mielőtt a tag megváltozik.",
     "@premiumWarningPendingDiscriminator": {
         "description": "Warning shown when premium user is about to change their discriminator."
     },
-    "premiumWarningActiveDiscriminator": "Az egyéni 4 számjegyű tagod (#{discriminator}) aktív, amíg a Plutonium előfizetésed aktív. Ha az előfizetésed véget ér, vagy nem újul meg egy 3 napos türelmi idő után, a tagod véletlenszerű számra változik.",
+    "premiumWarningActiveDiscriminator": "Az egyéni 4 számjegyű tagod (#{discriminator}) aktív, amíg a Premium előfizetésed aktív. Ha az előfizetésed véget ér, vagy nem újul meg egy 3 napos türelmi idő után, a tagod véletlenszerű számra változik.",
     "@premiumWarningActiveDiscriminator": {
         "description": "Warning shown when premium user already has a custom discriminator.",
         "placeholders": {
@@ -1727,7 +1727,7 @@
     },
     "premiumUpsellCustomizeTag": "Szabd testre a 4 számjegyű tagodat, vagy tartsd meg a felhasználóneved módosításakor",
     "@premiumUpsellCustomizeTag": {
-        "description": "Upsell text encouraging non-premium users to get Plutonium for tag customization."
+        "description": "Upsell text encouraging non-premium users to get Premium for tag customization."
     },
     "fluxerTagUpdated": "Felhasználónév frissítve",
     "@fluxerTagUpdated": {
@@ -1761,9 +1761,9 @@
     "@changeFluxerTag": {
         "description": "Button label to open the username change flow."
     },
-    "customizeTagWithPlutoniumTooltip": "Tetszés szerint alakítsd 4 számjegyű Felhasználónév (#{discriminator}) Plutoniummal",
+    "customizeTagWithPlutoniumTooltip": "Tetszés szerint alakítsd 4 számjegyű Felhasználónév (#{discriminator}) Premiummal",
     "@customizeTagWithPlutoniumTooltip": {
-        "description": "Tooltip on the Plutonium upsell button next to the username button.",
+        "description": "Tooltip on the Premium upsell button next to the username button.",
         "placeholders": {
             "discriminator": {
                 "type": "String"
@@ -1774,7 +1774,7 @@
     "@changeUsernameAndTagHint": {
         "description": "Hint text below the username buttons."
     },
-    "customTagSubscriptionWarning": "Az egyéni tagged (#{discriminator}) Plutonium előfizetésedhez kötődik, és véletlenszerű tagra vált, ha lejár.",
+    "customTagSubscriptionWarning": "Az egyéni tagged (#{discriminator}) Premium előfizetésedhez kötődik, és véletlenszerű tagra vált, ha lejár.",
     "@customTagSubscriptionWarning": {
         "description": "Warning shown when user has a premium discriminator that is not lifetime.",
         "placeholders": {
@@ -1843,38 +1843,38 @@
     "@emojiPickerTitle": {
         "description": "Title for the emoji picker sheet."
     },
-    "plutoniumBadgePrivacyTitle": "Plutonium jelvény adatvédelme",
+    "plutoniumBadgePrivacyTitle": "Premium jelvény adatvédelme",
     "@plutoniumBadgePrivacyTitle": {
         "description": "Heading for the premium badge privacy settings section."
     },
-    "plutoniumBadgePrivacyDescription": "Szabályozd, hogyan jelenjen meg a Plutonium jelvényed mások számára",
+    "plutoniumBadgePrivacyDescription": "Szabályozd, hogyan jelenjen meg a Premium jelvényed mások számára",
     "@plutoniumBadgePrivacyDescription": {
         "description": "Subheading for the premium badge privacy settings section."
     },
-    "hidePlutoniumBadgeLabel": "Plutonium jelvény teljes elrejtése",
+    "hidePlutoniumBadgeLabel": "Premium jelvény teljes elrejtése",
     "@hidePlutoniumBadgeLabel": {
-        "description": "Label for the toggle to hide the Plutonium badge."
+        "description": "Label for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumBadgeDescription": "Teljesen rejtsd el a Plutonium jelvényedet más felhasználók elől",
+    "hidePlutoniumBadgeDescription": "Teljesen rejtsd el a Premium jelvényedet más felhasználók elől",
     "@hidePlutoniumBadgeDescription": {
-        "description": "Description for the toggle to hide the Plutonium badge."
+        "description": "Description for the toggle to hide the Premium badge."
     },
-    "hidePlutoniumPurchaseDate": "Plutonium vásárlási dátumának elrejtése",
+    "hidePlutoniumPurchaseDate": "Premium vásárlási dátumának elrejtése",
     "@hidePlutoniumPurchaseDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date."
+        "description": "Label for the toggle to hide the Premium purchase date."
     },
-    "hidePlutoniumPurchaseDateWithDate": "Plutonium vásárlási dátumának elrejtése ({date})",
+    "hidePlutoniumPurchaseDateWithDate": "Premium vásárlási dátumának elrejtése ({date})",
     "@hidePlutoniumPurchaseDateWithDate": {
-        "description": "Label for the toggle to hide the Plutonium purchase date, showing the actual date.",
+        "description": "Label for the toggle to hide the Premium purchase date, showing the actual date.",
         "placeholders": {
             "date": {
                 "type": "String"
             }
         }
     },
-    "hidePurchaseDateDescription": "Távolítsd el a Plutonium vásárlásának dátumát a jelvényedről",
+    "hidePurchaseDateDescription": "Távolítsd el a Premium vásárlásának dátumát a jelvényedről",
     "@hidePurchaseDateDescription": {
-        "description": "Description for the toggle to hide the Plutonium purchase date."
+        "description": "Description for the toggle to hide the Premium purchase date."
     },
     "maskVisionaryAsSubscription": "A Visionary megjelenítése normál előfizetésként",
     "@maskVisionaryAsSubscription": {
@@ -1901,21 +1901,21 @@
     "@hideVisionaryIdDescription": {
         "description": "Description for the toggle to hide the Visionary ID badge."
     },
-    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Max. 10 MB. Ajánlott: 512×512px. Animált profilképek (GIF) Plutoniumot igényelnek.",
+    "avatarDescriptionNonPremium": "JPEG, PNG, WebP. Max. 10 MB. Ajánlott: 512×512px. Animált profilképek (GIF) Premiumot igényelnek.",
     "@avatarDescriptionNonPremium": {
-        "description": "Avatar helper text for non-premium users, mentioning Plutonium requirement for animated avatars."
+        "description": "Avatar helper text for non-premium users, mentioning Premium requirement for animated avatars."
     },
     "bannerPlutoniumUpsell": "Tedd egyedivé a profilodat egy álló vagy animált borítóképével, hogy kitűnjön.",
     "@bannerPlutoniumUpsell": {
         "description": "Upsell text shown in place of banner upload for non-premium users."
     },
-    "getPlutonium": "Plutonium beszerzése",
+    "getPlutonium": "Premium beszerzése",
     "@getPlutonium": {
-        "description": "Button label for the Plutonium upsell call-to-action."
+        "description": "Button label for the Premium upsell call-to-action."
     },
-    "plutoniumNotAvailableTitle": "Plutonium",
+    "plutoniumNotAvailableTitle": "Premium",
     "@plutoniumNotAvailableTitle": {
-        "description": "Title for the Plutonium not-available-yet bottom sheet."
+        "description": "Title for the Premium not-available-yet bottom sheet."
     },
     "profilePreviewLabel": "Előnézet",
     "@profilePreviewLabel": {
@@ -1962,7 +1962,7 @@
     "@communityNicknameLabel": {
         "description": "Label for the community nickname field"
     },
-    "perGuildPremiumUpsellText": "Az avatar, a banner, a kiemelőszín és az életrajz testreszabása az egyes közösségekhez Plutoniumot igényel. A közösségi becenév és a névmások mindenki számára ingyenesek.",
+    "perGuildPremiumUpsellText": "Az avatar, a banner, a kiemelőszín és az életrajz testreszabása az egyes közösségekhez Premiumot igényel. A közösségi becenév és a névmások mindenki számára ingyenesek.",
     "@perGuildPremiumUpsellText": {
         "description": "Upsell text for per-guild premium features"
     },
@@ -2728,7 +2728,7 @@
     },
     "userProfilePremiumSubscriberSinceTooltip": "{premiumProductFullName} előfizető {date} óta",
     "@userProfilePremiumSubscriberSinceTooltip": {
-        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Fluxer Plutonium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
+        "description": "Badge label with a date in the user profile badges popout. Preserve {premiumProductFullName} and {date}; they are inserted by code. premiumProductFullName is the instance product name followed by its premium product name, for example Larixy Premium. In English, keep \"subscriber since\" lowercase. Other locales should use natural local capitalization.",
         "placeholders": {
             "premiumProductFullName": {
                 "type": "String"
@@ -3561,7 +3561,7 @@
     },
     "systemDmComposerBarrier": "Rendszerüzenetek a(z) {productName} munkatársaitól. Itt nem válaszolhatsz.",
     "@systemDmComposerBarrier": {
-        "description": "Read-only system DM barrier message. productName is the Fluxer product name.",
+        "description": "Read-only system DM barrier message. productName is the Larixy product name.",
         "placeholders": {
             "productName": {
                 "type": "String"
@@ -4285,7 +4285,7 @@
     },
     "lookAndFeelCollapseDMsLabel": "DM-ek összecsukása mappába",
     "@lookAndFeelCollapseDMsLabel": {
-        "description": "Toggle label — collapse unread DMs into the Fluxer button folder."
+        "description": "Toggle label — collapse unread DMs into the Larixy button folder."
     },
     "lookAndFeelCollapseDMsDescription": "Ha engedélyezve van, az olvasatlan DM-ek a kiszolgáló oldalsávban a {productName} gomb mappájába lesznek összecsukva. Kattints a {productName} gombra a DM-ek oldalon a mappa kibontásához vagy összecsukásához.",
     "@lookAndFeelCollapseDMsDescription": {
@@ -5173,7 +5173,7 @@
     },
     "characterCounterRemainingPlutoniumUpsell": "{remaining} karakter maradt. Szerezd meg a(z) {productName} terméket, hogy akár {premiumMaxLength} karaktert írhass.",
     "@characterCounterRemainingPlutoniumUpsell": {
-        "description": "Character counter tooltip with a Plutonium upsell when nearing the limit.",
+        "description": "Character counter tooltip with a Premium upsell when nearing the limit.",
         "placeholders": {
             "remaining": {
                 "type": "int"
@@ -5196,7 +5196,7 @@
     },
     "chatSendFailureDmRestricted": "Az üzenetedet nem lehetett kézbesíteni. Ez általában azért van, mert nem osztasz meg közösséget a címzettel, vagy a címzett csak a barátaitól fogad közvetlen üzeneteket. Lehet, hogy a saját közvetlen üzenetküldési adatvédelmi beállításaidat is módosítanod kell a(z) {settingsPath} oldalon.",
     "@chatSendFailureDmRestricted": {
-        "description": "Fluxerbot system message when a DM cannot be delivered due to privacy restrictions.",
+        "description": "Larixybot system message when a DM cannot be delivered due to privacy restrictions.",
         "placeholders": {
             "settingsPath": {
                 "type": "String"
@@ -5205,31 +5205,31 @@
     },
     "chatSendFailureUnclaimedDm": "Az üzenetedet nem sikerült kézbesíteni. Közvetlen üzenetek küldéséhez fejezd be a fiókod regisztrációját.",
     "@chatSendFailureUnclaimedDm": {
-        "description": "Fluxerbot system message when an unclaimed account tries to send a DM."
+        "description": "Larixybot system message when an unclaimed account tries to send a DM."
     },
     "chatSendFailureUnclaimedGeneral": "Az üzenetedet nem sikerült kézbesíteni. Üzenetek küldéséhez fejezd be a fiókod regisztrációját.",
     "@chatSendFailureUnclaimedGeneral": {
-        "description": "Fluxerbot system message when an unclaimed account tries to send a message."
+        "description": "Larixybot system message when an unclaimed account tries to send a message."
     },
     "chatSendFailureContentBlocked": "Az üzenetedet nem sikerült kézbesíteni, mert a biztonsági rendszereink megjelölték. Ha úgy gondolod, ez tévedés, kérjük, vedd fel a kapcsolatot az ügyfélszolgálattal.",
     "@chatSendFailureContentBlocked": {
-        "description": "Fluxerbot system message when message content is blocked by safety systems."
+        "description": "Larixybot system message when message content is blocked by safety systems."
     },
     "chatSendFailureContentBlockedSelfHosted": "Az üzenetedet nem sikerült kézbesíteni, mert a biztonsági rendszereink megjelölték. Ha úgy gondolod, ez tévedés, kérjük, vedd fel a kapcsolatot ennek a példánynak az adminisztrátoraival.",
     "@chatSendFailureContentBlockedSelfHosted": {
-        "description": "Fluxerbot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox."
+        "description": "Larixybot system message on a self-hosted instance when message content is blocked by safety systems. Names no support mailbox."
     },
     "chatSendFailureNsfwEmojiSticker": "Az üzenetedet nem lehetett kézbesíteni, mert olyan felnőtt tartalmú hangulatjeleket vagy matricákat tartalmaz, amelyek ebben a kontextusban nem engedélyezettek.",
     "@chatSendFailureNsfwEmojiSticker": {
-        "description": "Fluxerbot system message when mature emoji or stickers are blocked."
+        "description": "Larixybot system message when mature emoji or stickers are blocked."
     },
     "chatClientSystemOnlyYouCanSee": "Csak te láthatod ezt az üzenetet.",
     "@chatClientSystemOnlyYouCanSee": {
-        "description": "Footer on ephemeral Fluxerbot client system messages."
+        "description": "Footer on ephemeral Larixybot client system messages."
     },
     "chatClientSystemDismiss": "Elvetés",
     "@chatClientSystemDismiss": {
-        "description": "Action to remove an ephemeral Fluxerbot client system message locally."
+        "description": "Action to remove an ephemeral Larixybot client system message locally."
     },
     "privacyDashboardCommunicationSection": "Kommunikáció",
     "@privacyDashboardCommunicationSection": {
@@ -5484,7 +5484,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Larixy"
             }
         }
     },
@@ -5972,9 +5972,9 @@
     "@userSettingsNavSecurityLogin": {
         "description": "User settings navigation item for security and login settings."
     },
-    "userSettingsNavFluxerPlutonium": "Fluxer Plutonium",
+    "userSettingsNavFluxerPlutonium": "Larixy Premium",
     "@userSettingsNavFluxerPlutonium": {
-        "description": "User settings navigation item for Fluxer Plutonium subscription settings."
+        "description": "User settings navigation item for Larixy Premium subscription settings."
     },
     "userSettingsNavGiftsAndCodes": "Ajándékok",
     "@userSettingsNavGiftsAndCodes": {
@@ -6040,7 +6040,7 @@
     "@userSettingsNavAppLogs": {
         "description": "User settings navigation item for in-app logs."
     },
-    "userSettingsNavFluxerAppPrivacyPolicy": "A Fluxer alkalmazás adatvédelmi irányelvei",
+    "userSettingsNavFluxerAppPrivacyPolicy": "A Larixy alkalmazás adatvédelmi irányelvei",
     "userSettingsNavDeveloperTools": "Fejlesztői eszközök",
     "@userSettingsNavDeveloperTools": {
         "description": "User settings navigation item for staff developer tools."
@@ -6227,25 +6227,25 @@
     "@instanceUrlLabel": {
         "description": "Label for the self-hosted instance URL input on the login screen."
     },
-    "instanceUrlPlaceholder": "Add meg a példány URL-jét (pl. fluxer.com)",
+    "instanceUrlPlaceholder": "Add meg a példány URL-jét (pl. larixy.xyz)",
     "@instanceUrlPlaceholder": {
         "description": "Placeholder for the self-hosted instance URL input."
     },
-    "instanceUrlHelper": "Használd a fluxer.com címet a hivatalos példányhoz, vagy egy saját üzemeltetésű példány pontos URL-jét.",
+    "instanceUrlHelper": "Használd a larixy.xyz címet a hivatalos példányhoz, vagy egy saját üzemeltetésű példány pontos URL-jét.",
     "@instanceUrlHelper": {
         "description": "Helper text explaining official vs self-hosted instance URLs."
     },
-    "resetToDefaultInstance": "Visszaállítás Fluxer-re",
+    "resetToDefaultInstance": "Visszaállítás Larixy-re",
     "@resetToDefaultInstance": {
-        "description": "Tooltip for the button that resets the instance URL to the official Fluxer instance."
+        "description": "Tooltip for the button that resets the instance URL to the official Larixy instance."
     },
     "instanceConnect": "Csatlakozás",
     "@instanceConnect": {
-        "description": "Button label to connect to a custom Fluxer instance."
+        "description": "Button label to connect to a custom Larixy instance."
     },
     "instanceConnecting": "Csatlakozás…",
     "@instanceConnecting": {
-        "description": "Status text while discovering a custom Fluxer instance."
+        "description": "Status text while discovering a custom Larixy instance."
     },
     "instanceConnectFailed": "Nem sikerült csatlakozni az instanchoz",
     "@instanceConnectFailed": {
@@ -6270,7 +6270,7 @@
     },
     "changeInstance": "Váltás",
     "@changeInstance": {
-        "description": "Link to change the connected Fluxer instance."
+        "description": "Link to change the connected Larixy instance."
     },
     "instanceConnectionRequired": "Csatlakozz az instanchoz a bejelentkezéshez",
     "@instanceConnectionRequired": {
@@ -9277,7 +9277,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Larixy"
             }
         }
     },
@@ -11084,7 +11084,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Fluxer"
+                "example": "Larixy"
             }
         }
     },
@@ -11200,9 +11200,9 @@
     },
     "notificationsPushRelaySectionTitle": "Push-értesítések továbbítója",
     "@notificationsPushRelaySectionTitle": {
-        "description": "Notification settings section title for the Fluxer push relay."
+        "description": "Notification settings section title for the Larixy push relay."
     },
-    "notificationsPushRelaySectionDescription": "A(z) {pushProvider} csak a saját szolgáltatásán keresztül kézbesít push-értesítéseket, ezért az eszköz értesítései a Fluxer továbbítóján haladnak át.",
+    "notificationsPushRelaySectionDescription": "A(z) {pushProvider} csak a saját szolgáltatásán keresztül kézbesít push-értesítéseket, ezért az eszköz értesítései a Larixy továbbítóján haladnak át.",
     "@notificationsPushRelaySectionDescription": {
         "description": "Notification settings section description explaining why the push relay exists.",
         "placeholders": {
@@ -11211,9 +11211,9 @@
             }
         }
     },
-    "notificationsPushRelayConsentLabel": "A Fluxer push-továbbítójának használata",
+    "notificationsPushRelayConsentLabel": "A Larixy push-továbbítójának használata",
     "@notificationsPushRelayConsentLabel": {
-        "description": "Toggle label for agreeing to the Fluxer push relay on this device."
+        "description": "Toggle label for agreeing to the Larixy push relay on this device."
     },
     "notificationsPushRelayConsentDescription": "Ha ezt kikapcsolod, az eszköz push-regisztrációja törlődik, és az eszköz nem kap több push-értesítést.",
     "@notificationsPushRelayConsentDescription": {
@@ -11221,9 +11221,9 @@
     },
     "pushRelayConsentTitle": "Push-értesítések továbbítója",
     "@pushRelayConsentTitle": {
-        "description": "Title of the one-time Fluxer push relay consent sheet."
+        "description": "Title of the one-time Larixy push relay consent sheet."
     },
-    "pushRelayConsentDescription": "A(z) {pushProvider} csak a saját szolgáltatásán keresztül kézbesít push-értesítéseket, ezért az eszköz értesítései a Fluxer továbbítóján haladnak át.",
+    "pushRelayConsentDescription": "A(z) {pushProvider} csak a saját szolgáltatásán keresztül kézbesít push-értesítéseket, ezért az eszköz értesítései a Larixy továbbítóján haladnak át.",
     "@pushRelayConsentDescription": {
         "description": "Subtitle of the push relay consent sheet explaining why the relay exists.",
         "placeholders": {
@@ -11655,7 +11655,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11668,7 +11668,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11681,7 +11681,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11694,7 +11694,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11707,7 +11707,7 @@
             },
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11754,7 +11754,7 @@
         "placeholders": {
             "productName": {
                 "type": "String",
-                "example": "Plutonium"
+                "example": "Premium"
             }
         }
     },
@@ -11804,11 +11804,11 @@
     },
     "giftVisionaryCannotRedeemTitle": "Nem váltható be ez az ajándék",
     "@giftVisionaryCannotRedeemTitle": {
-        "description": "Error modal title when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal title when a Visionary user cannot redeem Premium."
     },
-    "giftVisionaryCannotRedeemMessage": "A Visionary fiókok nem tudják beváltani a Plutonium ajándékokat. Másold a linket, hogy megosztd a barátaiddal.",
+    "giftVisionaryCannotRedeemMessage": "A Visionary fiókok nem tudják beváltani a Premium ajándékokat. Másold a linket, hogy megosztd a barátaiddal.",
     "@giftVisionaryCannotRedeemMessage": {
-        "description": "Error modal body when a Visionary user cannot redeem Plutonium."
+        "description": "Error modal body when a Visionary user cannot redeem Premium."
     },
     "giftCopyLink": "Ajándéklink másolása",
     "@giftCopyLink": {
@@ -12595,7 +12595,7 @@
     },
     "accessibilityReducedMotionOverrideLabel": "Mozgás csökkentése",
     "@accessibilityReducedMotionOverrideLabel": {
-        "description": "Toggle label for reducing motion in Fluxer."
+        "description": "Toggle label for reducing motion in Larixy."
     },
     "accessibilityReducedMotionOverrideSyncedDescription": "Animációk és átmenetek letiltása. Jelenleg a rendszerbeállítások vezérlik.",
     "@accessibilityReducedMotionOverrideSyncedDescription": {
@@ -13798,7 +13798,7 @@
     },
     "addGuildImportTemplateInvalid": "A közösségsablon adatai érvénytelenek vagy hibásan formázottak.",
     "@addGuildImportTemplateInvalid": {
-        "description": "API error when Fluxer rejects the imported community template payload."
+        "description": "API error when Larixy rejects the imported community template payload."
     },
     "memberListPermissionDeniedTitle": "Nem tekintheted meg a tagokat",
     "@memberListPermissionDeniedTitle": {
@@ -14186,17 +14186,17 @@
         "description": "Empty state shown when user settings search has no matches."
     },
     "giftSettingsClaimAccountTitle": "Fejezd be a fiókod regisztrációját",
-    "giftSettingsClaimAccountDescription": "Foglald le a fiókodat a Plutonium ajándékkódok beváltásához vagy kezeléséhez.",
+    "giftSettingsClaimAccountDescription": "Foglald le a fiókodat a Premium ajándékkódok beváltásához vagy kezeléséhez.",
     "giftSettingsRedeemTitle": "Ajándék beváltása",
-    "giftSettingsRedeemDescription": "Adj meg egy ajándékkódot, hogy Plutoniumot válts be a fiókodban.",
+    "giftSettingsRedeemDescription": "Adj meg egy ajándékkódot, hogy Premiumot válts be a fiókodban.",
     "giftSettingsRedeemPlaceholder": "Ajándékkód megadása…",
     "giftSettingsRedeemButton": "Beváltás",
-    "giftSettingsRedeemSuccess": "Ajándék sikeresen beváltva. Jó szórakozást a Plutoniummal!",
+    "giftSettingsRedeemSuccess": "Ajándék sikeresen beváltva. Jó szórakozást a Premiummal!",
     "giftSettingsPurchasedTitle": "Megvásárolt ajándékok",
-    "giftSettingsPurchasedDescription": "Kezeld a megvásárolt Plutonium ajándékkódjaidat. Oszd meg az ajándék URL-t valakivel, akit szeretsz, vagy váltsd be magadnak!",
+    "giftSettingsPurchasedDescription": "Kezeld a megvásárolt Premium ajándékkódjaidat. Oszd meg az ajándék URL-t valakivel, akit szeretsz, vagy váltsd be magadnak!",
     "giftSettingsEmptyTitle": "Még nincsenek ajándékok",
-    "giftSettingsEmptyDescription": "Vásárolj Plutonium ajándékot a Plutonium fülön, hogy megoszd a barátaiddal.",
-    "giftSettingsGoToPlutonium": "Ugrás a Plutoniumra",
+    "giftSettingsEmptyDescription": "Vásárolj Premium ajándékot a Premium fülön, hogy megoszd a barátaiddal.",
+    "giftSettingsGoToPlutonium": "Ugrás a Premiumra",
     "giftSettingsLoadFailedTitle": "Nem sikerült betölteni az ajándékokat",
     "giftSettingsLoadFailedDescription": "Próbáld újra később.",
     "giftSettingsTryAgain": "Újra",
@@ -14233,8 +14233,8 @@
     "premiumMonthly": "Havi",
     "premiumYearly": "Éves",
     "premiumBuyGift": "Ajándék vásárlása",
-    "premiumScrollPrompt": "Görgess lefelé, hogy megtekintsd a Plutonium összes előnyét",
-    "premiumFreeVsPlutonium": "Ingyenes vs. Plutonium",
+    "premiumScrollPrompt": "Görgess lefelé, hogy megtekintsd a Premium összes előnyét",
+    "premiumFreeVsPlutonium": "Ingyenes vs. Premium",
     "premiumFreeColumn": "Ingyenes",
     "premiumGiftBannerOne": "Új ajándékkód vár rád!",
     "premiumGiftBannerMany": "{count} új ajándékkód vár rád!",
@@ -14287,13 +14287,13 @@
             }
         }
     },
-    "premiumGiftGraceEnded": "Ajándékidőszakod lejárt. Iratkozz fel, hogy megtarthasd a(z) Plutonium előfizetést.",
+    "premiumGiftGraceEnded": "Ajándékidőszakod lejárt. Iratkozz fel, hogy megtarthasd a(z) Premium előfizetést.",
     "@premiumGiftGraceEnded": {
-        "description": "Plutonium settings summary line shown during the grace period after gifted Plutonium time runs out."
+        "description": "Premium settings summary line shown during the grace period after gifted Premium time runs out."
     },
     "premiumGiftTimeAddedAfterSubscription": "Most terhelünk. A fennmaradó ajándékidő a fizetett időszak után kerül hozzáadásra, így nem vész el.",
     "@premiumGiftTimeAddedAfterSubscription": {
-        "description": "Note next to the subscription plans when the user still has gifted Plutonium time left."
+        "description": "Note next to the subscription plans when the user still has gifted Premium time left."
     },
     "premiumComparisonFeatureColumn": "Funkció",
     "premiumDisclaimerRefund": "A fizetéstől számított 3 napon belül, 30 naponta egyszer önkiszolgáló visszatérítés kérhető. Az előfizetés visszatérítése megszünteti az előfizetést. Az EU/EGT vásárlói fizetéskor lemondanak a 14 napos elállási jogukról, hogy azonnal hozzáférhessenek a tartalomhoz. Banki visszaterhelés helyett használd az alkalmazáson belüli visszatérítési gombot. A banki visszaterhelés a fiókod végleges korlátozását eredményezheti. A fizetést a Stripe biztonságosan kezeli. A teljes kártyaszámodat soha nem látjuk.",
@@ -14304,11 +14304,11 @@
     "premiumPlanUnavailable": "Ez a csomag nem elérhető. Vedd fel a kapcsolatot az ügyfélszolgálattal.",
     "premiumPlanUnavailableSelfHosted": "Ez a csomag nem elérhető. Vedd fel a kapcsolatot ennek a példánynak az adminisztrátoraival.",
     "@premiumPlanUnavailableSelfHosted": {
-        "description": "Error shown on a self-hosted instance when the selected Plutonium plan is not available. Names no support mailbox."
+        "description": "Error shown on a self-hosted instance when the selected Premium plan is not available. Names no support mailbox."
     },
     "premiumDistributionPriceNote": "Az alkalmazás ezen verziójában az árak kicsit magasabbak, mert minden fizetés {percent}-a a terjesztés költségeit fedezi.",
     "@premiumDistributionPriceNote": {
-        "description": "Note under the Plutonium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
+        "description": "Note under the Premium plan prices in app builds whose prices include an extra charge for the place the app was installed from. percent is a formatted percentage such as 5%.",
         "placeholders": {
             "percent": {
                 "type": "String"
@@ -14316,7 +14316,7 @@
         }
     },
     "premiumCompletePaymentTitle": "Fizetés befejezése",
-    "premiumCompletePaymentBody": "Most a rendszer átirányít a Stripe oldalára a fizetés befejezéséhez. Miután befejezted, térj vissza a Fluxerbe.",
+    "premiumCompletePaymentBody": "Most a rendszer átirányít a Stripe oldalára a fizetés befejezéséhez. Miután befejezted, térj vissza a Larixybe.",
     "premiumChoosePaymentMethodTitle": "Fizetési mód kiválasztása",
     "premiumPixPaymentPromptDescription": "Fizess automatikus Pix-szel, hogy jóváhagyd az ismétlődő terheléseket közvetlenül a brazil bankszámládról. Vagy válaszd a kártyás fizetést, hogy megadd a hitelkártya adataidat a Stripe következő képernyőjén.",
     "premiumUsePix": "Használj Pixet",
@@ -14328,7 +14328,7 @@
     "premiumAlreadyVisionaryTitle": "Már Visionary vagy",
     "premiumAlreadyVisionaryBody": "A Visionary már tartalmazza az állandó hozzáférést, így nincs szükség ismétlődő előfizetésre. Továbbra is vásárolhatsz ajándékokat másoknak.",
     "premiumExistingSubscriptionTitle": "Az előfizetés már létezik",
-    "premiumExistingSubscriptionBody": "Már találtunk egy meglévő Fluxer Plutonium előfizetést ehhez a fiókhoz. Kezeld a biztonságos számlázási portálon a fizetési adatok frissítéséhez vagy az újítási állapot ellenőrzéséhez. Ha most fizettél, várj egy percet, és nyisd meg újra ezt az oldalt.",
+    "premiumExistingSubscriptionBody": "Már találtunk egy meglévő Larixy Premium előfizetést ehhez a fiókhoz. Kezeld a biztonságos számlázási portálon a fizetési adatok frissítéséhez vagy az újítási állapot ellenőrzéséhez. Ha most fizettél, várj egy percet, és nyisd meg újra ezt az oldalt.",
     "premiumPurchasesDisabledTitle": "Vásárlások nem elérhetők",
     "premiumPurchasesDisabledBody": "A vásárlások le vannak tiltva ehhez a fiókhoz. Ha úgy gondolod, hogy ez hiba, lépj kapcsolatba a {supportEmail} címmel.",
     "@premiumPurchasesDisabledBody": {
@@ -14343,8 +14343,8 @@
     "@premiumPurchasesDisabledBodySelfHosted": {
         "description": "Shown on a self-hosted instance when purchases are disabled for the account. Names no email address."
     },
-    "premiumClaimAccountToPurchase": "Igényeld a fiókodat a Fluxer Plutonium megvásárlásához.",
-    "premiumVerifyEmailToPurchase": "A Fluxer Plutonium megvásárlásához először igazolnod kell az e-mail címedet.",
+    "premiumClaimAccountToPurchase": "Igényeld a fiókodat a Larixy Premium megvásárlásához.",
+    "premiumVerifyEmailToPurchase": "A Larixy Premium megvásárlásához először igazolnod kell az e-mail címedet.",
     "premiumPerkCommunities": "Közösségek",
     "premiumPerkMessageCharacterLimit": "Üzenet karakterkorlátja",
     "premiumPerkBookmarkedMessages": "Mentett üzenetek",
@@ -14386,8 +14386,8 @@
     "storePlutoniumHighlightsMore": "És még sok más",
     "storePlutoniumRenewsThroughPlay": "A lemondásig automatikusan megújul a Google Playen keresztül.",
     "storePlutoniumRenewsThroughAppStore": "Az App Store-on keresztül automatikusan megújul, amíg le nem mondod.",
-    "storePlutoniumAlreadySubscribed": "Már van Fluxer Plutonium előfizetésed.",
-    "storePlutoniumWaiting": "Vásárlás megérkezett. A Plutonium itt jelenik meg, amint aktiválódik.",
+    "storePlutoniumAlreadySubscribed": "Már van Larixy Premium előfizetésed.",
+    "storePlutoniumWaiting": "Vásárlás megérkezett. A Premium itt jelenik meg, amint aktiválódik.",
     "storePlutoniumVisionaryStatus": "A Visionary már tartalmazza az állandó hozzáférést, így nincs szükség ismétlődő előfizetésre.",
     "userSettingsNavShortcuts": "Billentyűparancsok",
     "@userSettingsNavShortcuts": {
@@ -14647,9 +14647,9 @@
             }
         }
     },
-    "userSettingsJoinFluxerLabs": "Csatlakozz a Fluxer Labshoz",
+    "userSettingsJoinFluxerLabs": "Csatlakozz a Larixy Labshoz",
     "@userSettingsJoinFluxerLabs": {
-        "description": "User settings What's New action to join the Fluxer Labs community."
+        "description": "User settings What's New action to join the Larixy Labs community."
     },
     "userSettingsNavAppLicenses": "Alkalmazáslicencek",
     "@userSettingsNavAppLicenses": {
@@ -15489,7 +15489,7 @@
     "@homeQuickActionDms": {
         "description": "Home screen quick action that opens Direct Messages."
     },
-    "assistantNeedsLogin": "Először nyisd meg a Fluxert, és jelentkezz be.",
+    "assistantNeedsLogin": "Először nyisd meg a Larixyt, és jelentkezz be.",
     "@assistantNeedsLogin": {
         "description": "Siri/Shortcuts result when the user is logged out."
     },
@@ -15497,7 +15497,7 @@
     "@assistantNotInVoice": {
         "description": "Siri/Shortcuts result when mute or leave runs with no live call."
     },
-    "assistantNotFound": "A Fluxer nem találta.",
+    "assistantNotFound": "A Larixy nem találta.",
     "@assistantNotFound": {
         "description": "Siri/Shortcuts result when a friend, channel, or community cannot be resolved."
     },
@@ -15505,7 +15505,7 @@
     "@assistantDmsDisabled": {
         "description": "Siri/Shortcuts result when DM actions are blocked by instance config."
     },
-    "assistantFailed": "A Fluxer nem tudta befejezni.",
+    "assistantFailed": "A Larixy nem tudta befejezni.",
     "@assistantFailed": {
         "description": "Siri/Shortcuts fallback when an assistant command fails."
     },
@@ -15522,7 +15522,7 @@
             }
         }
     },
-    "assistantOkOpened": "Fluxer megnyitása.",
+    "assistantOkOpened": "Larixy megnyitása.",
     "applicationsTitle": "Alkalmazások",
     "@applicationsTitle": {
         "description": "Title for the developer Applications settings tab."
@@ -16383,7 +16383,7 @@
     },
     "notificationsPushDeliveryRelayOff": "Ki",
     "@notificationsPushDeliveryRelayOff": {
-        "description": "Fluxer relay is required but not enabled for this device."
+        "description": "Larixy relay is required but not enabled for this device."
     },
     "appIconAndroidChangeConfirm": "Ikon módosítása",
     "@appIconAndroidChangeConfirm": {
@@ -17854,7 +17854,7 @@
     },
     "storePlutoniumRestorePurchases": "Vásárlások visszaállítása",
     "@storePlutoniumRestorePurchases": {
-        "description": "Button on the iOS Plutonium store page that restores App Store subscriptions bought with the same Apple ID."
+        "description": "Button on the iOS Premium store page that restores App Store subscriptions bought with the same Apple ID."
     },
     "notificationsPushDeliveryProviderLabel": "Push-szolgáltató",
     "@notificationsPushDeliveryProviderLabel": {
@@ -17880,17 +17880,17 @@
     "@notificationsPushDeliveryGatewayLabel": {
         "description": "Label for the UnifiedPush gateway host on notification settings."
     },
-    "notificationsPushDeliveryRelayLabel": "Fluxer Push-továbbító",
+    "notificationsPushDeliveryRelayLabel": "Larixy Push-továbbító",
     "@notificationsPushDeliveryRelayLabel": {
-        "description": "Label for Fluxer Push relay status on notification settings."
+        "description": "Label for Larixy Push relay status on notification settings."
     },
     "notificationsPushDeliveryRelayInUse": "Használatban",
     "@notificationsPushDeliveryRelayInUse": {
-        "description": "Fluxer relay is active for this device."
+        "description": "Larixy relay is active for this device."
     },
     "notificationsPushDeliveryRelayNotUsed": "Nincs használatban",
     "@notificationsPushDeliveryRelayNotUsed": {
-        "description": "This push provider does not use the Fluxer relay."
+        "description": "This push provider does not use the Larixy relay."
     },
     "appIconSectionDescriptionAndroid": "Válaszd ki, melyik ikon jelenjen meg a kezdőképernyőn. Az ikon módosítása újraindítja az alkalmazást.",
     "@appIconSectionDescriptionAndroid": {
@@ -17900,7 +17900,7 @@
     "@appIconAndroidChangeTitle": {
         "description": "Title for the confirmation sheet before changing the app icon on Android."
     },
-    "appIconAndroidChangeDescription": "A Fluxer újraindul, hogy alkalmazza az új kezdőképernyő-ikont.",
+    "appIconAndroidChangeDescription": "A Larixy újraindul, hogy alkalmazza az új kezdőképernyő-ikont.",
     "@appIconAndroidChangeDescription": {
         "description": "Body for the confirmation sheet before changing the app icon on Android."
     },
@@ -17928,13 +17928,13 @@
     "@appIconOptionGreyscaleBrutalist": {
         "description": "App icon option for the greyscale brutalist alternate icon."
     },
-    "advancedCrashReportingSectionDescription": "Segíts a Fluxernek kijavítani az alkalmazás hibáit az összeomlási és teljesítményadatok megosztásával. Ez alapértelmezetten ki van kapcsolva.",
+    "advancedCrashReportingSectionDescription": "Segíts a Larixynek kijavítani az alkalmazás hibáit az összeomlási és teljesítményadatok megosztásával. Ez alapértelmezetten ki van kapcsolva.",
     "@advancedCrashReportingSectionDescription": {
-        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Fluxer as is. Fluxer is the company that runs the error tracker."
+        "description": "Advanced settings section description for opt-in crash and performance reporting, which is off until the user turns it on. Keep the name Larixy as is. Larixy is the company that runs the error tracker."
     },
-    "advancedCrashReportingDescription": "A jelentések a Fluxer hibakövetőjébe kerülnek, akkor is, ha egy másik példányba vagy bejelentkezve. Egy ehhez a telepítéshez tartozó véletlenszerű azonosítóhoz kapcsolódnak, és nem tartalmazzák a fiókod azonosítóját, a példányneveket vagy az üzenettartalmat.",
+    "advancedCrashReportingDescription": "A jelentések a Larixy hibakövetőjébe kerülnek, akkor is, ha egy másik példányba vagy bejelentkezve. Egy ehhez a telepítéshez tartozó véletlenszerű azonosítóhoz kapcsolódnak, és nem tartalmazzák a fiókod azonosítóját, a példányneveket vagy az üzenettartalmat.",
     "@advancedCrashReportingDescription": {
-        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Fluxer, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Fluxer as is."
+        "description": "Toggle description for crash and performance reporting. Reports always go to the error tracker run by Larixy, the company, never to the instance the user is signed in to, and leave out instance names, IDs and message content. Keep the name Larixy as is."
     },
     "observabilityReportingConsentTitle": "Segíts az összeomlások javításában",
     "@observabilityReportingConsentTitle": {
@@ -17956,13 +17956,13 @@
     },
     "userSettingsGiveFeedback": "Visszajelzés küldése",
     "@userSettingsGiveFeedback": {
-        "description": "User settings navigation action to open the Fluxer feedback site."
+        "description": "User settings navigation action to open the Larixy feedback site."
     },
     "instanceInvalidDiscoveryResponse": "Nem sikerült beolvasni a példány konfigurációját. Ellenőrizd a címet, és próbáld újra.",
     "@instanceInvalidDiscoveryResponse": {
         "description": "Error when the instance discovery document cannot be parsed."
     },
-    "instanceOutdatedForClient": "Ez a példány elavult ehhez az alkalmazáshoz. Kérd meg a(z) {domain} üzemeltetőjét, hogy frissítse a Fluxert.",
+    "instanceOutdatedForClient": "Ez a példány elavult ehhez az alkalmazáshoz. Kérd meg a(z) {domain} üzemeltetőjét, hogy frissítse a Larixyt.",
     "@instanceOutdatedForClient": {
         "description": "Error when the instance api_code_version is below what this client requires.",
         "placeholders": {
@@ -17971,7 +17971,7 @@
             }
         }
     },
-    "instanceRequiresNewerClient": "A(z) {domain} a Fluxer újabb verzióját futtatja, mint ez az alkalmazás. Frissítsd az alkalmazást, majd próbáld újra.",
+    "instanceRequiresNewerClient": "A(z) {domain} a Larixy újabb verzióját futtatja, mint ez az alkalmazás. Frissítsd az alkalmazást, majd próbáld újra.",
     "@instanceRequiresNewerClient": {
         "description": "Error when the instance speaks a protocol generation this client does not support.",
         "placeholders": {
@@ -18641,7 +18641,7 @@
     "@animatedImageUseStatic": {
         "description": "Body of the dialog shown when an animated image can't be used on this account."
     },
-    "gatewayOfflineToast": "Nincs internetkapcsolat. A Fluxer újracsatlakozik, amint újra online leszel.",
+    "gatewayOfflineToast": "Nincs internetkapcsolat. A Larixy újracsatlakozik, amint újra online leszel.",
     "@gatewayOfflineToast": {
         "description": "Banner shown instead of the reconnecting message when the device has no network connection. The app keeps showing cached content and reconnects on its own."
     },
@@ -18767,7 +18767,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             }
         }
     },
@@ -18777,7 +18777,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             },
             "deadline": {
                 "type": "String",
@@ -18791,7 +18791,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             },
             "deadline": {
                 "type": "String",
@@ -18805,7 +18805,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             }
         }
     },
@@ -18815,7 +18815,7 @@
         "placeholders": {
             "email": {
                 "type": "String",
-                "example": "appeals@fluxer.com"
+                "example": "appeals@larixy.xyz"
             }
         }
     },
@@ -18863,9 +18863,9 @@
     "@stickerPickerNoResultsBody": {
         "description": "Body shown in the sticker picker when the search matches nothing."
     },
-    "stickerPlutoniumUpsellText": "Oldd fel a Plutoniummal: {stickerCount} {communityCount} kínálatából.",
+    "stickerPlutoniumUpsellText": "Oldd fel a Premiummal: {stickerCount} {communityCount} kínálatából.",
     "@stickerPlutoniumUpsellText": {
-        "description": "Upsell banner text in the sticker picker for users without Plutonium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
+        "description": "Upsell banner text in the sticker picker for users without Premium. {stickerCount} is a sticker count label and {communityCount} is a community count label.",
         "placeholders": {
             "stickerCount": {
                 "type": "String"
@@ -18965,9 +18965,9 @@
     "@operatorPassHideCount": {
         "description": "Switch to hide Operator Pass count on the badge."
     },
-    "plutoniumNotSoldHere": "A Plutonium nem vásárolható meg az alkalmazás ezen verziójában.",
+    "plutoniumNotSoldHere": "A Premium nem vásárolható meg az alkalmazás ezen verziójában.",
     "@plutoniumNotSoldHere": {
-        "description": "Body of the sheet shown when someone taps a Plutonium upsell in a build that does not sell Plutonium, and the message on the Plutonium page when purchases are off in this build."
+        "description": "Body of the sheet shown when someone taps a Premium upsell in a build that does not sell Premium, and the message on the Premium page when purchases are off in this build."
     },
     "sudoEmailCodeSend": "Küldj egy kódot e-mailben",
     "@sudoEmailCodeSend": {
@@ -19065,13 +19065,13 @@
     "@dangerZoneDeleteNowConfirmBody": {
         "description": "Body of the confirmation sheet after tapping \"Delete now\"."
     },
-    "dangerZoneDeleteAppStoreBilling": "A Plutonium-előfizetésedet az Apple számlázza. A fiókod törlése nem mondja le, ezért előbb mondd le az App Store-ban.",
+    "dangerZoneDeleteAppStoreBilling": "A Premium-előfizetésedet az Apple számlázza. A fiókod törlése nem mondja le, ezért előbb mondd le az App Store-ban.",
     "@dangerZoneDeleteAppStoreBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in the App Store."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in the App Store."
     },
-    "dangerZoneDeleteGooglePlayBilling": "A Plutonium-előfizetésedet a Google Play számlázza. A fiókod törlése nem mondja le, ezért előbb mondd le a Google Playen.",
+    "dangerZoneDeleteGooglePlayBilling": "A Premium-előfizetésedet a Google Play számlázza. A fiókod törlése nem mondja le, ezért előbb mondd le a Google Playen.",
     "@dangerZoneDeleteGooglePlayBilling": {
-        "description": "Notice in the delete account sheet when the Plutonium subscription was bought in Google Play."
+        "description": "Notice in the delete account sheet when the Premium subscription was bought in Google Play."
     },
     "dangerZoneDeleteOwnsCommunitiesList": "Ezeknek a közösségeknek te vagy a tulajdonosa. A fiókod törlése előtt mindegyiket töröld, vagy add át egy másik tagnak.",
     "@dangerZoneDeleteOwnsCommunitiesList": {
@@ -19093,7 +19093,7 @@
     "@matureMediaMinorLockedLabel": {
         "description": "Shown on blurred sensitive media when the account belongs to a minor, in place of the reveal button."
     },
-    "matureContentAppLockedBody": "A 18+ tartalom ki van kapcsolva iPhone-on és iPaden. Ha itt szeretnéd megtekinteni a 18+ jelölésű közösségeket és csatornákat, nyisd meg a Fluxert a weben vagy asztali gépen, a beállításaidban lépj az „Adatvédelem” részre, és kapcsold be a „18+ tartalom engedélyezése iPhone-on és iPaden” lehetőséget.",
+    "matureContentAppLockedBody": "A 18+ tartalom ki van kapcsolva iPhone-on és iPaden. Ha itt szeretnéd megtekinteni a 18+ jelölésű közösségeket és csatornákat, nyisd meg a Larixyt a weben vagy asztali gépen, a beállításaidban lépj az „Adatvédelem” részre, és kapcsold be a „18+ tartalom engedélyezése iPhone-on és iPaden” lehetőséget.",
     "@matureContentAppLockedBody": {
         "description": "Body of the gate shown in place of an 18+ community or channel in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's Privacy tab and switch."
     },
@@ -19101,15 +19101,15 @@
     "@matureMessageHiddenPreview": {
         "description": "Shown instead of a message preview in the inbox, mentions, saved messages and the DM list when 18+ content is not available to the account or device."
     },
-    "ageRangeUnderMinimumTitle": "A Fluxer nem érhető el ezen a fiókon",
+    "ageRangeUnderMinimumTitle": "A Larixy nem érhető el ezen a fiókon",
     "@ageRangeUnderMinimumTitle": {
         "description": "Title of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "ageRangeUnderMinimumBody": "Az Apple Account által megosztott korcsoport 13 év alatti. A Fluxer csak 13 éves és idősebb személyeknek szól.",
+    "ageRangeUnderMinimumBody": "Az Apple Account által megosztott korcsoport 13 év alatti. A Larixy csak 13 éves és idősebb személyeknek szól.",
     "@ageRangeUnderMinimumBody": {
         "description": "Body of the full-screen page shown on iPhone and iPad when the age range shared by the Apple Account is under 13."
     },
-    "sensitiveContentAppLockedHint": "Ha itt a „Megjelenítés” lehetőséget szeretnéd választani, nyisd meg a Fluxert a weben vagy asztali gépen, a beállításaidban lépj az „Adatvédelem” részre, és kapcsold be a „18+ tartalom engedélyezése iPhone-on és iPaden” lehetőséget.",
+    "sensitiveContentAppLockedHint": "Ha itt a „Megjelenítés” lehetőséget szeretnéd választani, nyisd meg a Larixyt a weben vagy asztali gépen, a beállításaidban lépj az „Adatvédelem” részre, és kapcsold be a „18+ tartalom engedélyezése iPhone-on és iPaden” lehetőséget.",
     "@sensitiveContentAppLockedHint": {
         "description": "Hint under the sensitive content settings in the iOS app when the account has not allowed 18+ content on the web. The quoted labels must match the web app's labels."
     },
@@ -19309,49 +19309,49 @@
     "storePlutoniumManageHeading": "Az előfizetésed",
     "storePlutoniumAppleEula": "Az Apple általános felhasználási feltételei (EULA)",
     "@storePlutoniumAppleEula": {
-        "description": "Link under the iOS Plutonium buttons to Apple's standard end user licence agreement."
+        "description": "Link under the iOS Premium buttons to Apple's standard end user licence agreement."
     },
-    "storePlutoniumRestoreDone": "A Plutonium-előfizetésed visszaállítva.",
+    "storePlutoniumRestoreDone": "A Premium-előfizetésed visszaállítva.",
     "@storePlutoniumRestoreDone": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found and restored a subscription."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found and restored a subscription."
     },
-    "storePlutoniumRestoreNothing": "Ehhez az Apple Accounthoz nincs visszaállítható Plutonium-előfizetés.",
+    "storePlutoniumRestoreNothing": "Ehhez az Apple Accounthoz nincs visszaállítható Premium-előfizetés.",
     "@storePlutoniumRestoreNothing": {
-        "description": "Toast after \"Restore purchases\" on the iOS Plutonium page found nothing to restore."
+        "description": "Toast after \"Restore purchases\" on the iOS Premium page found nothing to restore."
     },
     "storePlutoniumRestoreFailed": "Nem sikerült visszaállítani a vásárlásokat. Próbáld újra egy kicsit később.",
     "@storePlutoniumRestoreFailed": {
-        "description": "Toast when \"Restore purchases\" on the iOS Plutonium page failed."
+        "description": "Toast when \"Restore purchases\" on the iOS Premium page failed."
     },
-    "storePlutoniumOwnedByOtherAccount": "Az ezen az eszközön lévő Apple Account már egy másik Fluxer-fiók Plutonium-előfizetését fizeti.",
+    "storePlutoniumOwnedByOtherAccount": "Az ezen az eszközön lévő Apple Account már egy másik Larixy-fiók Premium-előfizetését fizeti.",
     "@storePlutoniumOwnedByOtherAccount": {
-        "description": "Shown on the iOS Plutonium page when the App Store subscription on this device belongs to another Fluxer account."
+        "description": "Shown on the iOS Premium page when the App Store subscription on this device belongs to another Larixy account."
     },
-    "storePlutoniumClaimFailedTitle": "A Plutonium nem lett hozzáadva",
+    "storePlutoniumClaimFailedTitle": "A Premium nem lett hozzáadva",
     "@storePlutoniumClaimFailedTitle": {
-        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Title of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumClaimFailedBody": "Az App Store megerősítette a vásárlásodat, de a Plutoniumot nem sikerült hozzáadni ehhez a fiókhoz. Az újrapróbáláshoz koppints a „Vásárlások visszaállítása” gombra, vagy ha továbbra sem működik, lépj kapcsolatba az ügyfélszolgálattal.",
+    "storePlutoniumClaimFailedBody": "Az App Store megerősítette a vásárlásodat, de a Premiumot nem sikerült hozzáadni ehhez a fiókhoz. Az újrapróbáláshoz koppints a „Vásárlások visszaállítása” gombra, vagy ha továbbra sem működik, lépj kapcsolatba az ügyfélszolgálattal.",
     "@storePlutoniumClaimFailedBody": {
-        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Plutonium."
+        "description": "Body of the dialog shown when the App Store confirmed a purchase but the server refused to add Premium."
     },
-    "storePlutoniumApprovalPending": "A vásárlásod jóváhagyásra vár. A jóváhagyás után a Plutonium hozzáadódik a fiókodhoz.",
+    "storePlutoniumApprovalPending": "A vásárlásod jóváhagyásra vár. A jóváhagyás után a Premium hozzáadódik a fiókodhoz.",
     "@storePlutoniumApprovalPending": {
-        "description": "Status line on the Plutonium page while a purchase waits for approval, for example Ask to Buy."
+        "description": "Status line on the Premium page while a purchase waits for approval, for example Ask to Buy."
     },
-    "storePlutoniumLoadFailed": "Nem sikerült betölteni a Plutonium-csomagokat. Ellenőrizd a kapcsolatodat, és próbáld újra.",
+    "storePlutoniumLoadFailed": "Nem sikerült betölteni a Premium-csomagokat. Ellenőrizd a kapcsolatodat, és próbáld újra.",
     "@storePlutoniumLoadFailed": {
-        "description": "Message on the Plutonium page when the plans failed to load."
+        "description": "Message on the Premium page when the plans failed to load."
     },
     "storePlutoniumRetry": "Újra",
     "@storePlutoniumRetry": {
-        "description": "Button on the Plutonium page that loads the plans again after a failure."
+        "description": "Button on the Premium page that loads the plans again after a failure."
     },
-    "observabilityReportingConsentSubtitle": "A Fluxer váratlanul bezárult. Egy összeomlási jelentés elküldésével segítesz nekünk gyorsabban megtalálni és kijavítani a problémát.",
+    "observabilityReportingConsentSubtitle": "A Larixy váratlanul bezárult. Egy összeomlási jelentés elküldésével segítesz nekünk gyorsabban megtalálni és kijavítani a problémát.",
     "@observabilityReportingConsentSubtitle": {
-        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Fluxer as is."
+        "description": "Subtitle on the post-crash crash reporting opt-in sheet. Keep the name Larixy as is."
     },
-    "observabilityReportingConsentBody": "A jelentések összeomlási naplókat, hibákat, teljesítményadatokat, hálózati kérések időzítéseit, valamint a problémához vezető képernyőket és koppintásokat tartalmaznak, ehhez a telepítéshez tartozó véletlenszerű azonosítóhoz kapcsolva. Üzenettartalmat soha nem tartalmaznak, és csak a Fluxer saját hibakövető rendszerébe kerülnek. Ezt bármikor kikapcsolhatod.",
+    "observabilityReportingConsentBody": "A jelentések összeomlási naplókat, hibákat, teljesítményadatokat, hálózati kérések időzítéseit, valamint a problémához vezető képernyőket és koppintásokat tartalmaznak, ehhez a telepítéshez tartozó véletlenszerű azonosítóhoz kapcsolva. Üzenettartalmat soha nem tartalmaznak, és csak a Larixy saját hibakövető rendszerébe kerülnek. Ezt bármikor kikapcsolhatod.",
     "@observabilityReportingConsentBody": {
         "description": "Body copy on the post-crash crash reporting opt-in sheet explaining what is collected."
     },
@@ -19402,7 +19402,7 @@
     "@userSettingsNavHelp": {
         "description": "User settings navigation item that opens the help center on the official instance."
     },
-    "instanceInsecureConnection": "A(z) {domain} nem használ biztonságos kapcsolatot (https). A Fluxer csak a helyi hálózatodon lévő példányokhoz csatlakozik http-n keresztül.",
+    "instanceInsecureConnection": "A(z) {domain} nem használ biztonságos kapcsolatot (https). A Larixy csak a helyi hálózatodon lévő példányokhoz csatlakozik http-n keresztül.",
     "@instanceInsecureConnection": {
         "description": "Error when adding an instance whose address uses http on the public internet. domain is the instance address.",
         "placeholders": {
@@ -19677,11 +19677,11 @@
     },
     "splashGatewayUnreachable": "Nem sikerült csatlakozni ehhez: {domain}. Ellenőrizd az internetkapcsolatot, és próbáld újra.",
     "@splashGatewayUnreachable": {
-        "description": "Shown on the splash screen when the app can't connect to the instance at launch and there is no cached content to show. A Retry button follows. domain is the instance host, for example fluxer.com.",
+        "description": "Shown on the splash screen when the app can't connect to the instance at launch and there is no cached content to show. A Retry button follows. domain is the instance host, for example larixy.xyz.",
         "placeholders": {
             "domain": {
                 "type": "String",
-                "example": "fluxer.com"
+                "example": "larixy.xyz"
             }
         }
     },
@@ -19711,7 +19711,7 @@
     },
     "notificationChannelDescription": "Üzenetek és figyelmeztetések",
     "@notificationChannelDescription": {
-        "description": "Description shown for Fluxer notification channels in Android settings."
+        "description": "Description shown for Larixy notification channels in Android settings."
     },
     "notificationNewMessageFallback": "Új üzenet",
     "@notificationNewMessageFallback": {

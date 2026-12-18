@@ -144,18 +144,18 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.fluxer"
+        applicationId = "xyz.larixy.app"
         minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName
         multiDexEnabled = true
-        manifestPlaceholders["appLabel"] = "Fluxer"
+        manifestPlaceholders["appLabel"] = "Larixy"
         manifestPlaceholders["buildEnvironment"] = "stable"
         manifestPlaceholders["pushProvider"] = "fcm"
-        manifestPlaceholders["appIconAliasPrefix"] = "com.fluxer.MainActivity"
+        manifestPlaceholders["appIconAliasPrefix"] = "xyz.larixy.app.MainActivity"
         manifestPlaceholders["measureApiKey"] = ""
-        manifestPlaceholders["measureApiUrl"] = measureApiUrl
+        manifestPlaceholders["measureApiUrl"] = ""
     }
 
     productFlavors {
@@ -163,37 +163,22 @@ android {
             dimension = "environment"
             applicationIdSuffix = ".canary"
             versionNameSuffix = "-canary"
-            manifestPlaceholders["appLabel"] = "Fluxer Canary"
+            manifestPlaceholders["appLabel"] = "Larixy Canary"
             manifestPlaceholders["buildEnvironment"] = "canary"
-            manifestPlaceholders["appIconAliasPrefix"] = "com.fluxer.canary.MainActivity"
-            manifestPlaceholders["measureApiKey"] =
-                readMeasureAndroidApiKey(
-                    environment = "canary",
-                    measureProperties = measureProperties,
-                    localProperties = localProperties,
-                )
+            manifestPlaceholders["appIconAliasPrefix"] = "xyz.larixy.app.canary.MainActivity"
+            manifestPlaceholders["measureApiKey"] = ""
         }
         create("stable") {
             dimension = "environment"
-            manifestPlaceholders["appLabel"] = "Fluxer"
+            manifestPlaceholders["appLabel"] = "Larixy"
             manifestPlaceholders["buildEnvironment"] = "stable"
-            manifestPlaceholders["measureApiKey"] =
-                readMeasureAndroidApiKey(
-                    environment = "stable",
-                    measureProperties = measureProperties,
-                    localProperties = localProperties,
-                )
+            manifestPlaceholders["measureApiKey"] = ""
         }
         create("beta") {
             dimension = "environment"
-            manifestPlaceholders["appLabel"] = "Fluxer Beta"
+            manifestPlaceholders["appLabel"] = "Larixy Beta"
             manifestPlaceholders["buildEnvironment"] = "beta"
-            manifestPlaceholders["measureApiKey"] =
-                readMeasureAndroidApiKey(
-                    environment = "beta",
-                    measureProperties = measureProperties,
-                    localProperties = localProperties,
-                )
+            manifestPlaceholders["measureApiKey"] = ""
         }
         create("fcm") {
             dimension = "push"
@@ -212,6 +197,11 @@ android {
             ndk {
                 debugSymbolLevel = "FULL"
             }
+            // Placeholder only: the task-graph guard below refuses to run any
+            // release packaging task without key.properties, so a release can
+            // never actually be signed with the debug keystore. Throwing here
+            // would also break debug builds, because build types are
+            // configured for every invocation.
             signingConfig = when {
                 fdroidBuild -> null
                 hasKeystoreProperties -> signingConfigs.create("release") {
@@ -232,6 +222,24 @@ android {
 
     dependenciesInfo {
         includeInApk = false
+    }
+}
+
+gradle.taskGraph.whenReady {
+    if (!fdroidBuild && !hasKeystoreProperties) {
+        val releasePackagingPrefixes = listOf("assemble", "bundle", "package", "install", "sign")
+        val releaseTasks = allTasks.filter { task ->
+            task.project == project &&
+                task.name.contains("Release") &&
+                releasePackagingPrefixes.any { prefix -> task.name.startsWith(prefix) }
+        }
+        if (releaseTasks.isNotEmpty()) {
+            throw GradleException(
+                "Release build requires android/key.properties with the Larixy upload keystore. " +
+                    "Refusing to sign a release with the debug keystore. " +
+                    "Blocked tasks: ${releaseTasks.joinToString { it.name }}",
+            )
+        }
     }
 }
 

@@ -1,0 +1,71 @@
+name: Larixy CI
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches:
+      - canary
+  push:
+    branches:
+      - feat/larixy-rebrand
+
+jobs:
+  analyze-test-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - name: Set up Flutter
+        uses: axi92/flutter-action@72633a794ba0b23276fa4fc465a6cacb758a90c5
+        with:
+          channel: stable
+          flutter-version: 3.50.2
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Set up Rust
+        run: |
+          if ! command -v cargo >/dev/null 2>&1; then
+            curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \
+              | sh -s -- -y --profile minimal --default-toolchain stable
+            echo "$HOME/.cargo/bin" >> "$GITHUB_PATH"
+            . "$HOME/.cargo/env"
+          fi
+          rustup show active-toolchain || rustup toolchain install stable
+          rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android
+          (cd fluxer && rustup toolchain install && rustup target add aarch64-linux-android armv7-linux-androideabi x86_64-linux-android)
+      - name: Enable native asset build hooks
+        run: flutter config --enable-native-assets
+      - name: Configure OSS build tree (no Firebase, no Measure)
+        run: dart tool/configure_build.dart --profile=oss
+      - name: Install dependencies
+        run: flutter pub get
+      - name: Run code generation
+        run: dart run build_runner build
+      - name: Analyze
+        run: bash tool/flutter_analyze.sh
+      - name: Generate Nox raster icons
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends librsvg2-bin webp imagemagick
+          bash tool/generate_nox_icons.sh
+      - name: Build debug APK (stable, UnifiedPush flavor)
+        run: >-
+          flutter build apk --debug --flavor stableUnifiedpush
+          --dart-define-from-file=tool/dart_defines/stable.json
+          --dart-define=PUSH_PROVIDER=unifiedpush
+      - name: Upload debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: larixy-debug-apk
+          path: build/app/outputs/flutter-apk/app-stableunifiedpush-debug.apk
+          if-no-files-found: error
+      - name: Install GTK, X11 and Xi headers
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libgtk-3-dev libx11-dev libxi-dev pkg-config
+      - name: Test
+        run: bash tool/flutter_test_ci.sh

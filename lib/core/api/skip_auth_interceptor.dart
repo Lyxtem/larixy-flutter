@@ -14,7 +14,7 @@ const Set<String> _kPublicAuthPaths = {
   '/auth/username-suggestions',
   '/auth/username-availability',
   '/auth/recover',
-  '/.well-known/fluxer',
+  '/.well-known/larixy',
   '/auth/verify',
   '/auth/email-revert',
   '/auth/handoff/complete',

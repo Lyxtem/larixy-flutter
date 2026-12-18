@@ -9,6 +9,10 @@ List<BundledLicense> bundledLicenses(TargetPlatform platform) {
   final bool ios = platform == TargetPlatform.iOS;
   final bool linux = platform == TargetPlatform.linux;
   return <BundledLicense>[
+    (
+      packages: <String>['Larixy (fork of Fluxer)'],
+      asset: 'assets/licenses/larixy-notice.txt',
+    ),
     (packages: <String>['IBM Plex'], asset: 'assets/licenses/ibm-plex.txt'),
     (
       packages: <String>['Radio Canada Big'],
