@@ -197,6 +197,11 @@ android {
             ndk {
                 debugSymbolLevel = "FULL"
             }
+            // Placeholder only: the task-graph guard below refuses to run any
+            // release packaging task without key.properties, so a release can
+            // never actually be signed with the debug keystore. Throwing here
+            // would also break debug builds, because build types are
+            // configured for every invocation.
             signingConfig = when {
                 fdroidBuild -> null
                 hasKeystoreProperties -> signingConfigs.create("release") {
@@ -206,10 +211,7 @@ android {
                     keyAlias = keystoreProperties["keyAlias"] as String
                     keyPassword = keystoreProperties["keyPassword"] as String
                 }
-                else -> throw GradleException(
-                    "Release build requires android/key.properties with the Larixy upload keystore. " +
-                        "Refusing to sign a release with the debug keystore.",
-                )
+                else -> signingConfigs.getByName("debug")
             }
         }
     }
@@ -220,6 +222,24 @@ android {
 
     dependenciesInfo {
         includeInApk = false
+    }
+}
+
+gradle.taskGraph.whenReady {
+    if (!fdroidBuild && !hasKeystoreProperties) {
+        val releasePackagingPrefixes = listOf("assemble", "bundle", "package", "install", "sign")
+        val releaseTasks = allTasks.filter { task ->
+            task.project == project &&
+                task.name.contains("Release") &&
+                releasePackagingPrefixes.any { prefix -> task.name.startsWith(prefix) }
+        }
+        if (releaseTasks.isNotEmpty()) {
+            throw GradleException(
+                "Release build requires android/key.properties with the Larixy upload keystore. " +
+                    "Refusing to sign a release with the debug keystore. " +
+                    "Blocked tasks: ${releaseTasks.joinToString { it.name }}",
+            )
+        }
     }
 }
 
